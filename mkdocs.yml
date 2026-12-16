@@ -73,8 +73,6 @@ plugins:
           Home: Start
           Network: Netzwerk
           How it works: So funktioniert es
-          DNS, names & certificates: DNS, Namen & Zertifikate
-          Routers: Router
           Overview: Überblick
           One machine without a fleet: Eine Maschine ohne Fleet
           Hubs, not platforms: Hubs statt Plattformen
@@ -95,8 +93,6 @@ plugins:
           Home: Accueil
           Network: Réseau
           How it works: Comment fonctionne le réseau
-          DNS, names & certificates: DNS, noms et certificats
-          Routers: Routeurs
           Overview: Vue d’ensemble
           One machine without a fleet: Une machine sans fichier fleet
           Hubs, not platforms: Des hubs, pas des plateformes
@@ -118,7 +114,6 @@ plugins:
           Home: Inicio
           Network: Red
           How it works: Cómo funciona
-          DNS, names & certificates: DNS, nombres y certificados
           Overview: Visión general
           One machine without a fleet: Una sola máquina, sin fleet
           Hubs, not platforms: Hubs, no plataformas
@@ -139,8 +134,6 @@ plugins:
         nav_translations:
           Network: Rete
           How it works: Come funziona
-          DNS, names & certificates: DNS, nomi e certificati
-          Routers: Router
           Overview: Panoramica
           One machine without a fleet: Una macchina senza fleet
           Hubs: Hub
@@ -162,7 +155,6 @@ plugins:
           Home: Start
           Network: Netwerk
           How it works: Zo werkt het
-          DNS, names & certificates: DNS, namen en certificaten
           Overview: Overzicht
           One machine without a fleet: Eén machine zonder fleet
           Hubs, not platforms: Hubs in plaats van platforms
@@ -182,8 +174,6 @@ plugins:
           Home: Start
           Network: Sieć
           How it works: Jak to działa
-          DNS, names & certificates: DNS, nazwy i certyfikaty
-          Routers: Routery
           Overview: Przegląd
           One machine without a fleet: Jedna maszyna bez pliku fleet
           Hubs: Huby
@@ -205,7 +195,6 @@ plugins:
           Home: Início
           Network: Rede
           How it works: Como funciona
-          DNS, names & certificates: DNS, nomes e certificados
           Overview: Visão geral
           One machine without a fleet: Uma máquina sem ficheiro fleet
           Hubs, not platforms: Hubs, não plataformas
@@ -238,8 +227,6 @@ nav:
   - Home: index.md
   - Network:
       - How it works: network/index.md
-      - DNS, names & certificates: network/dns.md
-      - Routers: network/routers.md
       - kiwi-server:
           - Overview: server/index.md
       - Kiwi, the Android app: server/kiwi.md

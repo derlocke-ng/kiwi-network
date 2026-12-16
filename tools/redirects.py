@@ -17,6 +17,8 @@ GONE = {  # December 2026: hand-written pages that nobody kept current, replaced
     "server/operations": SERVER + "using/",
     "server/roadmap": "https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md",
     "server/roles": SERVER + "roles/",
+    "network/dns": SERVER + "network/",
+    "network/routers": SERVER + "routers/",
 }
 LANGUAGES = ["", "de/", "fr/", "es/", "it/", "nl/", "pl/", "pt/"]
 

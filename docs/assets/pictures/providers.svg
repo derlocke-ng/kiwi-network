@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" role="img" aria-labelledby="providers-t providers-d">
+<title id="providers-t">A provider module</title>
+<desc id="providers-d">A box, browser or tool uses the gateway. The gateway lets through only connections to the provider&#x27;s container, over an internal network. The provider&#x27;s container has its own way to the Internet.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
+.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
+.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
+.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
+.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
+.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
+.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
+.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
+.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+</style>
+<rect class="panel" x="1" y="1" width="958" height="248" rx="16"/>
+<path class="lan" d="M232,152 L290,152"/>
+<path fill="#5d6a59" d="M290,152 L277.2,160 L277.2,144 z"/>
+<path class="lan" d="M470,152 L528,152"/>
+<path fill="#5d6a59" d="M528,152 L515.2,160 L515.2,144 z"/>
+<path class="net" d="M718,152 L776,152"/>
+<path fill="#5d6a59" d="M776,152 L763.2,160 L763.2,144 z"/>
+<rect class="device" x="32" y="112" width="200" height="80" rx="18"/>
+<text class="b" x="132" y="157" text-anchor="middle">Box, browser, tool</text>
+<rect class="machine" x="290" y="112" width="180" height="80" rx="8"/>
+<text class="b" x="380" y="148" text-anchor="middle">Gateway</text>
+<text class="d" x="380" y="168" text-anchor="middle">lets only that through</text>
+<rect class="out" x="528" y="112" width="190" height="80" rx="10"/>
+<text class="b" x="623" y="148" text-anchor="middle">Provider&#x27;s container</text>
+<text class="d" x="623" y="168" text-anchor="middle">offers one SOCKS5 port</text>
+<rect class="web" x="776" y="112" width="152" height="80" rx="8"/>
+<text class="b" x="852" y="148" text-anchor="middle">Internet</text>
+<text class="d" x="852" y="168" text-anchor="middle">its own way out</text>
+<text class="ttl" x="32" y="46">A provider module</text>
+<text class="sub" x="32" y="72">The module brings the connection. The gateway decides that nothing goes past it.</text>
+</svg>

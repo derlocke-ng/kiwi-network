@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="hubs-t hubs-d">
+<title id="hubs-t">How a hub comes to you, and where your data is</title>
+<desc id="hubs-d">kiwi-framework is the engine, a distribution such as Armory is made from it, and a web server hands out its files. Everything then runs in your browser, which talks to relays for posts and chats, to media servers for encrypted files, and directly to other browsers for calls and transfers.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
+.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
+.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
+.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
+.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
+.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
+.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
+.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
+.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+</style>
+<rect class="panel" x="1" y="1" width="958" height="518" rx="16"/>
+<path class="lan" d="M248,144 L296,144"/>
+<path fill="#5d6a59" d="M296,144 L283.2,152 L283.2,136 z"/>
+<path class="lan" d="M512,144 L560,144"/>
+<path fill="#5d6a59" d="M560,144 L547.2,152 L547.2,136 z"/>
+<path class="lan" d="M668,184 L668,216 L480,216 L480,252"/>
+<path fill="#5d6a59" d="M480,252 L472,239.2 L488,239.2 z"/>
+<path class="tun" d="M377.6,344 L160,408"/><path class="tunc" d="M377.6,344 L160,408"/>
+<path fill="#2a5713" d="M160,408 L173.781,392.481 L179.989,413.587 z"/>
+<path class="tun" d="M480,344 L480,408"/><path class="tunc" d="M480,344 L480,408"/>
+<path fill="#2a5713" d="M480,408 L469,390.4 L491,390.4 z"/>
+<path class="tun" d="M582.4,344 L800,408"/><path class="tunc" d="M582.4,344 L800,408"/>
+<path fill="#2a5713" d="M800,408 L780.011,413.587 L786.219,392.481 z"/>
+<rect class="machine" x="32" y="104" width="216" height="80" rx="8"/>
+<text class="b" x="140" y="140" text-anchor="middle">kiwi-framework</text>
+<text class="d" x="140" y="160" text-anchor="middle">the engine</text>
+<rect class="machine" x="296" y="104" width="216" height="80" rx="8"/>
+<text class="b" x="404" y="140" text-anchor="middle">Armory, or your own</text>
+<text class="d" x="404" y="160" text-anchor="middle">name, look, apps</text>
+<rect class="machine" x="560" y="104" width="216" height="80" rx="8"/>
+<text class="b" x="668" y="140" text-anchor="middle">A web server</text>
+<text class="d" x="668" y="160" text-anchor="middle">hands out the files</text>
+<rect class="master" x="330" y="252" width="300" height="92" rx="12"/>
+<text class="b w" x="480" y="285" text-anchor="middle">Your browser</text>
+<text class="wd" x="480" y="305" text-anchor="middle">everything runs here, and</text>
+<text class="wd" x="480" y="323" text-anchor="middle">encrypts what is private</text>
+<rect class="web" x="48" y="410" width="224" height="76" rx="8"/>
+<text class="b" x="160" y="444" text-anchor="middle">Relays</text>
+<text class="d" x="160" y="464" text-anchor="middle">posts, chats, lists</text>
+<rect class="web" x="368" y="410" width="224" height="76" rx="8"/>
+<text class="b" x="480" y="444" text-anchor="middle">Media servers</text>
+<text class="d" x="480" y="464" text-anchor="middle">encrypted files</text>
+<rect class="device" x="688" y="410" width="224" height="76" rx="18"/>
+<text class="b" x="800" y="444" text-anchor="middle">Other browsers</text>
+<text class="d" x="800" y="464" text-anchor="middle">calls, direct transfers</text>
+<text class="ttl" x="32" y="46">How a hub comes to you, and where your data is</text>
+<text class="sub" x="32" y="72">The web server only hands out the app. What is private is encrypted in your browser before it leaves.</text>
+</svg>

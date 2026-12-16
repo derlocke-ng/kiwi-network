@@ -121,9 +121,8 @@ sets up and configures provider modules.
 ## On a kiwi-server machine
 
 The kiwi-proxy repository also contains a module for kiwi-server. With it, a
-kiwi-server machine hosts exits for the whole mesh, which is the private
-WireGuard network that connects your kiwi-server machines. The module runs
-one gateway for each exit and publishes it on the host's mesh address. Its
+kiwi-server machine hosts exits for everyone on your VPN. The module runs
+one gateway for each exit and publishes it on the machine's VPN address. Its
 documentation says that the module is not in kiwi-server's source tree yet
 and that it has not been run on a machine. Provider modules only work on the
 desktop and do not run on a kiwi-server machine.

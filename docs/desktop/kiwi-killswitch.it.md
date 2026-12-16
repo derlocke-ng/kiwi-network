@@ -25,14 +25,7 @@ un’altra strada.
   l’altra appartiene a root.
 - Funziona con GNOME Shell dalla versione 45 alla 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
+![The switch, the app and the command ask one system service, which lets only the VPN pass](../assets/pictures/killswitch.svg)
 
 Un’estensione di GNOME è un processo senza permessi di root. Non può modificare
 il firewall, e non deve poterlo fare. Per questo è il daemon a occuparsi di

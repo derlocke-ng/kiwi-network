@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" role="img" aria-labelledby="network-t network-d">
+<title id="network-t">Everything meets at the master</title>
+<desc id="network-d">A star. In the middle is the master, a rented server. A phone and a laptop on the road, the machines papaya and lime at home and the machine lychee at your parents&#x27; each keep one encrypted connection to it. No two of them are connected directly. A TV at home uses lime, the gateway, and needs no app.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
+.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
+.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
+.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
+.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
+.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
+.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
+.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
+.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+</style>
+<rect class="panel" x="1" y="1" width="958" height="658" rx="16"/>
+<rect class="reg" x="24" y="440" width="912" height="190" rx="12"/><text class="rl" x="40" y="464">AT HOME</text>
+<rect class="reg" x="700" y="130" width="236" height="250" rx="12"/><text class="rl" x="716" y="154">AT YOUR PARENTS&#x27; HOME</text>
+<rect class="reg" x="24" y="130" width="236" height="250" rx="12"/><text class="rl" x="40" y="154">ON THE ROAD</text>
+<path class="tun" d="M236,206 L352,226"/><path class="tunc" d="M236,206 L352,226"/>
+<path fill="#2a5713" d="M352,226 L332.787,233.85 L336.525,212.17 z"/>
+<path class="tun" d="M236,318 L352,262"/><path class="tunc" d="M236,318 L352,262"/>
+<path fill="#2a5713" d="M352,262 L340.933,279.558 L331.368,259.746 z"/>
+<path class="tun" d="M724,244 L610,244"/><path class="tunc" d="M724,244 L610,244"/>
+<path fill="#2a5713" d="M610,244 L627.6,233 L627.6,255 z"/>
+<path class="tun" d="M300,480 L420,306"/><path class="tunc" d="M300,480 L420,306"/>
+<path fill="#2a5713" d="M420,306 L419.063,326.734 L400.953,314.243 z"/>
+<path class="tun" d="M560,480 L520,306"/><path class="tunc" d="M560,480 L520,306"/>
+<path fill="#2a5713" d="M520,306 L534.664,320.688 L513.223,325.617 z"/>
+<path class="lan" d="M770,530 L672,530"/>
+<path fill="#5d6a59" d="M672,530 L684.8,522 L684.8,538 z"/>
+<path class="lan" d="M412,540 L448,540"/>
+<rect class="master" x="352" y="176" width="256" height="128" rx="12"/>
+<text class="b w" x="480" y="218" text-anchor="middle">Master</text>
+<text class="wd" x="480" y="238" text-anchor="middle">your rented server</text>
+<text class="wd" x="480" y="256" text-anchor="middle">passes everything on,</text>
+<text class="wd" x="480" y="274" text-anchor="middle">knows every name</text>
+<rect class="device" x="48" y="168" width="188" height="72" rx="18"/>
+<text class="b" x="142" y="200" text-anchor="middle">Phone</text>
+<text class="d" x="142" y="220" text-anchor="middle">with Kiwi</text>
+<rect class="device" x="48" y="282" width="188" height="72" rx="18"/>
+<text class="b" x="142" y="314" text-anchor="middle">Laptop</text>
+<text class="d" x="142" y="334" text-anchor="middle">in a hotel</text>
+<rect class="machine" x="724" y="208" width="188" height="72" rx="8"/>
+<text class="b" x="818" y="240" text-anchor="middle">lychee</text>
+<text class="d" x="818" y="260" text-anchor="middle">keeps your backups</text>
+<rect class="machine" x="188" y="482" width="224" height="96" rx="8"/>
+<text class="b" x="300" y="526" text-anchor="middle">papaya</text>
+<text class="d" x="300" y="546" text-anchor="middle">files, photos, passwords</text>
+<rect class="machine" x="448" y="482" width="224" height="96" rx="8"/>
+<text class="b" x="560" y="517" text-anchor="middle">lime</text>
+<text class="d" x="560" y="537" text-anchor="middle">the gateway: blocks ads,</text>
+<text class="d" x="560" y="555" text-anchor="middle">takes the home along</text>
+<rect class="device" x="770" y="494" width="142" height="72" rx="18"/>
+<text class="b" x="841" y="526" text-anchor="middle">TV</text>
+<text class="d" x="841" y="546" text-anchor="middle">needs no app</text>
+<text class="ttl" x="32" y="46">Everything meets at the master</text>
+<text class="sub" x="32" y="72">Each device and machine keeps one encrypted connection, to your rented server. There is none between two of them.</text>
+<text class="sub" x="480" y="124" text-anchor="middle">the only one the Internet can see</text>
+<text class="sub" x="48" y="610" text-anchor="start">Your router at home needs no open port: the machines open the connection themselves.</text>
+</svg>

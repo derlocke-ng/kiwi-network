@@ -23,14 +23,7 @@ nenhum tráfego possa sair do computador por fora dela.
   outra pertence ao root.
 - Funciona com o GNOME Shell 45 a 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
+![The switch, the app and the command ask one system service, which lets only the VPN pass](../assets/pictures/killswitch.svg)
 
 Uma extensão do GNOME é um processo sem permissões de root. Não pode alterar a
 firewall, e não deve poder. Por isso, é o daemon que faz todo o bloqueio, e a

@@ -13,8 +13,7 @@ are three ways to run one:
   own name, relays and choice of apps. You can publish it on any static host.
 - **Run the hub container.** For example, you can run it inside your own Kiwi
   Network together with your own relay. The result is a private hub that can
-  only be reached from the mesh, which is the private network that joins your
-  machines.
+  only be reached on your VPN, the private network that joins your machines.
 
 ## Kinds of hub
 
@@ -115,12 +114,12 @@ this. The `nostr-relay` module runs the relay software strfry at
 `relay.<host>`. The `hub` module runs this container image, with Armory by
 default, at `hub.<host>`.
 
-Both are private by default. They can be reached from the mesh only, and they
-use the fleet's certificate. For a semi-public hub, add `public_relays` and
+Both are private by default. They can be reached on your VPN only, and they use your
+network's certificate. For a semi-public hub, add `public_relays` and
 `public_mounts`. For a public hub, add `reverse-proxy.public`, which gets Let's
 Encrypt certificates.
 
-The relay of a public hub accepts posts from the mesh. From the Internet it
+The relay of a public hub accepts posts from your VPN. From the Internet it
 accepts posts only from members who prove that they hold their key (NIP-42).
 Members are the people on the list that the admins (`write_pubkeys`) sign. With
 `members: registered`, a member is anyone who has an account on the hub. See

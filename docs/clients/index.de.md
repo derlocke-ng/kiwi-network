@@ -22,12 +22,7 @@ Host selbst ändert sich nichts.
 | [**kiwi-fox**](kiwi-fox.md) | **Browser-Profile, die einen Exit nutzen.** In jedem Profil läuft Camoufox, Firefox oder Tor Browser, und jedes hat seinen eigenen Speicher |
 | [**Provider-Module**](providers.md) | Module, die Exits über Tor, ein VPN (mit gluetun), 9proxy oder Mysterium anlegen. Mit Tor und Mysterium kommst du schnell an weitere IP-Adressen, was zum Testen praktisch ist |
 
-```
- client A: socks5://…  ─┐                                   ┌─ box "client-a" (Fedora: ssh, ansible, dnf …)
- client B: socks5://…  ─┼─ kiwi-proxy exits ─▶ gateways ───┼─ browser profile "client-b"
- Tor / Mysterium / VPN ─┘   one per upstream   only route   └─ curl, mail, any app: socks5h://127.0.0.1:1082
-                                               is the exit
-```
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg)
 
 ## So bleiben die Exits getrennt { #how-it-stays-clean }
 

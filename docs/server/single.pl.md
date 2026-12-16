@@ -18,12 +18,7 @@ skonfigurowana narzędziem kiwi-server i maszyna skonfigurowana tymi dwoma
 narzędziami są identyczne, a w obu przypadkach z tego samego seeda powstają
 te same sekrety.
 
-```
-machine.yaml ──kiwi-modules render──▶ bundle/ ──copy──▶ sudo kiwi-stack apply bundle/
-                                      stack.sh            → podman quadlets (or compose)
-                                      docker-compose.yml  → configs, host units, timers
-                                      quadlets/  configs  → kiwi-stack.target, verify
-```
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine.svg)
 
 ## Generowanie konfiguracji maszyny { #render-a-machine }
 

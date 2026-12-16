@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="names-t names-d">
+<title id="names-t">Who answers when you open cloud.papaya.home</title>
+<desc id="names-d">A phone asks the master. A TV at home asks the gateway lime, which asks the master. The master knows every name of your network. Names of the Internet it asks for through the way out, encrypted, and names of advertising and tracking get no answer.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
+.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
+.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
+.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
+.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
+.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
+.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
+.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
+.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+</style>
+<rect class="panel" x="1" y="1" width="958" height="418" rx="16"/>
+<path class="tun" d="M212,150 L372,172"/><path class="tunc" d="M212,150 L372,172"/>
+<path fill="#2a5713" d="M372,172 L353.066,180.5 L356.062,158.705 z"/>
+<path class="lan" d="M212,296 L252,296"/>
+<path fill="#5d6a59" d="M252,296 L239.2,304 L239.2,288 z"/>
+<path class="tun" d="M402,296 L470,236"/><path class="tunc" d="M402,296 L470,236"/>
+<path fill="#2a5713" d="M470,236 L464.081,255.893 L449.525,239.396 z"/>
+<path class="lan" d="M608,148 L700,136"/>
+<path class="lan" d="M608,186 L700,220"/>
+<path class="lan" d="M608,214 L700,304"/>
+<rect class="device" x="32" y="116" width="180" height="68" rx="18"/>
+<text class="b" x="122" y="146" text-anchor="middle">Phone</text>
+<text class="d" x="122" y="166" text-anchor="middle">on the VPN</text>
+<rect class="device" x="32" y="262" width="180" height="68" rx="18"/>
+<text class="b" x="122" y="292" text-anchor="middle">TV</text>
+<text class="d" x="122" y="312" text-anchor="middle">at home</text>
+<rect class="machine" x="252" y="262" width="150" height="68" rx="8"/>
+<text class="b" x="327" y="292" text-anchor="middle">lime</text>
+<text class="d" x="327" y="312" text-anchor="middle">the gateway</text>
+<rect class="master" x="372" y="116" width="236" height="118" rx="12"/>
+<text class="b w" x="490" y="171" text-anchor="middle">Master</text>
+<text class="wd" x="490" y="191" text-anchor="middle">answers for every name</text>
+<rect class="machine" x="700" y="104" width="228" height="66" rx="8"/>
+<text class="b" x="814" y="133" text-anchor="middle">cloud.papaya.home</text>
+<text class="d" x="814" y="153" text-anchor="middle">yours: it knows where that is</text>
+<rect class="web" x="700" y="188" width="228" height="66" rx="8"/>
+<text class="b" x="814" y="217" text-anchor="middle">wikipedia.org</text>
+<text class="d" x="814" y="237" text-anchor="middle">asked outside, encrypted</text>
+<rect class="out" x="700" y="272" width="228" height="66" rx="10"/>
+<text class="b" x="814" y="301" text-anchor="middle">ads.example.com</text>
+<text class="d" x="814" y="321" text-anchor="middle">blocked: no answer</text>
+<text class="ttl" x="32" y="46">Who answers when you open cloud.papaya.home</text>
+<text class="sub" x="32" y="72">Your own machines answer for names. They block advertising and tracking on the way.</text>
+<text class="sub" x="32" y="388" text-anchor="start">If the master is away, the gateway keeps answering for your home.</text>
+</svg>

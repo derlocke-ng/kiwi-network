@@ -61,12 +61,9 @@ the app grid installs an app with a click.
 
 ## Joining your network
 
-A desktop joins the mesh in the same way as any other device. The mesh is the
-private WireGuard network that connects your servers and devices. The command
-`kiwi-server enroll fleet.yaml laptop --group devices` writes a WireGuard
-configuration file, and you import this file in GNOME Settings. Also import the
-certificate authority (CA) of your fleet, `kiwiCA.pem`, so that the desktop
-trusts the HTTPS certificates of the names in your network. ensconce installs
+A desktop joins your network like any other device:
+[Add a phone or PC](https://kiwi-network.eu/docs/server/kiwi-server/add-devices/). With Kiwi Agent on it, the network also keeps its VPN, its
+certificate and its updates in order. ensconce installs
 every `.pem` file in its `certs/` directory for the whole system.
 
 [kiwi-killswitch](kiwi-killswitch.md) then protects that connection and keeps

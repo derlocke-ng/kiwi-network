@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="killswitch-t killswitch-d">
+<title id="killswitch-t">Who does what in kiwi-killswitch</title>
+<desc id="killswitch-d">On the left your session without special rights: the switch in the quick settings, the app and the command. They ask the service on the right over D-Bus. The service runs as root and is the only one that changes the firewall. Traffic leaves only through the VPN.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
+.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
+.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
+.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
+.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
+.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
+.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
+.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
+.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+</style>
+<rect class="panel" x="1" y="1" width="958" height="398" rx="16"/>
+<rect class="reg" x="440" y="100" width="200" height="270" rx="12"/><text class="rl" x="456" y="124">SYSTEM SERVICE, ROOT</text>
+<rect class="reg" x="24" y="100" width="300" height="270" rx="12"/><text class="rl" x="40" y="124">YOUR SESSION, NO SPECIAL RIGHTS</text>
+<path class="lan" d="M300,166 L464,238"/>
+<path fill="#5d6a59" d="M464,238 L449.064,240.18 L455.496,225.529 z"/>
+<path class="lan" d="M300,244 L464,238"/>
+<path fill="#5d6a59" d="M464,238 L451.501,246.463 L450.916,230.473 z"/>
+<path class="lan" d="M300,322 L464,238"/>
+<path fill="#5d6a59" d="M464,238 L456.254,250.956 L448.96,236.715 z"/>
+<path class="tun" d="M616,206 L760,176"/><path class="tunc" d="M616,206 L760,176"/>
+<path fill="#2a5713" d="M760,176 L745.013,190.358 L740.526,168.821 z"/>
+<path class="net" d="M616,270 L760,300"/>
+<path class="no" d="M676,274 L700,298 M700,274 L676,298"/>
+<rect class="machine" x="48" y="138" width="252" height="58" rx="8"/>
+<text class="b" x="174" y="172" text-anchor="middle">Switch in the top bar</text>
+<rect class="machine" x="48" y="216" width="252" height="58" rx="8"/>
+<text class="b" x="174" y="250" text-anchor="middle">The app</text>
+<rect class="machine" x="48" y="294" width="252" height="58" rx="8"/>
+<text class="b" x="174" y="328" text-anchor="middle">The command</text>
+<rect class="master" x="464" y="180" width="152" height="118" rx="12"/>
+<text class="b w" x="540" y="217" text-anchor="middle">Kill switch</text>
+<text class="wd" x="540" y="237" text-anchor="middle">guards the</text>
+<text class="wd" x="540" y="255" text-anchor="middle">firewall and</text>
+<text class="wd" x="540" y="273" text-anchor="middle">the names</text>
+<rect class="machine" x="760" y="140" width="168" height="72" rx="8"/>
+<text class="b" x="844" y="172" text-anchor="middle">The VPN</text>
+<text class="d" x="844" y="192" text-anchor="middle">may pass</text>
+<rect class="out" x="760" y="264" width="168" height="72" rx="10"/>
+<text class="b" x="844" y="296" text-anchor="middle">Anything else</text>
+<text class="d" x="844" y="316" text-anchor="middle">is stopped</text>
+<text class="ttl" x="32" y="46">Who does what in kiwi-killswitch</text>
+<text class="sub" x="32" y="72">You press a switch. One service behind it guards the firewall, and only that one may change it.</text>
+</svg>

@@ -53,11 +53,7 @@ poza ruchem do jednego celu. Zamiast tego dostawca i gateway są połączone
 przez sieć mostkową rootless Podmana, `kf-providers`, w której każdy moduł ma
 stały adres:
 
-```
-provider container ──── kf-providers bridge ──── gateway ──── box / browser / tool
-(its own way out)                                permits only <provider-ip>:port
-SOCKS5 only
-```
+![A box goes through the gateway to the provider's container, and only there](../assets/pictures/providers.svg)
 
 - **Tor** sam oferuje SOCKS5. kiwi-proxy wysyła osobne dane logowania dla
   każdego exitu, a opcja Tora `IsolateSOCKSAuth` daje wtedy każdemu exitowi

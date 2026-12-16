@@ -22,14 +22,7 @@ ruch nie mógł wyjść z komputera poza nim.
   domowym, druga należy do roota.
 - Działa z GNOME Shell od wersji 45 do 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
+![The switch, the app and the command ask one system service, which lets only the VPN pass](../assets/pictures/killswitch.svg)
 
 Rozszerzenie GNOME to proces bez uprawnień roota. Nie może zmieniać zapory
 i nie powinno móc. Dlatego całe blokowanie wykonuje demon, a interfejs
