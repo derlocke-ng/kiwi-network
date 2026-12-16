@@ -90,7 +90,7 @@ l’intérieur du mesh. Deux réglages ouvrent d’autres ports :
   pages d’administration répondent par une erreur 403 aux requêtes venues de
   l’extérieur. Ce réglage est destiné à un hub ou à un relais public.
 - `vpn-server.unlock_relay` ouvre les ports TCP des
-  [anneaux Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) pour
+  [anneaux Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) pour
   les machines placées derrière un NAT. Tang est un serveur qui permet à une
   machine dont le disque est chiffré de déverrouiller ce disque au démarrage,
   et un anneau est un serveur Tang avec ses propres clés.
@@ -202,7 +202,7 @@ Elle est répartie entre plusieurs réglages (`mesh_subnet`, les réglages
 | Clients wg-easy | `10.8.0.0/24` ; le serveur est `10.8.0.1` |
 | Groupes de clients | `10.8.1.0/24` … `10.8.4.0/24` |
 | Réseau de la stack | `172.64.0.0/24` sur un master, `172.128.0.0/24` sur un node |
-| MTU WireGuard | `1376` (`wg_mtu`), mesurée avec [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| MTU WireGuard | `1376` (`wg_mtu`), mesurée avec [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | MTU du bridge de la stack | `1500` (`bridge_mtu`) |
 
 La stack d’une machine est l’ensemble des conteneurs que font tourner ses
