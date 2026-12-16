@@ -1,7 +1,7 @@
 /* Kiwi Network — homepage
-   No web fonts, no external assets. Kiwi green on slate (the owner, 16 December
-   2026: "purple is weird, the logo is ok"), shared with the docs. The logo keeps
-   the kiwi-network icon's own colours. */
+   No web fonts, no external assets. Kiwi green on slate, shared with the docs (the
+   owner's choice, 16 December 2026). The logo is the kiwi-network icon in the same
+   green; the icon itself keeps its purple everywhere else (kiwi-icons). */
 
 :root {
   --bg: hsl(75, 25%, 96%);
