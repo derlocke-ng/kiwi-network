@@ -63,6 +63,13 @@ sources:
           - fleet.md
           - roles.md
           - modules.md
+      - In detail:
+          - machines-reference.md
+          - network-reference.md
+          - backups-reference.md
+          - recovery-reference.md
+          - security-reference.md
+          - gui-reference.md
   - repo: derlocke-ng/kiwi-app
     overview: server/kiwi.md
     groups:
