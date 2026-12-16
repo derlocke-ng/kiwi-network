@@ -1,5 +1,5 @@
 /* Kiwi Network docs — the homepage's look on MkDocs Material.
-   One accent from the kiwi-network icon (kiwi-icons), a light header,
+   Kiwi green on slate as the homepage, a light header,
    system fonts, nothing fetched from third parties. */
 
 :root {
@@ -10,57 +10,57 @@
 
 /* ---------- light ---------- */
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #fcfbfe;
-  --md-default-fg-color: #1d1a29;
-  --md-default-fg-color--light: #5d596c;
-  --md-default-fg-color--lighter: #9b96ab;
-  --md-default-fg-color--lightest: #e7e3f0;
+  --md-default-bg-color: hsl(80, 30%, 98%);
+  --md-default-fg-color: hsl(210, 25%, 14%);
+  --md-default-fg-color--light: hsl(210, 10%, 38%);
+  --md-default-fg-color--lighter: hsl(210, 8%, 58%);
+  --md-default-fg-color--lightest: hsl(85, 14%, 87%);
 
-  --md-primary-fg-color: #f7f6fb;          /* header background */
-  --md-primary-fg-color--light: #efedf6;
-  --md-primary-fg-color--dark: #efedf6;
-  --md-primary-bg-color: #1d1a29;          /* header text */
-  --md-primary-bg-color--light: #5d596c;
+  --md-primary-fg-color: hsl(75, 25%, 96%);          /* header background */
+  --md-primary-fg-color--light: hsl(80, 20%, 92%);
+  --md-primary-fg-color--dark: hsl(80, 20%, 92%);
+  --md-primary-bg-color: hsl(210, 25%, 14%);          /* header text */
+  --md-primary-bg-color--light: hsl(210, 10%, 38%);
 
-  --md-accent-fg-color: #6f57ab;
-  --md-accent-fg-color--transparent: rgba(111, 87, 171, .10);
-  --md-typeset-a-color: #5b4590;
+  --md-accent-fg-color: hsl(92, 48%, 40%);
+  --md-accent-fg-color--transparent: hsla(92, 55%, 38%, 0.12);
+  --md-typeset-a-color: hsl(92, 60%, 27%);
 
-  --md-code-bg-color: #f3f1f9;
-  --md-code-fg-color: #2a2438;
+  --md-code-bg-color: hsl(80, 18%, 94%);
+  --md-code-fg-color: hsl(210, 24%, 18%);
   --kiwi-surface: #ffffff;
-  --kiwi-border: #e1ddec;
-  --kiwi-soft: rgba(111, 87, 171, .08);
-  --kiwi-button: #5b4590;
-  --kiwi-button-hover: #37275b;
+  --kiwi-border: hsl(85, 12%, 82%);
+  --kiwi-soft: hsla(92, 55%, 38%, .08);
+  --kiwi-button: hsl(92, 60%, 27%);
+  --kiwi-button-hover: hsl(92, 62%, 22%);
 }
 
 /* ---------- dark ---------- */
 [data-md-color-scheme="slate"] {
-  --md-hue: 260;
-  --md-default-bg-color: #121019;
-  --md-default-fg-color: #ece9f5;
-  --md-default-fg-color--light: #aaa4bb;
-  --md-default-fg-color--lighter: #7b7590;
-  --md-default-fg-color--lightest: #2a2638;
+  --md-hue: 210;
+  --md-default-bg-color: hsl(210, 22%, 8%);
+  --md-default-fg-color: hsl(80, 18%, 92%);
+  --md-default-fg-color--light: hsl(210, 10%, 68%);
+  --md-default-fg-color--lighter: hsl(210, 9%, 50%);
+  --md-default-fg-color--lightest: hsl(210, 14%, 19%);
 
-  --md-primary-fg-color: #17141f;
-  --md-primary-fg-color--light: #1c1926;
-  --md-primary-fg-color--dark: #1c1926;
-  --md-primary-bg-color: #ece9f5;
-  --md-primary-bg-color--light: #aaa4bb;
+  --md-primary-fg-color: hsl(210, 20%, 10.5%);
+  --md-primary-fg-color--light: hsl(210, 18%, 12.5%);
+  --md-primary-fg-color--dark: hsl(210, 18%, 12.5%);
+  --md-primary-bg-color: hsl(80, 18%, 92%);
+  --md-primary-bg-color--light: hsl(210, 10%, 68%);
 
-  --md-accent-fg-color: #c4abff;
-  --md-accent-fg-color--transparent: rgba(196, 171, 255, .12);
-  --md-typeset-a-color: #c4abff;
+  --md-accent-fg-color: hsl(88, 55%, 62%);
+  --md-accent-fg-color--transparent: hsla(88, 55%, 60%, 0.14);
+  --md-typeset-a-color: hsl(88, 55%, 62%);
 
-  --md-code-bg-color: #1c1926;
-  --md-code-fg-color: #e4dff2;
-  --kiwi-surface: #1c1926;
-  --kiwi-border: #312c41;
-  --kiwi-soft: rgba(196, 171, 255, .08);
-  --kiwi-button: #6f57ab;
-  --kiwi-button-hover: #5b4590;
+  --md-code-bg-color: hsl(210, 18%, 12.5%);
+  --md-code-fg-color: hsl(80, 16%, 86%);
+  --kiwi-surface: hsl(210, 18%, 12.5%);
+  --kiwi-border: hsl(210, 12%, 22%);
+  --kiwi-soft: hsla(88, 55%, 60%, .08);
+  --kiwi-button: hsl(92, 48%, 32%);
+  --kiwi-button-hover: hsl(92, 52%, 26%);
 }
 
 /* ---------- header, tabs, search ---------- */
