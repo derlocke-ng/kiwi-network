@@ -58,6 +58,8 @@ sources:
           - fleet.md
           - roles.md
           - modules.md
+  - repo: derlocke-ng/kiwi-app
+    overview: server/kiwi.md
   - repo: derlocke-ng/kiwi-stack
     overview: server/single.md
   - repo: derlocke-ng/kiwi-modules

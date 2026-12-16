@@ -242,6 +242,7 @@ nav:
       - Routers: network/routers.md
       - kiwi-server:
           - Overview: server/index.md
+      - Kiwi, the Android app: server/kiwi.md
       - One machine without a fleet: server/single.md
   - Hubs:
       - Hubs, not platforms: people/index.md
