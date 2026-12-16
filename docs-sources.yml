@@ -43,8 +43,11 @@ sources:
           - examples.md
       - Every day:
           - using.md
+          - add-devices.md
+          - accounts.md
           - apps.md
           - control.md
+          - status-page.md
           - gui.md
       - Machines and network:
           - machines.md
