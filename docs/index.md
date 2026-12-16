@@ -32,7 +32,7 @@ hide:
 <em>Set up a network →</em>
 </a>
 
-<a href="server/modules/">
+<a href="server/kiwi-server/apps/">
 <strong>Modules</strong>
 <span>The 37 services a machine can run, from WireGuard and Pi-hole to Nextcloud, Vaultwarden, backups and Immich.</span>
 <em>What a node can run →</em>
@@ -68,7 +68,7 @@ lost machines are planned for from the start.
 - **Automatic installation.** Every machine is installed without anyone at the
   keyboard: from its own install image, or directly on a rented server through
   the hosting provider's API. netcup is supported today, and more providers are
-  [planned](server/roadmap.md#more-hosters-and-network-boot).
+  [planned](https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md).
 - **Automatic updates.** Updates are installed automatically. A machine only
   restarts during the hours you have allowed.
 - **A backup every night.** Each machine sends an encrypted backup to a backup

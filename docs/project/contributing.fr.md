@@ -14,7 +14,7 @@ dans le dépôt concerné. La liste des dépôts se trouve sur la page
 - **Un module.** Les modules sont développés dans
   [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules). Un module est un
   dossier qui contient un `module.yaml` et des templates Jinja. Voir
-  [Écrire un module](../server/modules.md#writing-a-module).
+  [Écrire un module](https://kiwi-network.eu/docs/server/kiwi-server/modules/#adding-a-module).
 - **Un hub ou une application de hub.** Forkez
   [Armory](https://github.com/derlocke-ng/armory), créez le squelette d’une
   application avec `npm run new-app`, puis ajoutez votre hub à

@@ -130,7 +130,7 @@ Przekaźnik publicznego huba przyjmuje wpisy z sieci mesh. Z internetu przyjmuje
 je tylko od członków, którzy udowodnią, że mają swój klucz (NIP-42). Członkami
 są osoby z listy, którą podpisują administratorzy (`write_pubkeys`). Przy
 ustawieniu `members: registered` członkiem jest każdy, kto ma konto na hubie.
-Szczegóły znajdziesz w [opisie modułów](../server/modules.md#people).
+Szczegóły znajdziesz w [opisie modułów](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

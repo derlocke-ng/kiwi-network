@@ -32,7 +32,7 @@ hide:
 <em>Mettre en place un réseau →</em>
 </a>
 
-<a href="server/modules/">
+<a href="server/kiwi-server/apps/">
 <strong>Modules</strong>
 <span>Les 37 services qu’une machine peut faire tourner, de WireGuard et Pi-hole à Nextcloud, Vaultwarden, les sauvegardes et Immich.</span>
 <em>Ce qu’un node peut faire tourner →</em>
@@ -70,7 +70,7 @@ panne et les machines perdues sont prévus dès le départ.
   clavier : à partir de sa propre image d’installation, ou directement sur un
   serveur loué, par l’API de l’hébergeur. netcup est pris en charge
   aujourd’hui, et d’autres hébergeurs sont
-  [prévus](server/roadmap.md#more-hosters-and-network-boot).
+  [prévus](https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md).
 - **Mises à jour automatiques.** Les mises à jour s’installent toutes seules.
   Une machine ne redémarre que pendant les heures que vous avez autorisées.
 - **Une sauvegarde chaque nuit.** Chaque machine envoie une sauvegarde chiffrée

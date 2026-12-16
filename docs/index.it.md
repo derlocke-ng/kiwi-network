@@ -32,7 +32,7 @@ hide:
 <em>Crea la tua rete →</em>
 </a>
 
-<a href="server/modules/">
+<a href="server/kiwi-server/apps/">
 <strong>Moduli</strong>
 <span>I 37 servizi che una macchina può eseguire: da WireGuard e Pi-hole a Nextcloud, Vaultwarden, i backup e Immich.</span>
 <em>Che cosa può fare un node →</em>
@@ -69,7 +69,7 @@ Intrusioni, dischi guasti e macchine perse sono messi in conto fin dall’inizio
   alla tastiera: dalla propria immagine di installazione, oppure direttamente su
   un server a noleggio, tramite l’API del provider di hosting. Oggi funziona con
   netcup, e altri provider sono
-  [previsti](server/roadmap.md#more-hosters-and-network-boot).
+  [previsti](https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md).
 - **Aggiornamenti automatici.** Gli aggiornamenti vengono installati senza che
   tu debba fare nulla. Una macchina si riavvia soltanto nelle ore che hai
   autorizzato.

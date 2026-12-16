@@ -77,7 +77,7 @@ richieste.
   atomica, e in nessun momento intermedio il kill switch viene disarmato.
 - **kiwi-node fidati.** La tua rete può avere un gateway che fa già passare il
   tuo traffico in un tunnel. In una rete Kiwi è un
-  [node gateway](../server/roles.md#node). Sulla sua rete un gateway del genere
+  [node gateway](https://kiwi-network.eu/docs/server/kiwi-server/roles/). Sulla sua rete un gateway del genere
   può prendere il posto della VPN. Il kill switch lo riconosce dal suo indirizzo
   IP **e** dal suo indirizzo MAC. Questa funzione va attivata da te: il kill
   switch non decide mai da solo che un gateway è fidato.

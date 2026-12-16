@@ -56,6 +56,9 @@ jobs:
           # Docs under /docs
           cp -a build/docs/. build/public/docs/
 
+          # Old addresses lead to the pages that replaced them
+          python tools/redirects.py build/public
+
           # The newest releases wherever a page names one
           grep -rlZ 'data-release=' build/public --include='*.html' | xargs -0 -r python tools/releases.py
 

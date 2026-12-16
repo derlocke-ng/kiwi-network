@@ -14,7 +14,7 @@ dem Repository, um das es geht. Eine Liste aller Repositories findest du unter
 - **Ein Modul.** Module werden in
   [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules) entwickelt. Ein
   Modul ist ein Verzeichnis mit einer `module.yaml` und Jinja-Vorlagen. Siehe
-  [Ein eigenes Modul schreiben](../server/modules.md#writing-a-module).
+  [Ein eigenes Modul schreiben](https://kiwi-network.eu/docs/server/kiwi-server/modules/#adding-a-module).
 - **Ein Hub oder eine App für Hubs.** Forke
   [Armory](https://github.com/derlocke-ng/armory), leg mit `npm run new-app` das
   Grundgerüst einer App an und trag deinen Hub in

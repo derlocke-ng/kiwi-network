@@ -13,7 +13,7 @@ w repozytorium, którego dotyczą. Lista repozytoriów jest na stronie
 - **Moduł.** Moduły są rozwijane w repozytorium
   [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules). Moduł to
   folder z plikiem `module.yaml` i szablonami Jinja. Zobacz
-  [Własny moduł](../server/modules.md#writing-a-module).
+  [Własny moduł](https://kiwi-network.eu/docs/server/kiwi-server/modules/#adding-a-module).
 - **Hub albo aplikacja dla huba.** Zrób fork
   [Armory](https://github.com/derlocke-ng/armory), utwórz szkielet aplikacji
   poleceniem `npm run new-app` i dodaj swój hub do

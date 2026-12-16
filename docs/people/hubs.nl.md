@@ -129,7 +129,7 @@ De relay van een openbare hub accepteert berichten vanuit de mesh. Vanaf
 internet accepteert hij alleen berichten van leden die aantonen dat ze hun
 sleutel hebben (NIP-42). Leden zijn de mensen op een lijst die de beheerders
 (`write_pubkeys`) hebben ondertekend. Met `members: registered` is iedereen met een
-account op de hub lid. Zie het [overzicht van de modules](../server/modules.md#people).
+account op de hub lid. Zie het [overzicht van de modules](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

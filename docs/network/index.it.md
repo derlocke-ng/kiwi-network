@@ -89,7 +89,7 @@ soltanto dall’interno della mesh. Due impostazioni aprono altre porte:
   da fuori le pagine di amministrazione rispondono con l’errore 403. È
   un’impostazione pensata per un hub o un relay pubblico.
 - `vpn-server.unlock_relay` apre le porte TCP degli
-  [anelli Tang](../server/operations.md#encrypted-disks-and-unlocking) per le
+  [anelli Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) per le
   macchine dietro NAT. Tang è un server che permette a una macchina con il
   disco cifrato di sbloccarlo all’avvio, e un anello è un server Tang con le
   proprie chiavi.
@@ -149,7 +149,7 @@ Il ruolo `node` ha tre preset, cioè tre elenchi di moduli già pronti:
 
 Su un node possono girare anche i backup, un server di backup e Tang.
 OpenCloud, Immich e Paperless-ngx sono inclusi perché tu possa provarli. Vedi
-l’[elenco dei moduli](../server/modules.md).
+l’[elenco dei moduli](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 I servizi di un node si raggiungono dalla sua LAN e all’**indirizzo del node
 nella mesh** (per esempio `10.8.0.25`). Il traffico che dalla mesh arriva a
@@ -200,7 +200,7 @@ Il file fleet le imposta tutte.
 | Client di wg-easy | `10.8.0.0/24`; il server è `10.8.0.1` |
 | Gruppi di client | `10.8.1.0/24` … `10.8.4.0/24` |
 | Rete dello stack | `172.64.0.0/24` su un master, `172.128.0.0/24` su un node |
-| MTU di WireGuard | `1376` (`wg_mtu`), misurata con [`kiwi-server mtu`](../server/operations.md#tunnel-mtu) |
+| MTU di WireGuard | `1376` (`wg_mtu`), misurata con [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
 | MTU del bridge dello stack | `1500` (`bridge_mtu`) |
 
 Lo stack di una macchina è l’insieme dei container eseguiti dai suoi moduli.
@@ -217,7 +217,7 @@ ottiene un nuovo indirizzo di uscita. Il secondo è l’**aggiornamento
 settimanale**, la domenica alle 00:00: esegue `podman auto-update`, purché sia
 impostato `auto_update: registry`. Anche il sistema operativo si aggiorna da
 solo, e si riavvia soltanto
-[nelle ore che hai autorizzato](../server/machines.md#updates).
+[nelle ore che hai autorizzato](https://kiwi-network.eu/docs/server/kiwi-server/machines/#updates).
 
 ## Un’intera LAN nella mesh { #a-whole-lan-in-the-mesh }
 

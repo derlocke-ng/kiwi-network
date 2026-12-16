@@ -72,7 +72,7 @@ blocking, and the user interface only sends requests to the daemon.
   transaction, and the kill switch is not disarmed at any moment in between.
 - **Trusted kiwi-nodes.** Your network may have a gateway that already sends
   your traffic through a tunnel. In a Kiwi network this is a
-  [gateway node](../server/roles.md#node). On its own network, such a gateway
+  [gateway node](https://kiwi-network.eu/docs/server/kiwi-server/roles/). On its own network, such a gateway
   can take the place of the VPN. The kill switch recognises it by its IP
   address **and** its MAC address. You have to turn this on yourself. The kill
   switch never decides on its own that a gateway is trusted.

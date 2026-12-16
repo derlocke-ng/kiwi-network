@@ -32,7 +32,7 @@ hide:
 <em>Zbuduj własną sieć →</em>
 </a>
 
-<a href="server/modules/">
+<a href="server/kiwi-server/apps/">
 <strong>Moduły</strong>
 <span>37 usług, które może uruchamiać maszyna: od serwera WireGuard i Pi-hole po Nextcloud, Vaultwarden, kopie zapasowe i Immich.</span>
 <em>Co może uruchamiać node →</em>
@@ -69,7 +69,7 @@ włamania, awarie dysków i utrata sprzętu, i jest na to przygotowany plan.
   klawiaturze: z własnego obrazu instalacyjnego albo bezpośrednio na wynajętym
   serwerze, przez API dostawcy hostingu. Obecnie obsługiwany jest netcup,
   a kolejni dostawcy są
-  [planowani](server/roadmap.md#more-hosters-and-network-boot).
+  [planowani](https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md).
 - **Automatyczne aktualizacje.** Aktualizacje instalują się same. Maszyna
   uruchamia się ponownie tylko w godzinach, na które pozwolisz.
 - **Kopia zapasowa co noc.** Każda maszyna wysyła zaszyfrowaną kopię zapasową

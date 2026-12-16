@@ -89,7 +89,7 @@ indicato da `runtime` nel bundle: podman 4.4+ con catatonit, oppure docker con
 il plugin compose. Su Debian, podman lo installa kiwi-stack.
 
 `apply` fa con uno stack la stessa cosa che fa un ruolo di kiwi-server (vedi
-[Macchine](machines.md#apply)), con una differenza: non imposta il nome host né
+[Macchine](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), con una differenza: non imposta il nome host né
 il fuso orario. Puoi ripeterlo quante volte vuoi, e applicare di nuovo lo
 stesso bundle non cambia nulla. Non esiste un modo per tornare indietro
 (rollback). Per recuperare i dati usa `kiwi-stack restore` del modulo di

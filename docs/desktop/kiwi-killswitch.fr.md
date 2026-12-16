@@ -80,7 +80,7 @@ des demandes.
   désarmé à aucun moment entre les deux.
 - **kiwi-nodes de confiance.** Il se peut que votre réseau ait une passerelle
   qui fait déjà passer votre trafic par un tunnel. Dans un Kiwi Network, c’est
-  un [node passerelle](../server/roles.md#node). Sur son propre réseau, une
+  un [node passerelle](https://kiwi-network.eu/docs/server/kiwi-server/roles/). Sur son propre réseau, une
   telle passerelle peut remplacer le VPN. Le kill switch la reconnaît à son
   adresse IP **et** à son adresse MAC. C’est à vous d’activer cette option : le
   kill switch ne décide jamais de lui-même qu’une passerelle est de confiance.

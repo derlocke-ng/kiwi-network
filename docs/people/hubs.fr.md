@@ -135,7 +135,7 @@ Internet, il n’accepte que celles des membres qui prouvent qu’ils détiennen
 leur clé (NIP-42). Les membres sont les personnes inscrites sur la liste que
 signent les administrateurs (`write_pubkeys`). Avec `members: registered`, est
 membre toute personne qui a un compte sur le hub. Voir la
-[référence des modules](../server/modules.md#people).
+[référence des modules](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

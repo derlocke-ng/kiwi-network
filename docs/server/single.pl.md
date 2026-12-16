@@ -89,7 +89,7 @@ wskazuje `runtime` w paczce: albo podmana 4.4+ z catatonit, albo dockera
 z wtyczką compose. Na Debianie kiwi-stack sam instaluje podmana.
 
 `apply` robi ze stackiem to samo co rola kiwi-server (zobacz
-[Maszyny](machines.md#apply)), tylko nie ustawia nazwy hosta ani strefy
+[Maszyny](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), tylko nie ustawia nazwy hosta ani strefy
 czasowej. Polecenie można powtarzać: ponowne zastosowanie tej samej paczki niczego
 nie zmienia. Nie ma wycofywania zmian. Dane przywrócisz poleceniem
 `kiwi-stack restore` z modułu backup, a starszą konfigurację, stosując starszą

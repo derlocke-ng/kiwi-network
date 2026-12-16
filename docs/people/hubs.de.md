@@ -135,7 +135,7 @@ Internet nimmt es Beiträge nur von Mitgliedern an, die nachweisen, dass sie
 ihren Schlüssel besitzen (NIP-42). Mitglieder sind die Leute auf der Liste, die
 die Admins (`write_pubkeys`) signieren. Mit `members: registered` ist jeder
 Mitglied, der ein Konto auf dem Hub hat. Mehr dazu in der
-[Modulreferenz](../server/modules.md#people).
+[Modulreferenz](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

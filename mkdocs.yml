@@ -76,12 +76,6 @@ plugins:
           DNS, names & certificates: DNS, Namen & Zertifikate
           Routers: Router
           Overview: Überblick
-          The fleet file: Die Fleet-Datei
-          Roles: Rollen
-          Modules: Module
-          Machines: Maschinen
-          Operations: Betrieb
-          Roadmap: Ausblick
           One machine without a fleet: Eine Maschine ohne Fleet
           Hubs, not platforms: Hubs statt Plattformen
           The framework's apps: Die Apps des Frameworks
@@ -104,10 +98,6 @@ plugins:
           DNS, names & certificates: DNS, noms et certificats
           Routers: Routeurs
           Overview: Vue d’ensemble
-          The fleet file: Le fichier fleet
-          Roles: Rôles
-          Operations: Exploitation
-          Roadmap: Feuille de route
           One machine without a fleet: Une machine sans fichier fleet
           Hubs, not platforms: Des hubs, pas des plateformes
           The framework's apps: Les applications du framework
@@ -130,11 +120,6 @@ plugins:
           How it works: Cómo funciona
           DNS, names & certificates: DNS, nombres y certificados
           Overview: Visión general
-          The fleet file: El archivo fleet
-          Modules: Módulos
-          Machines: Máquinas
-          Operations: Administración
-          Roadmap: Hacia dónde va
           One machine without a fleet: Una sola máquina, sin fleet
           Hubs, not platforms: Hubs, no plataformas
           The framework's apps: Las apps del framework
@@ -157,11 +142,6 @@ plugins:
           DNS, names & certificates: DNS, nomi e certificati
           Routers: Router
           Overview: Panoramica
-          The fleet file: Il file fleet
-          Roles: Ruoli
-          Modules: Moduli
-          Machines: Macchine
-          Operations: Gestione
           One machine without a fleet: Una macchina senza fleet
           Hubs: Hub
           Hubs, not platforms: Hub, non piattaforme
@@ -184,9 +164,6 @@ plugins:
           How it works: Zo werkt het
           DNS, names & certificates: DNS, namen en certificaten
           Overview: Overzicht
-          The fleet file: Het fleetbestand
-          Roles: Rollen
-          Operations: Beheer
           One machine without a fleet: Eén machine zonder fleet
           Hubs, not platforms: Hubs in plaats van platforms
           The framework's apps: De apps van het framework
@@ -208,12 +185,6 @@ plugins:
           DNS, names & certificates: DNS, nazwy i certyfikaty
           Routers: Routery
           Overview: Przegląd
-          The fleet file: Plik fleet
-          Roles: Role
-          Modules: Moduły
-          Machines: Maszyny
-          Operations: Eksploatacja
-          Roadmap: Plany rozwoju
           One machine without a fleet: Jedna maszyna bez pliku fleet
           Hubs: Huby
           Hubs, not platforms: Huby, nie platformy
@@ -236,12 +207,6 @@ plugins:
           How it works: Como funciona
           DNS, names & certificates: DNS, nomes e certificados
           Overview: Visão geral
-          The fleet file: O ficheiro fleet
-          Roles: Funções
-          Modules: Módulos
-          Machines: Máquinas
-          Operations: Operação
-          Roadmap: Roteiro
           One machine without a fleet: Uma máquina sem ficheiro fleet
           Hubs, not platforms: Hubs, não plataformas
           The framework's apps: As aplicações do framework
@@ -277,12 +242,6 @@ nav:
       - Routers: network/routers.md
       - kiwi-server:
           - Overview: server/index.md
-          - The fleet file: server/fleet.md
-          - Roles: server/roles.md
-          - Modules: server/modules.md
-          - Machines: server/machines.md
-          - Operations: server/operations.md
-          - Roadmap: server/roadmap.md
       - One machine without a fleet: server/single.md
   - Hubs:
       - Hubs, not platforms: people/index.md

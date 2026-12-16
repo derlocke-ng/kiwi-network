@@ -14,7 +14,7 @@ repository waar ze over gaan. Alle repository’s vind je op
 - **Een module.** Modules worden ontwikkeld in
   [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules). Een module is
   een map met een `module.yaml` en Jinja-templates. Zie
-  [Een module schrijven](../server/modules.md#writing-a-module).
+  [Een module schrijven](https://kiwi-network.eu/docs/server/kiwi-server/modules/#adding-a-module).
 - **Een hub of een app voor een hub.** Fork
   [Armory](https://github.com/derlocke-ng/armory), maak met `npm run new-app`
   het skelet van een app aan en voeg je hub toe aan
