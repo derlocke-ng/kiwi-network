@@ -1,5 +1,8 @@
 # Betrieb
 
+!!! warning ""
+    Diese Seite ist vom November 2026 (kiwi-server 2.71) und teilweise überholt. Die aktuelle, auf Englisch: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Auf dieser Seite geht es um alles, was ansteht, wenn die Maschinen installiert
 sind und laufen: ihren Zustand prüfen, die Secrets sicher verwahren, die Fleet
 und die Daten der Maschinen sichern, verschlüsselte Festplatten entsperren, die

@@ -1,5 +1,8 @@
 # El archivo fleet
 
+!!! warning ""
+    Esta página es de noviembre de 2026 (kiwi-server 2.71) y en parte ya no está al día. La actual, en inglés: [The fleet file](https://kiwi-network.eu/docs/server/kiwi-server/fleet/).
+
 En el archivo fleet, `fleet.yaml`, describes todas las máquinas de tu Kiwi
 Network. Para cada máquina, el archivo indica qué sistema operativo recibe,
 para qué se usa y cómo se configuran sus servicios. kiwi-server construye todas las máquinas a

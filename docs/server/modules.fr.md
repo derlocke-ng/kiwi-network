@@ -1,5 +1,8 @@
 # Modules
 
+!!! warning ""
+    Cette page date de novembre 2026 (kiwi-server 2.71) et n'est plus à jour partout. La page actuelle, en anglais : [The module reference](https://kiwi-network.eu/docs/server/kiwi-server/modules/).
+
 Un module est un service que fait tourner une machine de votre Kiwi Network,
 par exemple le serveur VPN, le serveur DNS qui bloque les publicités, Nextcloud
 ou la sauvegarde de chaque nuit. C’est par les modules que vous décidez de ce

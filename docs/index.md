@@ -34,7 +34,7 @@ hide:
 
 <a href="server/modules/">
 <strong>Modules</strong>
-<span>The 20 services a machine can run, from WireGuard and Pi-hole to Nextcloud, Vaultwarden, backups and Immich.</span>
+<span>The 37 services a machine can run, from WireGuard and Pi-hole to Nextcloud, Vaultwarden, backups and Immich.</span>
 <em>What a node can run →</em>
 </a>
 
@@ -93,8 +93,8 @@ Every machine has a role, which decides what it does in the network.
 
 Masters are named after fruit dishes (sorbet, crumble, compote), and nodes after
 fruits (papaya, lychee, quince). The master is the only machine that has to be
-reachable from the Internet. By default it has one open port: WireGuard, on UDP
-51820.
+reachable from the Internet. By default it has two open
+ports: WireGuard on UDP 51820, and SSH with keys only.
 
 ```bash
 kiwi install kiwi-server            # or from a clone: ./install.sh install

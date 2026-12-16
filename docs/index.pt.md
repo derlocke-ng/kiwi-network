@@ -34,7 +34,7 @@ hide:
 
 <a href="server/modules/">
 <strong>Módulos</strong>
-<span>Os 20 serviços que uma máquina pode correr, do WireGuard e do Pi-hole ao Nextcloud, ao Vaultwarden, aos backups e ao Immich.</span>
+<span>Os 37 serviços que uma máquina pode correr, do WireGuard e do Pi-hole ao Nextcloud, ao Vaultwarden, aos backups e ao Immich.</span>
 <em>O que um node pode correr →</em>
 </a>
 
@@ -95,8 +95,8 @@ Cada máquina tem uma função, que define o que ela faz na rede.
 
 Os masters têm nomes de sobremesas de fruta (sorbet, crumble, compote) e os
 nodes têm nomes de frutas (papaya, lychee, quince). O master é a única máquina
-que precisa de estar acessível a partir da Internet. Por predefinição, tem uma
-única porta aberta: a do WireGuard, UDP 51820.
+que precisa de estar acessível a partir da Internet. Por predefinição, tem duas
+portas abertas: WireGuard, UDP 51820, e SSH, só com chaves.
 
 ```bash
 kiwi install kiwi-server            # ou a partir de um clone: ./install.sh install

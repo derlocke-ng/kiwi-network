@@ -1,5 +1,8 @@
 # Eksploatacja
 
+!!! warning ""
+    Ta strona jest z listopada 2026 (kiwi-server 2.71) i częściowo nieaktualna. Aktualna, po angielsku: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Ta strona opisuje pracę, która zaczyna się, gdy maszyny są już zainstalowane
 i działają: sprawdzanie ich stanu, bezpieczne przechowywanie sekretów, kopie
 zapasowe pliku fleet i danych na maszynach, odblokowywanie zaszyfrowanych

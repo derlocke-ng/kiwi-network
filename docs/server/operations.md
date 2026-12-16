@@ -1,5 +1,8 @@
 # Operations
 
+!!! warning ""
+    This page is from November 2026 (kiwi-server 2.71) and partly out of date. The current one: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 This page covers the work that comes after the machines are installed and
 running: checking their health, keeping the secrets safe, backing up the fleet
 and the machines' data, unlocking encrypted disks, tuning the tunnel MTU and

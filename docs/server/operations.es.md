@@ -1,5 +1,8 @@
 # Administración
 
+!!! warning ""
+    Esta página es de noviembre de 2026 (kiwi-server 2.71) y en parte ya no está al día. La actual, en inglés: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Esta página trata del trabajo que viene después, cuando las máquinas ya están
 instaladas y en marcha: comprobar su estado, guardar los secretos a buen
 recaudo, hacer copia de seguridad de la fleet y de los datos de las máquinas,

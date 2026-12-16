@@ -1,5 +1,8 @@
 # Wohin es geht
 
+!!! warning ""
+    Diese Seite ist vom November 2026 (kiwi-server 2.71) und teilweise überholt. Die aktuelle, auf Englisch: [Roadmap](https://kiwi-network.eu/docs/server/kiwi-server/ROADMAP/).
+
 Diese Seite beschreibt, was aus kiwi-server werden soll und welche Teile dieses
 Plans es schon gibt.
 

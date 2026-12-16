@@ -1,5 +1,8 @@
 # Módulos
 
+!!! warning ""
+    Esta página es de noviembre de 2026 (kiwi-server 2.71) y en parte ya no está al día. La actual, en inglés: [The module reference](https://kiwi-network.eu/docs/server/kiwi-server/modules/).
+
 Un módulo es un servicio que puede ejecutar una máquina de tu Kiwi Network, por
 ejemplo el servidor VPN, el servidor DNS con bloqueo de publicidad, Nextcloud o
 la copia de seguridad de cada noche. Con los módulos decides qué hace cada

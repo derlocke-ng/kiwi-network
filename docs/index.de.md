@@ -34,7 +34,7 @@ hide:
 
 <a href="server/modules/">
 <strong>Module</strong>
-<span>Die 20 Dienste, die eine Maschine übernehmen kann – von WireGuard und Pi-hole bis Nextcloud, Vaultwarden, Backups und Immich.</span>
+<span>Die 37 Dienste, die eine Maschine übernehmen kann – von WireGuard und Pi-hole bis Nextcloud, Vaultwarden, Backups und Immich.</span>
 <em>Was ein Node kann →</em>
 </a>
 
@@ -98,8 +98,8 @@ Netzwerk übernimmt.
 
 Master heißen nach Obstgerichten (sorbet, crumble, compote), Nodes nach Früchten
 (papaya, lychee, quince). Der Master ist die einzige Maschine, die aus dem
-Internet erreichbar sein muss. Standardmäßig ist dort genau ein Port offen:
-WireGuard auf UDP 51820.
+Internet erreichbar sein muss. Standardmäßig sind dort zwei Ports offen:
+WireGuard auf UDP 51820 und SSH, nur mit Schlüssel.
 
 ```bash
 kiwi install kiwi-server            # oder aus einem Klon: ./install.sh install

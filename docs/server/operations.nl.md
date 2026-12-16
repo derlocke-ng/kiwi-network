@@ -1,5 +1,8 @@
 # Beheer
 
+!!! warning ""
+    Deze pagina is van november 2026 (kiwi-server 2.71) en deels verouderd. De actuele, in het Engels: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Deze pagina gaat over het werk dat begint zodra de machines zijn geïnstalleerd
 en draaien: nagaan hoe het met ze gaat, de secrets veilig bewaren, back-ups
 maken van de fleet en van de gegevens op de machines, versleutelde schijven

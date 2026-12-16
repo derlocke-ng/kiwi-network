@@ -1,5 +1,8 @@
 # Modules
 
+!!! warning ""
+    Deze pagina is van november 2026 (kiwi-server 2.71) en deels verouderd. De actuele, in het Engels: [The module reference](https://kiwi-network.eu/docs/server/kiwi-server/modules/).
+
 Een module is een dienst die een machine in je Kiwi Network draait,
 bijvoorbeeld de VPN-server, de DNS-server die reclame blokkeert, Nextcloud of
 de nachtelijke back-up. Met modules bepaal je wat elke machine doet. Een

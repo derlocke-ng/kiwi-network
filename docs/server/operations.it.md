@@ -1,5 +1,8 @@
 # Gestione
 
+!!! warning ""
+    Questa pagina è di novembre 2026 (kiwi-server 2.71) e in parte non è più aggiornata. Quella attuale, in inglese: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Questa pagina riguarda il lavoro che viene dopo, quando le macchine sono
 installate e in funzione: controllarne lo stato, custodire i segreti, fare il
 backup della fleet e dei dati delle macchine, sbloccare i dischi cifrati,

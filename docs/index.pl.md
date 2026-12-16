@@ -34,7 +34,7 @@ hide:
 
 <a href="server/modules/">
 <strong>Moduły</strong>
-<span>20 usług, które może uruchamiać maszyna: od serwera WireGuard i Pi-hole po Nextcloud, Vaultwarden, kopie zapasowe i Immich.</span>
+<span>37 usług, które może uruchamiać maszyna: od serwera WireGuard i Pi-hole po Nextcloud, Vaultwarden, kopie zapasowe i Immich.</span>
 <em>Co może uruchamiać node →</em>
 </a>
 
@@ -94,8 +94,8 @@ Każda maszyna ma rolę. Od roli zależy, czym maszyna zajmuje się w sieci.
 
 Mastery noszą nazwy potraw z owoców (sorbet, crumble, compote), a node’y nazwy
 owoców (papaya, lychee, quince). Master to jedyna maszyna, która musi być
-dostępna z internetu. Domyślnie otwarty jest na nim dokładnie jeden port:
-WireGuard, UDP 51820.
+dostępna z internetu. Domyślnie otwarte są na nim dwa porty:
+WireGuard, UDP 51820, oraz SSH, tylko z kluczami.
 
 ```bash
 kiwi install kiwi-server            # albo z klona: ./install.sh install

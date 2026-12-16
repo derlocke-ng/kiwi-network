@@ -1,5 +1,8 @@
 # Machines: installeren, toepassen, bijwerken
 
+!!! warning ""
+    Deze pagina is van november 2026 (kiwi-server 2.71) en deels verouderd. De actuele, in het Engels: [Machines](https://kiwi-network.eu/docs/server/kiwi-server/machines/).
+
 Op deze pagina volg je een machine vanaf haar vermelding in het fleetbestand
 tot een werkend systeem dat zichzelf bijwerkt. kiwi-server bouwt een
 installatie-image dat het besturingssysteem installeert zonder dat er iemand

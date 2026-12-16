@@ -1,5 +1,8 @@
 # Machines : installation, apply, mises à jour
 
+!!! warning ""
+    Cette page date de novembre 2026 (kiwi-server 2.71) et n'est plus à jour partout. La page actuelle, en anglais : [Machines](https://kiwi-network.eu/docs/server/kiwi-server/machines/).
+
 Cette page suit une machine depuis son entrée dans le fichier fleet jusqu’à un
 système en fonctionnement qui se met à jour tout seul. kiwi-server construit
 une image d’installation qui installe le système d’exploitation sans personne
