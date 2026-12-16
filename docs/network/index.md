@@ -53,9 +53,9 @@ the master's own address: [Which way to choose](https://kiwi-network.eu/docs/ser
 
 ## Who may reach what
 
-Every device belongs to a group, and the master lets through only what its group may reach. A new network has groups for administrators,
-members, guests and security testers. You add your own, for example for accounting or for contractors, and tick for each one the machines
-or the single services it may open: [Who may open what](https://kiwi-network.eu/docs/server/kiwi-server/network/#who-may-open-what).
+Every device belongs to a group, and the master lets through only what its group may reach. A new network has five groups: for the
+administrators' devices, for everyone who uses the apps, for guests, for a router that brings a whole site, and for security testers. You
+add your own, for example for accounting or for contractors, and tick for each one the machines or the single services it may open: [Who may open what](https://kiwi-network.eu/docs/server/kiwi-server/network/#who-may-open-what).
 
 People log in to the services with one account each, with a second factor if you require it:
 [Accounts for people](https://kiwi-network.eu/docs/server/kiwi-server/accounts/).
