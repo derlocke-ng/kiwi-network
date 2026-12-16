@@ -18,7 +18,8 @@ skonfigurowana narzędziem kiwi-server i maszyna skonfigurowana tymi dwoma
 narzędziami są identyczne, a w obu przypadkach z tego samego seeda powstają
 te same sekrety.
 
-![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine.svg)
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine.svg#only-light)
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine-dark.svg#only-dark)
 
 ## Generowanie konfiguracji maszyny { #render-a-machine }
 

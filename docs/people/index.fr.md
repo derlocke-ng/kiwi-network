@@ -34,7 +34,8 @@ Le logiciel est réparti dans trois dépôts :
 Le schéma montre comment le framework devient un hub dans votre navigateur, et
 avec quels serveurs le navigateur communique ensuite.
 
-![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## Les termes employés ici { #the-words }
 

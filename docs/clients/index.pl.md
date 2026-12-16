@@ -22,7 +22,8 @@ z potrzebnego exitu. Poza tym nic na hoście się nie zmienia.
 | [**kiwi-fox**](kiwi-fox.md) | **Profile przeglądarki, które korzystają z exitu.** Każdy profil uruchamia Camoufox, Firefoksa albo Tor Browser i ma własne dane |
 | [**Moduły dostawców**](providers.md) | Moduły, które tworzą exity przez Tor, VPN (z gluetun), 9proxy albo Mysterium. Tor i Mysterium to szybki sposób na zdobycie dodatkowych adresów IP, przydatnych przy testach |
 
-![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg#only-light)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks-dark.svg#only-dark)
 
 ## Jak exity pozostają rozdzielone { #how-it-stays-clean }
 

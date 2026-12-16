@@ -1,61 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="client-networks-t client-networks-d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 88 960 288" role="img" aria-labelledby="client-networks-t client-networks-d">
 <title id="client-networks-t">Every client gets a way of its own</title>
 <desc id="client-networks-d">Three connections, client A&#x27;s VPN, client B&#x27;s proxy and Tor, each end in a container of their own, called an exit. A Linux box, a browser profile and any other app use exactly one exit each and have no other way out.</desc>
 <style>
-text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
-.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
-.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
-.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
-.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
-.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
-.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
-.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
-.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
-.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+text{font:600 14.5px system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#2e2e33}
+text.c{font-weight:400;font-size:12px;fill:#6b6b70}text.zl{font-weight:400;font-size:12px;fill:#6b6b70}
+text.n{font-size:12px;font-weight:700;fill:#fff}text.lg{font-weight:400;font-size:12.5px;fill:#6b6b70}text.lgb{font-size:13px}
+text.lb{font-weight:400;font-size:12px;fill:#6b6b70;paint-order:stroke;stroke:#ffffff;stroke-width:6px;stroke-linejoin:round}
+.panel{fill:#ffffff;stroke:#d9dde0;stroke-width:1.2}rect.card{fill:#ffffff;stroke:rgba(0,0,6,.18);stroke-width:1.2}
+rect.zone{fill:rgba(0,0,6,.035);stroke:rgba(0,0,6,.22);stroke-dasharray:2 4}rect.away{stroke-dasharray:7 5}rect.fz{stroke:#7a4fd0}
+rect.master{fill:#ffffff;stroke:#0461be;stroke-width:1.6}rect.out{fill:rgba(229,165,10,.18);stroke:#905400;stroke-width:1.2}
+rect.web{fill:#ffffff;stroke:#8a8a90;stroke-width:1.2;stroke-dasharray:6 4}rect.linked{fill:#ffffff;stroke:#7a4fd0;stroke-width:1.4;stroke-dasharray:2 3}
+circle.ring{opacity:.22}circle.m{fill:#2ec27e}circle.d{fill:#9a9a9e}circle.l{fill:#7a4fd0}circle.b{fill:#3584e4}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+path.vpn{stroke:#007c3d;stroke-width:2.2;stroke-opacity:.85}
+path.lan{stroke:#5e5e66;stroke-width:1.8}path.net{stroke:#8a8a90;stroke-width:1.8;stroke-dasharray:7 5}
+path.fed{stroke:#7a4fd0;stroke-width:2.2;stroke-dasharray:9 3 2 3}path.sep{stroke:#d9dde0;stroke-width:1.2}path.no{stroke:#c30000;stroke-width:3}
+path.ah{stroke:none}path.ah.lan,path.ah.net{fill:#5e5e66}path.ah.tun{fill:#007c3d}
 </style>
-<rect class="panel" x="1" y="1" width="958" height="398" rx="16"/>
+<rect class="panel" x="1" y="89" width="958" height="286" rx="14"/>
 <path class="lan" d="M232,138 L372,138"/>
-<path fill="#5d6a59" d="M372,138 L359.2,146 L359.2,130 z"/>
-<path class="tun" d="M588,138 L728,138"/><path class="tunc" d="M588,138 L728,138"/>
-<path fill="#2a5713" d="M728,138 L710.4,149 L710.4,127 z"/>
+<path class="ah lan" d="M372,138 L360.1,145 L360.1,131 z"/>
+<path class="vpn" d="M588,138 L728,138"/>
+<path class="ah tun" d="M728,138 L716.1,145 L716.1,131 z"/>
 <path class="lan" d="M232,232 L372,232"/>
-<path fill="#5d6a59" d="M372,232 L359.2,240 L359.2,224 z"/>
+<path class="ah lan" d="M372,232 L360.1,239 L360.1,225 z"/>
 <path class="net" d="M588,232 L728,232"/>
-<path fill="#5d6a59" d="M728,232 L715.2,240 L715.2,224 z"/>
+<path class="ah net" d="M728,232 L716.1,239 L716.1,225 z"/>
 <path class="lan" d="M232,326 L372,326"/>
-<path fill="#5d6a59" d="M372,326 L359.2,334 L359.2,318 z"/>
-<path class="tun" d="M588,326 L728,326"/><path class="tunc" d="M588,326 L728,326"/>
-<path fill="#2a5713" d="M728,326 L710.4,337 L710.4,315 z"/>
-<rect class="device" x="32" y="104" width="200" height="68" rx="18"/>
-<text class="b" x="132" y="134" text-anchor="middle">Linux box</text>
-<text class="d" x="132" y="154" text-anchor="middle">ssh, ansible, tools</text>
-<rect class="out" x="372" y="104" width="216" height="68" rx="10"/>
-<text class="b" x="480" y="134" text-anchor="middle">Exit A</text>
-<text class="d" x="480" y="154" text-anchor="middle">a container of its own</text>
-<rect class="web" x="728" y="104" width="200" height="68" rx="8"/>
-<text class="b" x="828" y="134" text-anchor="middle">Client A</text>
-<text class="d" x="828" y="154" text-anchor="middle">through their VPN</text>
-<rect class="device" x="32" y="198" width="200" height="68" rx="18"/>
-<text class="b" x="132" y="228" text-anchor="middle">Browser profile</text>
-<text class="d" x="132" y="248" text-anchor="middle">in kiwi-fox</text>
-<rect class="out" x="372" y="198" width="216" height="68" rx="10"/>
-<text class="b" x="480" y="228" text-anchor="middle">Exit B</text>
-<text class="d" x="480" y="248" text-anchor="middle">a container of its own</text>
-<rect class="web" x="728" y="198" width="200" height="68" rx="8"/>
-<text class="b" x="828" y="228" text-anchor="middle">Client B</text>
-<text class="d" x="828" y="248" text-anchor="middle">through their proxy</text>
-<rect class="device" x="32" y="292" width="200" height="68" rx="18"/>
-<text class="b" x="132" y="322" text-anchor="middle">Any other app</text>
-<text class="d" x="132" y="342" text-anchor="middle">curl, mail</text>
-<rect class="out" x="372" y="292" width="216" height="68" rx="10"/>
-<text class="b" x="480" y="322" text-anchor="middle">Exit C</text>
-<text class="d" x="480" y="342" text-anchor="middle">a container of its own</text>
-<rect class="web" x="728" y="292" width="200" height="68" rx="8"/>
-<text class="b" x="828" y="322" text-anchor="middle">Tor</text>
-<text class="d" x="828" y="342" text-anchor="middle">for everything else</text>
-<text class="ttl" x="32" y="46">Every client gets a way of its own</text>
-<text class="sub" x="32" y="72">What works for client A cannot reach client B, and nothing goes out past its exit.</text>
-<text class="lb" x="302" y="128" text-anchor="middle">only way</text>
-<text class="lb" x="302" y="222" text-anchor="middle">only way</text>
-<text class="lb" x="302" y="316" text-anchor="middle">only way</text>
+<path class="ah lan" d="M372,326 L360.1,333 L360.1,319 z"/>
+<path class="vpn" d="M588,326 L728,326"/>
+<path class="ah tun" d="M728,326 L716.1,333 L716.1,319 z"/>
+<rect class="card" x="32" y="104" width="200" height="68" rx="12"/>
+<circle class="ring d" cx="52" cy="138" r="9"/><circle class="d" cx="52" cy="138" r="5"/>
+<text class="" x="68" y="134.5" text-anchor="start">Linux box</text>
+<text class="c" x="68" y="152.5" text-anchor="start">ssh, ansible, tools</text>
+<rect class="out" x="372" y="104" width="216" height="68" rx="12"/>
+<text class="" x="480" y="134.5" text-anchor="middle">Exit A</text>
+<text class="c" x="480" y="152.5" text-anchor="middle">a container of its own</text>
+<rect class="web" x="728" y="104" width="200" height="68" rx="12"/>
+<text class="" x="828" y="134.5" text-anchor="middle">Client A</text>
+<text class="c" x="828" y="152.5" text-anchor="middle">through their VPN</text>
+<rect class="card" x="32" y="198" width="200" height="68" rx="12"/>
+<circle class="ring d" cx="52" cy="232" r="9"/><circle class="d" cx="52" cy="232" r="5"/>
+<text class="" x="68" y="228.5" text-anchor="start">Browser profile</text>
+<text class="c" x="68" y="246.5" text-anchor="start">in kiwi-fox</text>
+<rect class="out" x="372" y="198" width="216" height="68" rx="12"/>
+<text class="" x="480" y="228.5" text-anchor="middle">Exit B</text>
+<text class="c" x="480" y="246.5" text-anchor="middle">a container of its own</text>
+<rect class="web" x="728" y="198" width="200" height="68" rx="12"/>
+<text class="" x="828" y="228.5" text-anchor="middle">Client B</text>
+<text class="c" x="828" y="246.5" text-anchor="middle">through their proxy</text>
+<rect class="card" x="32" y="292" width="200" height="68" rx="12"/>
+<circle class="ring d" cx="52" cy="326" r="9"/><circle class="d" cx="52" cy="326" r="5"/>
+<text class="" x="68" y="322.5" text-anchor="start">Any other app</text>
+<text class="c" x="68" y="340.5" text-anchor="start">curl, mail</text>
+<rect class="out" x="372" y="292" width="216" height="68" rx="12"/>
+<text class="" x="480" y="322.5" text-anchor="middle">Exit C</text>
+<text class="c" x="480" y="340.5" text-anchor="middle">a container of its own</text>
+<rect class="web" x="728" y="292" width="200" height="68" rx="12"/>
+<text class="" x="828" y="322.5" text-anchor="middle">Tor</text>
+<text class="c" x="828" y="340.5" text-anchor="middle">for everything else</text>
+<text class="lb" x="296" y="128" text-anchor="middle">only way</text>
+<text class="lb" x="296" y="222" text-anchor="middle">only way</text>
+<text class="lb" x="296" y="316" text-anchor="middle">only way</text>
 </svg>

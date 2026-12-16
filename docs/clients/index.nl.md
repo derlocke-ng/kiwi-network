@@ -20,7 +20,8 @@ de exit gebruikt die ze nodig hebben, en verder verandert er niets op de host.
 | [**kiwi-fox**](kiwi-fox.md) | **Browserprofielen die een exit gebruiken.** Elk profiel draait Camoufox, Firefox of Tor Browser en heeft een eigen opslag |
 | [**Providermodules**](providers.md) | Modules die exits aanmaken via Tor, een VPN (met gluetun), 9proxy of Mysterium. Met Tor en Mysterium kom je snel aan extra IP-adressen, wat handig is om te testen |
 
-![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg#only-light)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks-dark.svg#only-dark)
 
 ## Hoe de exits gescheiden blijven { #how-it-stays-clean }
 

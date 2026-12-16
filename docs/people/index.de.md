@@ -33,7 +33,8 @@ Die Software verteilt sich auf drei Repositories:
 Das Schaubild zeigt, wie aus dem Framework ein Hub in deinem Browser wird und
 mit welchen Servern der Browser danach spricht.
 
-![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## Die Begriffe auf diesen Seiten { #the-words }
 

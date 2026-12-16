@@ -22,7 +22,8 @@ Host selbst ändert sich nichts.
 | [**kiwi-fox**](kiwi-fox.md) | **Browser-Profile, die einen Exit nutzen.** In jedem Profil läuft Camoufox, Firefox oder Tor Browser, und jedes hat seinen eigenen Speicher |
 | [**Provider-Module**](providers.md) | Module, die Exits über Tor, ein VPN (mit gluetun), 9proxy oder Mysterium anlegen. Mit Tor und Mysterium kommst du schnell an weitere IP-Adressen, was zum Testen praktisch ist |
 
-![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg#only-light)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks-dark.svg#only-dark)
 
 ## So bleiben die Exits getrennt { #how-it-stays-clean }
 

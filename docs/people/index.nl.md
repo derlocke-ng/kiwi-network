@@ -32,7 +32,8 @@ De software staat in drie repository’s:
 Het schema laat zien hoe het framework een hub in je browser wordt, en met
 welke servers de browser daarna praat.
 
-![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## De begrippen op deze pagina { #the-words }
 

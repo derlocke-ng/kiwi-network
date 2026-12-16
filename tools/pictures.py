@@ -1,226 +1,197 @@
 #!/usr/bin/env python3
-"""Draws the site's pictures of who is connected to what and where data goes: docs/assets/pictures/*.svg. Change a picture here, then
+"""Draws the site's pictures of who is connected to what and where data goes: docs/assets/pictures/NAME.svg for the light look and
+NAME-dark.svg for the dark one. Change a picture here, then
 
     python3 tools/pictures.py            writes all of them
     python3 tools/pictures.py --check    fails when a file is not what this writes
 
-The colours are those of kiwi-server's example setups (docs/images/setup-*.svg): a green box is the master, a white one a machine, a
-rounded one a device; a green tube is an encrypted VPN connection, a grey line the home network, a dashed one the open Internet.
+They look like the Network map of the control page and of Kiwi Server (kiwi-server, lib/kiwiserver/web.py, ".pic"): cards with a dot, zones
+with a dashed outline, the master with the accent's outline, violet for a linked network, in the app's own colours.
 """
 import os
 import sys
 from html import escape
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "assets", "pictures")
+# the colours of the app's map (libadwaita's, kiwi-server lib/kiwiserver/web.py), on the site's own page colours
+LOOKS = {
+    "": dict(panel="#ffffff", edge="#d9dde0", fg="#2e2e33", muted="#6b6b70", card="#ffffff", line="rgba(0,0,6,.18)", zone="rgba(0,0,6,.035)",
+             zoneline="rgba(0,0,6,.22)", accent="#0461be", vpn="#007c3d", ok="#2ec27e", lan="#5e5e66", net="#8a8a90", fed="#7a4fd0", off="#9a9a9e",
+             out="rgba(229,165,10,.18)", outline="#905400", no="#c30000"),
+    "-dark": dict(panel="#1a2026", edge="#2f3740", fg="#ffffff", muted="#aab2bb", card="#262d35", line="rgba(255,255,255,.17)",
+                  zone="rgba(255,255,255,.04)", zoneline="rgba(255,255,255,.24)", accent="#81d0ff", vpn="#78e9ab", ok="#26a269", lan="#b4bcc5",
+                  net="#8a949f", fed="#a98bf0", off="#77767b", out="rgba(205,147,9,.22)", outline="#ffc252", no="#ff938c"),
+}
 STYLE = """
-text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#1e281b}
-.panel{fill:#fafbf7;stroke:#d3d9cd;stroke-width:1.5}.ttl{font-size:22px;font-weight:700}.sub{font-size:14.5px;fill:#536050}
-.rl{font-size:11.5px;font-weight:700;fill:#5d6a59;letter-spacing:.07em}.b{font-size:15.5px;font-weight:700}.d{font-size:13px;fill:#38432f}
-.w{fill:#fff}.wd{font-size:13px;fill:#edf6e4}.reg{fill:#eef1ea;stroke:#c3cbbd;stroke-width:1.5}.inet{fill:none;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:6 5}
-.master{fill:#3d7a1f;stroke:#2a5713;stroke-width:2}.machine{fill:#fff;stroke:#2b3628;stroke-width:2}.device{fill:#fff;stroke:#7f8a7b;stroke-width:1.5}
-.out{fill:#fff7e0;stroke:#b98a1d;stroke-width:1.8}.web{fill:#fff;stroke:#9aa395;stroke-width:1.5;stroke-dasharray:5 4}
-.tun{fill:none;stroke:#5ea832;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}.tunc{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
-.lan{fill:none;stroke:#7f8a7b;stroke-width:2.4}.net{fill:none;stroke:#7f8a7b;stroke-width:2.4;stroke-dasharray:7 5}
-.lb{font-size:13px;fill:#2b3628;paint-order:stroke;stroke:#fafbf7;stroke-width:6px;stroke-linejoin:round}.q{font-size:16px;font-weight:700;fill:#2a5713}
-.sep{stroke:#dfe4da;stroke-width:1.2}.no{stroke:#b3372b;stroke-width:3;stroke-linecap:round}
+text{font:600 14.5px system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:%(fg)s}
+text.c{font-weight:400;font-size:12px;fill:%(muted)s}text.zl{font-weight:400;font-size:12px;fill:%(muted)s}
+text.n{font-size:12px;font-weight:700;fill:#fff}text.lg{font-weight:400;font-size:12.5px;fill:%(muted)s}text.lgb{font-size:13px}
+text.lb{font-weight:400;font-size:12px;fill:%(muted)s;paint-order:stroke;stroke:%(panel)s;stroke-width:6px;stroke-linejoin:round}
+.panel{fill:%(panel)s;stroke:%(edge)s;stroke-width:1.2}rect.card{fill:%(card)s;stroke:%(line)s;stroke-width:1.2}
+rect.zone{fill:%(zone)s;stroke:%(zoneline)s;stroke-dasharray:2 4}rect.away{stroke-dasharray:7 5}rect.fz{stroke:%(fed)s}
+rect.master{fill:%(card)s;stroke:%(accent)s;stroke-width:1.6}rect.out{fill:%(out)s;stroke:%(outline)s;stroke-width:1.2}
+rect.web{fill:%(card)s;stroke:%(net)s;stroke-width:1.2;stroke-dasharray:6 4}rect.linked{fill:%(card)s;stroke:%(fed)s;stroke-width:1.4;stroke-dasharray:2 3}
+circle.ring{opacity:.22}circle.m{fill:%(ok)s}circle.d{fill:%(off)s}circle.l{fill:%(fed)s}circle.b{fill:#3584e4}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+path.vpn{stroke:%(vpn)s;stroke-width:2.2;stroke-opacity:.85}
+path.lan{stroke:%(lan)s;stroke-width:1.8}path.net{stroke:%(net)s;stroke-width:1.8;stroke-dasharray:7 5}
+path.fed{stroke:%(fed)s;stroke-width:2.2;stroke-dasharray:9 3 2 3}path.sep{stroke:%(edge)s;stroke-width:1.2}path.no{stroke:%(no)s;stroke-width:3}
+path.ah{stroke:none}path.ah.lan,path.ah.net{fill:%(lan)s}path.ah.tun{fill:%(vpn)s}
 """
+DOT = {"machine": "m", "master": "m", "device": "d", "linked": "l"}
 
 
 class Picture:
-    def __init__(self, name, width, height, title, desc, sub=""):
-        self.name, self.w, self.h, self.title, self.desc = name, width, height, title, desc
-        self.lines, self.boxes, self.over = [], [], []
-        self.over.append('<text class="ttl" x="32" y="46">%s</text>' % escape(title))
-        if sub:
-            self.over.append('<text class="sub" x="32" y="72">%s</text>' % escape(sub))
+    def __init__(self, name, width, top, bottom, title, desc):
+        self.name, self.w, self.top, self.bottom, self.title, self.desc = name, width, top, bottom, title, desc
+        self.under, self.lines, self.boxes, self.over = [], [], [], []
 
-    def region(self, x, y, w, h, label, kind="reg"):
-        self.lines.insert(0, '<rect class="%s" x="%d" y="%d" width="%d" height="%d" rx="12"/><text class="rl" x="%d" y="%d">%s</text>'
-                          % (kind, x, y, w, h, x + 16, y + 24, escape(label.upper())))
+    def region(self, x, y, w, h, label, kind="", low=False):
+        self.under.append('<rect class="zone %s" x="%d" y="%d" width="%d" height="%d" rx="14"/><text class="zl" x="%d" y="%d">%s</text>'
+                          % (kind, x, y, w, h, x + 14, y + h - 12 if low else y + 19, escape(label)))
 
     def box(self, x, y, w, h, title, lines=(), kind="machine"):
-        """A box with its name and what it does, in the middle of it."""
-        r = {"device": 18, "master": 12, "out": 10}.get(kind, 8)
-        first = y + h / 2 - (len(lines) * 18) / 2 + 5
-        self.boxes.append('<rect class="%s" x="%d" y="%d" width="%d" height="%d" rx="%d"/>' % (kind, x, y, w, h, r))
-        white = kind == "master"
-        self.boxes.append('<text class="b%s" x="%g" y="%g" text-anchor="middle">%s</text>' % (" w" if white else "", x + w / 2, first, escape(title)))
-        for i, t in enumerate(lines):
-            self.boxes.append('<text class="%s" x="%g" y="%g" text-anchor="middle">%s</text>'
-                              % ("wd" if white else "d", x + w / 2, first + 20 + i * 18, escape(t)))
-
-    def line(self, points, kind="tun", arrow=True, both=False):
-        d = "M" + " L".join("%g,%g" % p for p in points)
-        if kind == "tun":
-            self.lines.append('<path class="tun" d="%s"/><path class="tunc" d="%s"/>' % (d, d))
-            if arrow:
-                self.lines.append(self.head(points[-2], points[-1], "#2a5713", 11))
-            if both:
-                self.lines.append(self.head(points[1], points[0], "#2a5713", 11))
+        """A card as the app's: a dot, its name, and under it what it is. The master and what has no dot have their text in the middle."""
+        cy = y + h / 2
+        cls = kind if kind in ("master", "out", "web", "linked") else "card"
+        self.boxes.append('<rect class="%s" x="%d" y="%d" width="%d" height="%d" rx="12"/>' % (cls, x, y, w, h))
+        first = cy - (len(lines) * 17) / 2 + 5
+        if kind in DOT:
+            self.boxes.append('<circle class="ring %s" cx="%d" cy="%g" r="9"/><circle class="%s" cx="%d" cy="%g" r="5"/>'
+                              % (DOT[kind], x + 20, cy, DOT[kind], x + 20, cy))
+            tx, anchor, t, c = x + 36, "start", "", "c"
         else:
-            self.lines.append('<path class="%s" d="%s"/>' % (kind, d))
-            if arrow:
-                self.lines.append(self.head(points[-2], points[-1], "#5d6a59", 8))
-            if both:
-                self.lines.append(self.head(points[1], points[0], "#5d6a59", 8))
+            tx, anchor = x + w / 2, "middle"
+            t, c = "", "c"
+        self.boxes.append('<text class="%s" x="%g" y="%g" text-anchor="%s">%s</text>' % (t, tx, first, anchor, escape(title)))
+        for i, line in enumerate(lines):
+            self.boxes.append('<text class="%s" x="%g" y="%g" text-anchor="%s">%s</text>' % (c, tx, first + 18 + i * 16, anchor, escape(line)))
 
-    @staticmethod
-    def head(a, b, colour, size):
-        """An arrow's head at b, coming from a."""
-        dx, dy = b[0] - a[0], b[1] - a[1]
-        n = (dx * dx + dy * dy) ** .5 or 1
-        ux, uy = dx / n, dy / n
-        back = (b[0] - ux * size * 1.6, b[1] - uy * size * 1.6)
-        return '<path fill="%s" d="M%g,%g L%g,%g L%g,%g z"/>' % (colour, b[0], b[1], back[0] - uy * size, back[1] + ux * size,
-                                                                back[0] + uy * size, back[1] - ux * size)
+    def line(self, points, kind="tun", arrow=False):
+        d = "M" + " L".join("%g,%g" % p for p in points)
+        self.lines.append('<path class="%s" d="%s"/>' % ("vpn" if kind == "tun" else kind, d))
+        if arrow:
+            (ax, ay), (bx, by) = points[-2], points[-1]
+            n = ((bx - ax) ** 2 + (by - ay) ** 2) ** .5 or 1
+            ux, uy, s = (bx - ax) / n, (by - ay) / n, 7
+            px, py = bx - ux * s * 1.7, by - uy * s * 1.7
+            self.lines.append('<path class="ah %s" d="M%g,%g L%g,%g L%g,%g z"/>' % (kind, bx, by, px - uy * s, py + ux * s, px + uy * s, py - ux * s))
 
-    def text(self, x, y, t, cls="d", anchor="start"):
+    def path(self, d, kind="tun"):
+        """A line by its path, for the curves of the tree."""
+        self.lines.append('<path class="%s" d="%s"/>' % ("vpn" if kind == "tun" else kind, d))
+
+    def badge(self, x, y, n):
+        self.over.append('<circle class="b" cx="%g" cy="%g" r="9.5"/><text class="n" x="%g" y="%g" text-anchor="middle">%s</text>' % (x, y, x, y + 4.2, n))
+
+    def text(self, x, y, t, cls="c", anchor="start"):
         self.over.append('<text class="%s" x="%g" y="%g" text-anchor="%s">%s</text>' % (cls, x, y, anchor, escape(t)))
 
-    def rule(self, y):
-        self.lines.append('<path class="sep" d="M32,%g L%g,%g"/>' % (y, self.w - 32, y))
+    def raw(self, svg):
+        self.over.append(svg)
 
-    def svg(self):
-        i = self.name
-        return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" role="img" aria-labelledby="%s-t %s-d">\n<title id="%s-t">%s</title>\n'
-                '<desc id="%s-d">%s</desc>\n<style>%s</style>\n<rect class="panel" x="1" y="1" width="%d" height="%d" rx="16"/>\n%s\n</svg>\n'
-                % (self.w, self.h, i, i, i, escape(self.title), i, escape(self.desc), STYLE, self.w - 2, self.h - 2,
-                   "\n".join(self.lines + self.boxes + self.over)))
-
-
-def star():
-    p = Picture("network", 960, 660, "Everything meets at the master",
-                "A star. In the middle is the master, a rented server. A phone and a laptop on the road, the machines papaya and lime at home and the "
-                "machine lychee at your parents' each keep one encrypted connection to it. No two of them are connected directly. A TV at home uses "
-                "lime, the gateway, and needs no app.",
-                "Each device and machine keeps one encrypted connection, to your rented server. There is none between two of them.")
-    p.region(24, 130, 236, 250, "On the road")
-    p.region(700, 130, 236, 250, "At your parents' home")
-    p.region(24, 440, 912, 190, "At home")
-    p.line([(236, 206), (352, 226)]); p.line([(236, 318), (352, 262)])
-    p.line([(724, 244), (610, 244)])
-    p.line([(300, 480), (420, 306)]); p.line([(560, 480), (520, 306)])
-    p.line([(770, 530), (672, 530)], "lan"); p.line([(412, 540), (448, 540)], "lan", False)
-    p.box(352, 176, 256, 128, "Master", ["your rented server", "passes everything on,", "knows every name"], "master")
-    p.box(48, 168, 188, 72, "Phone", ["with Kiwi"], "device")
-    p.box(48, 282, 188, 72, "Laptop", ["in a hotel"], "device")
-    p.box(724, 208, 188, 72, "lychee", ["keeps your backups"])
-    p.box(188, 482, 224, 96, "papaya", ["files, photos, passwords"])
-    p.box(448, 482, 224, 96, "lime", ["the gateway: blocks ads,", "takes the home along"])
-    p.box(770, 494, 142, 72, "TV", ["needs no app"], "device")
-    p.text(480, 124, "the only one the Internet can see", "sub", "middle")
-    p.text(48, 610, "Your router at home needs no open port: the machines open the connection themselves.", "sub")
-    return p
+    def svg(self, look):
+        i = self.name + look
+        return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 %d %d %d" role="img" aria-labelledby="%s-t %s-d">\n<title id="%s-t">%s</title>\n'
+                '<desc id="%s-d">%s</desc>\n<style>%s</style>\n<rect class="panel" x="1" y="%d" width="%d" height="%d" rx="14"/>\n%s\n</svg>\n'
+                % (self.top, self.w, self.bottom - self.top, i, i, i, escape(self.title), i, escape(self.desc), STYLE % LOOKS[look],
+                   self.top + 1, self.w - 2, self.bottom - self.top - 2, "\n".join(self.under + self.lines + self.boxes + self.over)))
 
 
-def flows():
-    p = Picture("data-flow", 960, 800, "Where your data goes",
-                "Five examples. Photos on the road go from the phone through the master to papaya at home. A website with a full tunnel goes from the "
-                "phone through the master and the way out. With a split tunnel the website is opened directly. The TV goes through the gateway lime, "
-                "the master and the way out. Backups go from papaya through the master to lychee at your parents' home.")
-    rows = [
-        ("Photos on the road", "Only papaya can read them: the photo app's own encryption ends there, not at the master.",
-         [("Phone", "", "device"), ("Master", "passes it on", "master"), ("papaya", "at home", "machine")], ["tun", "tun"]),
-        ("A website, with a full tunnel", "The website sees the address of the way out, not yours. The Wi-Fi you sit in sees nothing.",
-         [("Phone", "", "device"), ("Master", "", "master"), ("Way out", "Riseup or a VPN provider", "out"), ("Website", "", "web")], ["tun", "tun", "net"]),
-        ("A website, with a split tunnel", "Only your own network goes through the VPN. Everything else takes the usual way.",
-         [("Phone", "", "device"), ("Website", "", "web")], ["net"]),
-        ("The TV at home", "It needs no app. The gateway takes it along.",
-         [("TV", "", "device"), ("lime", "the gateway", "machine"), ("Master", "", "master"), ("Way out", "", "out"), ("Website", "", "web")],
-         ["lan", "tun", "tun", "net"]),
-        ("Backups at night", "Encrypted before they leave papaya. lychee keeps them and cannot read them.",
-         [("papaya", "at home", "machine"), ("Master", "passes it on", "master"), ("lychee", "at your parents'", "machine")], ["tun", "tun"]),
-    ]
-    y = 78
-    for n, (title, what, stops, ways) in enumerate(rows):
-        if n:
-            p.rule(y)
-        p.text(32, y + 28, title, "q")
-        p.text(32, y + 128, what, "d")
-        w, gap, x = (138, 44, 32) if len(stops) > 4 else (150, 48, 32)
-        for i, (name, sub, kind) in enumerate(stops):
-            p.box(x, y + 42, w if kind != "out" or not sub else 186, 60, name, [sub] if sub else [], kind)
-            here = w if kind != "out" or not sub else 186
-            if i < len(ways):
-                p.line([(x + here, y + 72), (x + here + gap, y + 72)], ways[i])
-            x += here + gap
-        y += 142
-    return p
+def _on(p0, c1, c2, p1, t):
+    """The point at t of a curve, to set a number on it."""
+    u = 1 - t
+    return tuple(u ** 3 * a + 3 * u * u * t * b + 3 * u * t * t * c + t ** 3 * d for a, b, c, d in zip(p0, c1, c2, p1))
 
 
-def names():
-    p = Picture("names", 960, 420, "Who answers when you open cloud.papaya.home",
-                "A phone asks the master. A TV at home asks the gateway lime, which asks the master. The master knows every name of your network. Names "
-                "of the Internet it asks for through the way out, encrypted, and names of advertising and tracking get no answer.",
-                "Your own machines answer for names. They block advertising and tracking on the way.")
-    p.line([(212, 150), (372, 172)]); p.line([(212, 296), (252, 296)], "lan"); p.line([(402, 296), (470, 236)])
-    p.line([(608, 148), (700, 136)], "lan", False); p.line([(608, 186), (700, 220)], "lan", False); p.line([(608, 214), (700, 304)], "lan", False)
-    p.box(32, 116, 180, 68, "Phone", ["on the VPN"], "device")
-    p.box(32, 262, 180, 68, "TV", ["at home"], "device")
-    p.box(252, 262, 150, 68, "lime", ["the gateway"])
-    p.box(372, 116, 236, 118, "Master", ["answers for every name"], "master")
-    p.box(700, 104, 228, 66, "cloud.papaya.home", ["yours: it knows where that is"])
-    p.box(700, 188, 228, 66, "wikipedia.org", ["asked outside, encrypted"], "web")
-    p.box(700, 272, 228, 66, "ads.example.com", ["blocked: no answer"], "out")
-    p.text(32, 388, "If the master is away, the gateway keeps answering for your home.", "sub")
+def network():
+    """As the Network map of the control page: the master on top with what is beside it, the places under it as zones, each machine on the
+    tree of its place. Added for the docs: the devices, the way out, the home network's own lines, and four numbered ways."""
+    p = Picture("network", 800, 0, 478, "Who is connected to whom, and which way your data takes",
+                "On top, from left to right: the Internet, a VPN provider, the master sorbet, and kiwi2, a network linked to it. Under the "
+                "master three places hang on it, each machine and device by its own VPN connection: at home the machines lime, the gateway, and "
+                "papaya; at your parents' the backup server lychee; on the road a phone and a laptop. At home the TV is connected to lime and the PC "
+                "to papaya by the home network. Four numbered ways: photos go from the phone through sorbet to papaya; a film on the TV goes through "
+                "lime, sorbet and the VPN provider to the Internet, the double hop; files from the PC go to papaya directly; backups go from papaya "
+                "through sorbet to lychee.")
+    p.region(12, 124, 404, 184, "At home")
+    p.region(432, 124, 176, 184, "At your parents'")
+    p.region(624, 124, 164, 184, "On the road")
+    # the top row: out to the Internet on the left, the linked network on the right
+    p.line([(152, 42), (190, 42)], "net"); p.line([(366, 42), (404, 42)]); p.line([(608, 42), (640, 42)], "fed")
+    # each place hangs on the master: a trunk down to it, then one stub for each machine
+    home = ((450, 72), (450, 98), (225, 98), (225, 124))
+    there = ((520, 72), (520, 98), (584, 98), (584, 124))
+    road = ((578, 72), (578, 98), (766, 98), (766, 124))
+    for (p0, c1, c2, p1), left, rows in ((home, 30, (197, 265)), (there, 450, (197,)), (road, 642, (197, 265))):
+        p.path("M%d,%d C%d,%d %d,%d %d,%d L%d,158 L%d,158 L%d,%d" % (p0 + c1 + c2 + p1 + (p1[0], left, left, rows[-1])))
+        for y in rows:
+            p.path("M%d,%d L%d,%d" % (left, y, left + 16, y))
+    # the home network: what stands in one house talks directly
+    p.line([(196, 197), (254, 197)], "lan"); p.line([(196, 265), (254, 265)], "lan"); p.line([(121, 224), (121, 238)], "lan")
+    p.box(12, 14, 140, 56, "The Internet", ["websites"], "web")
+    p.box(190, 14, 176, 56, "VPN provider", ["the second hop"], "web")
+    p.box(404, 12, 204, 60, "sorbet", ["master · your rented server"], "master")
+    p.box(640, 14, 148, 56, "kiwi2", ["linked network"], "linked")
+    p.box(46, 170, 150, 54, "lime", ["the gateway"]); p.box(46, 238, 150, 54, "papaya", ["files, photos"])
+    p.box(254, 170, 146, 54, "TV", ["needs no app"], "device"); p.box(254, 238, 146, 54, "PC", ["at home"], "device")
+    p.box(466, 170, 130, 54, "lychee", ["backup server"])
+    p.box(658, 170, 122, 54, "Phone", ["with Kiwi"], "device"); p.box(658, 238, 122, 54, "Laptop", ["in a hotel"], "device")
+    for (x, y), n in ((_on(*home, .3), 1), (_on(*home, .5), 2), (_on(*home, .7), 4), (_on(*road, .5), 1), (_on(*there, .5), 4),
+                      ((385, 42), 2), ((171, 42), 2), ((225, 197), 2), ((225, 265), 3)):
+        p.badge(x, y, n)
+    p.raw('<path class="sep" d="M28,326 L772,326"/>')
+    for i, (title, way) in enumerate((("Photos on the road", "Phone → sorbet → papaya"),
+                                      ("A film on the TV: the double hop", "TV → lime → sorbet → VPN provider → Internet"),
+                                      ("Files from the PC at home", "PC → papaya directly, it never leaves the house"),
+                                      ("Backups at night", "papaya → sorbet → lychee, encrypted on papaya"))):
+        x, y = (28, 412)[i % 2], 352 + (i // 2) * 44
+        p.badge(x + 10, y, i + 1)
+        p.text(x + 28, y - 2, title, "lgb"); p.text(x + 28, y + 15, way, "lg")
+    y = 450
+    p.raw('<path class="vpn" d="M28,%d L64,%d"/>' % (y, y)); p.text(74, y + 4, "VPN, encrypted", "lg")
+    p.raw('<path class="lan" d="M222,%d L258,%d"/>' % (y, y)); p.text(268, y + 4, "home network", "lg")
+    p.raw('<path class="net" d="M412,%d L448,%d"/>' % (y, y)); p.text(458, y + 4, "open Internet", "lg")
+    p.raw('<path class="fed" d="M600,%d L636,%d"/>' % (y, y)); p.text(646, y + 4, "linked network", "lg")
     return p
 
 
 def clients():
-    p = Picture("client-networks", 960, 400, "Every client gets a way of its own",
+    p = Picture("client-networks", 960, 88, 376, "Every client gets a way of its own",
                 "Three connections, client A's VPN, client B's proxy and Tor, each end in a container of their own, called an exit. A Linux box, a browser "
-                "profile and any other app use exactly one exit each and have no other way out.",
-                "What works for client A cannot reach client B, and nothing goes out past its exit.")
+                "profile and any other app use exactly one exit each and have no other way out.")
     for i, (what, sub, gate, far, fsub) in enumerate((
             ("Linux box", "ssh, ansible, tools", "Exit A", "Client A", "through their VPN"),
             ("Browser profile", "in kiwi-fox", "Exit B", "Client B", "through their proxy"),
             ("Any other app", "curl, mail", "Exit C", "Tor", "for everything else"))):
         y = 104 + i * 94
-        p.line([(232, y + 34), (372, y + 34)], "lan"); p.line([(588, y + 34), (728, y + 34)], "net" if "proxy" in fsub else "tun")
+        p.line([(232, y + 34), (372, y + 34)], "lan", True); p.line([(588, y + 34), (728, y + 34)], "net" if "proxy" in fsub else "tun", True)
         p.box(32, y, 200, 68, what, [sub], "device"); p.box(372, y, 216, 68, gate, ["a container of its own"], "out"); p.box(728, y, 200, 68, far, [fsub], "web")
-        p.text(302, y + 24, "only way", "lb", "middle")
+        p.text(296, y + 24, "only way", "lb", "middle")
     return p
 
 
 def providers():
-    p = Picture("providers", 960, 250, "A provider module",
+    p = Picture("providers", 960, 96, 208, "A provider module",
                 "A box, browser or tool uses the gateway. The gateway lets through only connections to the provider's container, over an internal network. The "
-                "provider's container has its own way to the Internet.",
-                "The module brings the connection. The gateway decides that nothing goes past it.")
+                "provider's container has its own way to the Internet.")
     for a, b, k in ((232, 290, "lan"), (470, 528, "lan"), (718, 776, "net")):
-        p.line([(a, 152), (b, 152)], k)
+        p.line([(a, 152), (b, 152)], k, True)
     p.box(32, 112, 200, 80, "Box, browser, tool", [], "device"); p.box(290, 112, 180, 80, "Gateway", ["lets only that through"])
     p.box(528, 112, 190, 80, "Provider's container", ["offers one SOCKS5 port"], "out"); p.box(776, 112, 152, 80, "Internet", ["its own way out"], "web")
     return p
 
 
-def killswitch():
-    p = Picture("killswitch", 960, 400, "Who does what in kiwi-killswitch",
-                "On the left your session without special rights: the switch in the quick settings, the app and the command. They ask the service on the right "
-                "over D-Bus. The service runs as root and is the only one that changes the firewall. Traffic leaves only through the VPN.",
-                "You press a switch. One service behind it guards the firewall, and only that one may change it.")
-    p.region(24, 100, 300, 270, "Your session, no special rights"); p.region(440, 100, 200, 270, "System service, root")
-    for i in range(3):
-        p.line([(300, 166 + i * 78), (464, 238)], "lan")
-    p.line([(616, 206), (760, 176)]); p.line([(616, 270), (760, 300)], "net", False)
-    p.box(48, 138, 252, 58, "Switch in the top bar", []); p.box(48, 216, 252, 58, "The app", []); p.box(48, 294, 252, 58, "The command", [])
-    p.box(464, 180, 152, 118, "Kill switch", ["guards the", "firewall and", "the names"], "master")
-    p.box(760, 140, 168, 72, "The VPN", ["may pass"]); p.box(760, 264, 168, 72, "Anything else", ["is stopped"], "out")
-    p.lines.append('<path class="no" d="M676,274 L700,298 M700,274 L676,298"/>')
-    return p
-
-
 def hubs():
-    p = Picture("hubs", 960, 520, "How a hub comes to you, and where your data is",
+    p = Picture("hubs", 960, 88, 502, "How a hub comes to you, and where your data is",
                 "kiwi-framework is the engine, a distribution such as Armory is made from it, and a web server hands out its files. Everything then runs in "
                 "your browser, which talks to relays for posts and chats, to media servers for encrypted files, and directly to other browsers for calls "
-                "and transfers.",
-                "The web server only hands out the app. What is private is encrypted in your browser before it leaves.")
+                "and transfers.")
     for a, b in ((248, 296), (512, 560)):
-        p.line([(a, 144), (b, 144)], "lan")
-    p.line([(668, 184), (668, 216), (480, 216), (480, 252)], "lan")
+        p.line([(a, 144), (b, 144)], "lan", True)
+    p.line([(668, 184), (668, 216), (480, 216), (480, 252)], "lan", True)
     for x in (160, 480, 800):
-        p.line([(480 + (x - 480) * .32, 344), (x, 408)], "tun", True, False)
+        p.line([(480 + (x - 480) * .32, 344), (x, 408)], "tun", True)
     p.box(32, 104, 216, 80, "kiwi-framework", ["the engine"]); p.box(296, 104, 216, 80, "Armory, or your own", ["name, look, apps"])
     p.box(560, 104, 216, 80, "A web server", ["hands out the files"])
     p.box(330, 252, 300, 92, "Your browser", ["everything runs here, and", "encrypts what is private"], "master")
@@ -230,12 +201,11 @@ def hubs():
 
 
 def single():
-    p = Picture("single-machine", 960, 250, "From one file to a running machine",
+    p = Picture("single-machine", 960, 96, 208, "From one file to a running machine",
                 "machine.yaml says what the machine runs. kiwi-modules makes a bundle of it. You copy the bundle to the machine, and kiwi-stack apply starts "
-                "everything as system services.",
-                "You write one file. Two programs do the rest.")
+                "everything as system services.")
     for a in (212, 452, 692):
-        p.line([(a, 152), (a + 60, 152)], "lan")
+        p.line([(a, 152), (a + 60, 152)], "lan", True)
     p.box(32, 112, 180, 80, "machine.yaml", ["what it should run"], "device"); p.box(272, 112, 180, 80, "kiwi-modules", ["makes the bundle"])
     p.box(512, 112, 180, 80, "The bundle", ["one folder to copy"], "device"); p.box(752, 112, 176, 80, "kiwi-stack", ["starts and checks it"], "master")
     return p
@@ -243,15 +213,23 @@ def single():
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    stale = []
-    for make in (star, flows, names, clients, providers, killswitch, hubs, single):
+    made, stale = set(), []
+    for make in (network, clients, providers, hubs, single):
         p = make()
-        path, text = os.path.join(OUT, p.name + ".svg"), p.svg()
-        if "--check" in sys.argv:
-            if not os.path.exists(path) or open(path, encoding="utf-8").read() != text:
-                stale.append(p.name)
-        else:
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(text)
-    if stale:
-        sys.exit("not what tools/pictures.py writes: " + ", ".join(stale))
+        for look in LOOKS:
+            name = p.name + look + ".svg"
+            path, text = os.path.join(OUT, name), p.svg(look)
+            made.add(name)
+            if "--check" in sys.argv:
+                if not os.path.exists(path) or open(path, encoding="utf-8").read() != text:
+                    stale.append(name)
+            else:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(text)
+    left = sorted(set(os.listdir(OUT)) - made)
+    if "--check" in sys.argv:
+        if stale or left:
+            sys.exit("not what tools/pictures.py writes: " + ", ".join(stale + left))
+    else:
+        for name in left:
+            os.remove(os.path.join(OUT, name))

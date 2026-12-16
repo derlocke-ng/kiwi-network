@@ -21,7 +21,8 @@ precisam, e nada mais muda no anfitrião.
 | [**kiwi-fox**](kiwi-fox.md) | **Perfis do navegador que usam um exit.** Cada perfil corre o Camoufox, o Firefox ou o Tor Browser e tem o seu próprio armazenamento |
 | [**Módulos de fornecedor**](providers.md) | Módulos que criam exits através do Tor, de uma VPN (com o gluetun), do 9proxy ou da Mysterium. O Tor e a Mysterium são uma forma rápida de obter mais endereços IP, o que dá jeito para testes |
 
-![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg#only-light)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks-dark.svg#only-dark)
 
 ## Como os exits se mantêm separados { #how-it-stays-clean }
 

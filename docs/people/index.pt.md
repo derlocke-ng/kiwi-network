@@ -33,7 +33,8 @@ O software está distribuído por três repositórios:
 O diagrama mostra como o framework se transforma num hub no teu navegador e
 com que servidores o navegador comunica a partir daí.
 
-![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## Os termos usados aqui { #the-words }
 

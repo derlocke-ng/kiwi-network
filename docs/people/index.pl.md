@@ -32,7 +32,8 @@ Oprogramowanie mieści się w trzech repozytoriach:
 Schemat pokazuje, jak z frameworka powstaje hub w twojej przeglądarce i z jakimi
 serwerami przeglądarka potem się łączy.
 
-![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## Pojęcia używane na tej stronie { #the-words }
 
