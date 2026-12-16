@@ -1,69 +1,85 @@
 # How the network works
 
-A Kiwi Network makes one private network out of your own machines and devices, wherever they are. Your phone on a train opens the photos on
-the PC at home as if you were sitting next to it, and nobody else can.
+A Kiwi Network joins the sites, servers and devices of an organisation in one private network that you run yourself. Staff reach the file
+server from a branch office or a hotel as they do at their desk, and nobody else reaches it at all. The same software runs an office of
+five people, several sites, or a household.
 
-[![The network as the control page draws it: the master sorbet on top, beside it a VPN provider and the Internet on one side and a linked network on the other; under it the machines at home, at your parents' and the devices on the road. Four numbered ways show where data goes](../assets/pictures/network.svg#only-light)](../assets/pictures/network.svg)
+[![An organisation's network as the control page draws it: the master sorbet in the middle with its standby master, a VPN provider and the Internet beside it; above it remote staff, a branch office, an offsite location and a partner's linked network; below it the head office with five machines on one local network. Six numbered ways show where data goes](../assets/pictures/network.svg#only-light)](../assets/pictures/network.svg)
 [![The same picture for the dark look](../assets/pictures/network-dark.svg#only-dark)](../assets/pictures/network-dark.svg)
+
+The picture shows a head office, a branch office, an offsite location and staff on the road. The control page and Kiwi Server draw your own
+network in the same way.
 
 ## One server in the middle
 
-The *master* is a small server that you rent, `sorbet` in the picture. Every phone, laptop and machine opens one encrypted VPN connection to
-it (WireGuard) and keeps it open. There is no such connection between two of them: what the phone sends to papaya goes through the master
-(①). The control page and Kiwi Server draw your own network in the same way.
+The *master* is a small rented server, `sorbet` in the picture. Every machine and every device opens one encrypted VPN connection to it
+(WireGuard) and keeps it open. There is no such connection between two of them: what a laptop sends to the file server goes through the
+master (①), and so does the traffic between two sites (⑤).
 
-- **Only the master can be seen from the Internet**, and it answers only to devices that you have added. Your home stays closed.
-- **It works from everywhere.** A machine can stand at home, at your parents' or in an office, behind any router.
-- **Without the master, nothing reaches your home from outside.** Your machines keep running, and it can be
-  [set up again](https://kiwi-network.eu/docs/server/kiwi-server/recovery/#the-master-is-lost) or have a second one beside it.
+- **Only the master can be reached from the Internet**, and it answers only to devices that you have added. No site needs an open port in
+  its firewall.
+- **A site can be anywhere**, behind any router and any provider's line.
+- **A standby master** on a second server takes over within minutes when the master fails, and hands back when it returns. While both are
+  away, each site keeps working inside its own building.
 
-## At home, the home network does the work
+## Each site keeps its own traffic
 
-The machines at home are called *nodes*. They run your services. Two things stay inside the house:
+Machines at one site talk to each other directly, over the local network. Files opened from a workstation and the backup of every night (②)
+never leave the building, and run at the speed of your own cables.
 
-- **What is at home talks directly** (③). The PC opens files on papaya over your cable or Wi-Fi, at full speed, and so do two nodes with each
-  other. Nothing of it goes to the master.
-- **One node can be the gateway** (②). It takes along the things that cannot run an app, such as a TV, and blocks advertising for them. You
-  choose which devices use it, or let your router hand it to all of them: [Routers](https://kiwi-network.eu/docs/server/kiwi-server/routers/).
+One machine at each site is the *gateway*. Workstations, printers and phones use it without any software of their own: it answers for the
+network's names, blocks advertising and tracking, and leads into the VPN. A part of the local network, such as a guest Wi-Fi, can be a group
+of its own that reaches none of your services.
+
+## Backups, onsite and offsite
+
+Every machine with data backs up every night, encrypted before the data leaves it:
+
+- **onsite**, to a backup server in the same building (②), for a fast restore;
+- **offsite**, to a second backup server at another location (③), or to storage that you rent, for the day the building is gone.
+
+A machine can add to its backups but cannot delete them, so an intruder cannot destroy them. Each machine tests every week whether a backup
+can be restored. For a service that must not be away for long, a second machine keeps its data current as a *warm standby* (`fig`):
+[Backups](https://kiwi-network.eu/docs/server/kiwi-server/backups/).
 
 ## The way to the Internet
 
-A device on the VPN can send everything through the master (a *full tunnel*) or only what is for your network (a *split tunnel*). With a
-full tunnel the Wi-Fi you sit in sees nothing of what you do.
+A device on the VPN sends everything through the master (a *full tunnel*) or only what is for your network (a *split tunnel*). With a full
+tunnel, a hotel's or a guest's Wi-Fi sees nothing of what your staff do.
 
-From the master, the traffic can go on through a VPN provider where you have an account, or through Riseup. It then passes two VPNs in a
-row, yours and theirs: the **double hop** (②). Websites see the provider's address, and the provider sees only your rented server, not you.
-Without a provider, the traffic leaves from the master's own address:
-[Which way to choose](https://kiwi-network.eu/docs/server/kiwi-server/network/#which-way-you-reach-the-internet).
+From the master, the traffic can go on through a VPN provider. It then passes two VPNs in a row, yours and the provider's: the **double
+hop** (④). Websites see the provider's address, and the provider sees only your rented server. Without a provider, the traffic leaves from
+the master's own address: [Which way to choose](https://kiwi-network.eu/docs/server/kiwi-server/network/#which-way-you-reach-the-internet).
 
-## Who may go where
+## Who may reach what
 
-Each device belongs to a group, and the master lets through only what that group may reach:
+Every device belongs to a group, and the master lets through only what its group may reach. A new network has groups for administrators,
+members, guests and security testers. You add your own, for example for accounting or for contractors, and tick for each one the machines
+or the single services it may open: [Who may open what](https://kiwi-network.eu/docs/server/kiwi-server/network/#who-may-open-what).
 
-| Group | For | May open |
-|---|---|---|
-| `devices` | your own devices | everything |
-| `family` | the people of the house | every app, but not what controls the network |
-| `guests` | visitors | the machines at home, but no other devices |
-| `pentest` | someone who tests the network | nothing |
+People log in to the services with one account each, with a second factor if you require it:
+[Accounts for people](https://kiwi-network.eu/docs/server/kiwi-server/accounts/).
 
-You change this with a few ticks: [Who may open what](https://kiwi-network.eu/docs/server/kiwi-server/network/#who-may-open-what).
+## A partner's network
 
-## Names
+Two organisations that each run a Kiwi Network can link them (⑥). Each keeps its own master, its own keys and its own administrators. The
+other side reaches only the services that you ticked, as `kiwi2` reaches one service on `papaya` in the picture:
+[Link another network](https://kiwi-network.eu/docs/server/kiwi-server/network/#link-another-network).
 
-Every service has a name: the app, the machine, and your network's ending, as in `cloud.papaya.home`. The master answers for these names, and
-at home the gateway does. Both block advertising and tracking on the way. Connections are encrypted with a certificate from your network's
-own authority.
+## Names and certificates
 
-Machines are named after food by custom: masters after fruit dishes (sorbet, crumble), nodes after fruits (papaya, lychee, lime).
+Every service has a name, such as `cloud.papaya.home`, with your own ending in place of `home`. The network answers for these names itself,
+and every connection is encrypted with a certificate from the network's own authority.
 
-## Linked networks
+## Looking after it
 
-Two Kiwi networks can open single services to each other, as `kiwi2` in the picture: yours and a friend's. Each keeps its own master, and
-nothing is open that was not ticked: [Link another network](https://kiwi-network.eu/docs/server/kiwi-server/network/#link-another-network).
+One machine, the *control node* (`quince`), watches all the others. It installs updates in the hours you allow, tells you when something
+is wrong, and unlocks the encrypted disks of the other machines when they restart. You look after everything on one page:
+[The control page](https://kiwi-network.eu/docs/server/kiwi-server/control/).
 
 ## Go on
 
-- [Your first network](https://kiwi-network.eu/docs/server/kiwi-server/first-network/): from what to buy to the first backup.
-- [Example setups](https://kiwi-network.eu/docs/server/kiwi-server/examples/): from one machine to two homes and linked networks.
+- [Your first network](https://kiwi-network.eu/docs/server/kiwi-server/first-network/): from the first server to the first backup.
+- [Example setups](https://kiwi-network.eu/docs/server/kiwi-server/examples/): from one machine to several sites and linked networks.
+- [Security](https://kiwi-network.eu/docs/server/kiwi-server/security/): what protects the network, and where the limits are.
 - [The network in detail](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/): addresses, DNS, MTU, VLANs and commands.

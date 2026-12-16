@@ -23,22 +23,22 @@ LOOKS = {
                   net="#8a949f", fed="#a98bf0", off="#77767b", out="rgba(205,147,9,.22)", outline="#ffc252", no="#ff938c"),
 }
 STYLE = """
-text{font:600 14.5px system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:%(fg)s}
-text.c{font-weight:400;font-size:12px;fill:%(muted)s}text.zl{font-weight:400;font-size:12px;fill:%(muted)s}
-text.n{font-size:12px;font-weight:700;fill:#fff}text.lg{font-weight:400;font-size:12.5px;fill:%(muted)s}text.lgb{font-size:13px}
+text{font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:%(fg)s}
+text.c{font-weight:400;font-size:12.5px;fill:%(muted)s}text.zl{font-weight:400;font-size:12.5px;fill:%(muted)s}
+text.n{font-size:12px;font-weight:700;fill:#fff}text.lg{font-weight:400;font-size:13px;fill:%(muted)s}text.lgb{font-size:13.5px}text.chip{font-size:10px;fill:#fff}
 text.lb{font-weight:400;font-size:12px;fill:%(muted)s;paint-order:stroke;stroke:%(panel)s;stroke-width:6px;stroke-linejoin:round}
 .panel{fill:%(panel)s;stroke:%(edge)s;stroke-width:1.2}rect.card{fill:%(card)s;stroke:%(line)s;stroke-width:1.2}
 rect.zone{fill:%(zone)s;stroke:%(zoneline)s;stroke-dasharray:2 4}rect.away{stroke-dasharray:7 5}rect.fz{stroke:%(fed)s}
-rect.master{fill:%(card)s;stroke:%(accent)s;stroke-width:1.6}rect.out{fill:%(out)s;stroke:%(outline)s;stroke-width:1.2}
+rect.master{fill:%(card)s;stroke:%(accent)s;stroke-width:1.6}rect.standby{fill:%(card)s;stroke:%(muted)s;stroke-width:1.2;stroke-dasharray:6 4}rect.chip{fill:%(fed)s}rect.out{fill:%(out)s;stroke:%(outline)s;stroke-width:1.2}
 rect.web{fill:%(card)s;stroke:%(net)s;stroke-width:1.2;stroke-dasharray:6 4}rect.linked{fill:%(card)s;stroke:%(fed)s;stroke-width:1.4;stroke-dasharray:2 3}
 circle.ring{opacity:.22}circle.m{fill:%(ok)s}circle.d{fill:%(off)s}circle.l{fill:%(fed)s}circle.b{fill:#3584e4}
 path{fill:none;stroke-linecap:round;stroke-linejoin:round}
 path.vpn{stroke:%(vpn)s;stroke-width:2.2;stroke-opacity:.85}
 path.lan{stroke:%(lan)s;stroke-width:1.8}path.net{stroke:%(net)s;stroke-width:1.8;stroke-dasharray:7 5}
-path.fed{stroke:%(fed)s;stroke-width:2.2;stroke-dasharray:9 3 2 3}path.sep{stroke:%(edge)s;stroke-width:1.2}path.no{stroke:%(no)s;stroke-width:3}
+path.fed{stroke:%(fed)s;stroke-width:2.2;stroke-dasharray:9 3 2 3}path.fedt{stroke:%(fed)s;stroke-width:1.8;stroke-opacity:.8}path.standby{stroke:%(muted)s;stroke-width:1.5;stroke-dasharray:6 5}path.sep{stroke:%(edge)s;stroke-width:1.2}path.no{stroke:%(no)s;stroke-width:3}
 path.ah{stroke:none}path.ah.lan,path.ah.net{fill:%(lan)s}path.ah.tun{fill:%(vpn)s}
 """
-DOT = {"machine": "m", "master": "m", "device": "d", "linked": "l"}
+DOT = {"machine": "m", "master": "m", "standby": "m", "device": "d", "linked": "l"}
 
 
 class Picture:
@@ -53,7 +53,7 @@ class Picture:
     def box(self, x, y, w, h, title, lines=(), kind="machine"):
         """A card as the app's: a dot, its name, and under it what it is. The master and what has no dot have their text in the middle."""
         cy = y + h / 2
-        cls = kind if kind in ("master", "out", "web", "linked") else "card"
+        cls = kind if kind in ("master", "standby", "out", "web", "linked") else "card"
         self.boxes.append('<rect class="%s" x="%d" y="%d" width="%d" height="%d" rx="12"/>' % (cls, x, y, w, h))
         first = cy - (len(lines) * 17) / 2 + 5
         if kind in DOT:
@@ -81,6 +81,11 @@ class Picture:
         """A line by its path, for the curves of the tree."""
         self.lines.append('<path class="%s" d="%s"/>' % ("vpn" if kind == "tun" else kind, d))
 
+    def chip(self, x, y, word):
+        """The small violet mark on a card that a linked network may reach, as the app sets it."""
+        self.over.append('<rect class="chip" x="%d" y="%d" width="%d" height="15" rx="7.5"/><text class="chip" x="%d" y="%d">%s</text>'
+                         % (x, y, 12 + len(word) * 6, x + 6, y + 11, escape(word)))
+
     def badge(self, x, y, n):
         self.over.append('<circle class="b" cx="%g" cy="%g" r="9.5"/><text class="n" x="%g" y="%g" text-anchor="middle">%s</text>' % (x, y, x, y + 4.2, n))
 
@@ -105,54 +110,68 @@ def _on(p0, c1, c2, p1, t):
 
 
 def network():
-    """As the Network map of the control page: the master on top with what is beside it, the places under it as zones, each machine on the
-    tree of its place. Added for the docs: the devices, the way out, the home network's own lines, and four numbered ways."""
-    p = Picture("network", 800, 0, 478, "Who is connected to whom, and which way your data takes",
-                "On top, from left to right: the Internet, a VPN provider, the master sorbet, and kiwi2, a network linked to it. Under the "
-                "master three places hang on it, each machine and device by its own VPN connection: at home the machines lime, the gateway, and "
-                "papaya; at your parents' the backup server lychee; on the road a phone and a laptop. At home the TV is connected to lime and the PC "
-                "to papaya by the home network. Four numbered ways: photos go from the phone through sorbet to papaya; a film on the TV goes through "
-                "lime, sorbet and the VPN provider to the Internet, the double hop; files from the PC go to papaya directly; backups go from papaya "
-                "through sorbet to lychee.")
-    p.region(12, 124, 404, 184, "At home")
-    p.region(432, 124, 176, 184, "At your parents'")
-    p.region(624, 124, 164, 184, "On the road")
-    # the top row: out to the Internet on the left, the linked network on the right
-    p.line([(152, 42), (190, 42)], "net"); p.line([(366, 42), (404, 42)]); p.line([(608, 42), (640, 42)], "fed")
-    # each place hangs on the master: a trunk down to it, then one stub for each machine
-    home = ((450, 72), (450, 98), (225, 98), (225, 124))
-    there = ((520, 72), (520, 98), (584, 98), (584, 124))
-    road = ((578, 72), (578, 98), (766, 98), (766, 124))
-    for (p0, c1, c2, p1), left, rows in ((home, 30, (197, 265)), (there, 450, (197,)), (road, 642, (197, 265))):
-        p.path("M%d,%d C%d,%d %d,%d %d,%d L%d,158 L%d,158 L%d,%d" % (p0 + c1 + c2 + p1 + (p1[0], left, left, rows[-1])))
+    """An organisation's network, drawn as the Network map of the control page draws one: the master in the middle with what is beside it,
+    every site and group of devices as a zone on its tree, and the head office with its local network. Six numbered ways."""
+    p = Picture("network", 980, 0, 716, "An organisation's network: who is connected to whom, and which way the data takes",
+                "In the middle is the master sorbet, a rented server, with its standby master beside it; on its other side a VPN provider and the "
+                "Internet. Above it four zones hang on it by VPN: remote staff with laptops and phones, a branch office with its gateway guava and "
+                "its workstations, an offsite location with the backup server damson and a warm standby, and the linked network of a partner. "
+                "Below it is the head office: the machines lime, papaya, medlar, quince and lychee, each on the VPN, and all on one local network "
+                "with the workstations, printers and a guest Wi-Fi that reaches none of the services. Six numbered ways: remote work, the nightly onsite backup on the local "
+                "network, the offsite backup, the way to the Internet through two VPNs, traffic between the sites, and a partner's access to one "
+                "service.")
+    top = (236, 213, 190, 178)                                  # the master's upper edge, the bend, a zone's lower edge, its bar
+    zones = (("Remote staff", 12, 420, (71, 139), "tun"), ("Branch office", 255, 470, (71,), "tun"),
+             ("Offsite", 498, 520, (71, 139), "tun"), ("Partner network · linked", 741, 570, (71,), "fedt"))
+    curves = {}
+    for label, zx, mx, rows, kind in zones:
+        p.region(zx, 14, 227, 176, label, "fz" if kind == "fedt" else "")
+        cx, left = zx + 113, zx + 18
+        curves[label] = ((mx, top[0]), (mx, top[1]), (cx, top[1]), (cx, top[2]))
+        p.path("M%d,%d C%d,%d %d,%d %d,%d L%d,%d L%d,%d L%d,%d" % (mx, top[0], mx, top[1], cx, top[1], cx, top[2], cx, top[3], left, top[3], left, rows[0]), kind)
         for y in rows:
-            p.path("M%d,%d L%d,%d" % (left, y, left + 16, y))
-    # the home network: what stands in one house talks directly
-    p.line([(196, 197), (254, 197)], "lan"); p.line([(196, 265), (254, 265)], "lan"); p.line([(121, 224), (121, 238)], "lan")
-    p.box(12, 14, 140, 56, "The Internet", ["websites"], "web")
-    p.box(190, 14, 176, 56, "VPN provider", ["the second hop"], "web")
-    p.box(404, 12, 204, 60, "sorbet", ["master · your rented server"], "master")
-    p.box(640, 14, 148, 56, "kiwi2", ["linked network"], "linked")
-    p.box(46, 170, 150, 54, "lime", ["the gateway"]); p.box(46, 238, 150, 54, "papaya", ["files, photos"])
-    p.box(254, 170, 146, 54, "TV", ["needs no app"], "device"); p.box(254, 238, 146, 54, "PC", ["at home"], "device")
-    p.box(466, 170, 130, 54, "lychee", ["backup server"])
-    p.box(658, 170, 122, 54, "Phone", ["with Kiwi"], "device"); p.box(658, 238, 122, 54, "Laptop", ["in a hotel"], "device")
-    for (x, y), n in ((_on(*home, .3), 1), (_on(*home, .5), 2), (_on(*home, .7), 4), (_on(*road, .5), 1), (_on(*there, .5), 4),
-                      ((385, 42), 2), ((171, 42), 2), ((225, 197), 2), ((225, 265), 3)):
+            p.path("M%d,%d L%d,%d" % (left, y, left + 16, y), kind)
+    p.line([(368, 98), (368, 112)], "lan")                                              # the branch's own local network
+    p.box(46, 44, 180, 54, "12 laptops", ["staff on the road"], "device"); p.box(46, 112, 180, 54, "20 phones", ["with Kiwi"], "device")
+    p.box(289, 44, 180, 54, "guava", ["gateway"]); p.box(289, 112, 180, 54, "8 workstations", ["on its local network"], "device")
+    p.box(532, 44, 180, 54, "damson", ["offsite backups"]); p.box(532, 112, 180, 54, "fig", ["warm standby"])
+    p.box(775, 44, 180, 54, "kiwi2", ["shares one service"], "linked")
+    # the middle row: the way out on the left, the standby master on the right
+    p.line([(140, 266), (170, 266)], "net"); p.line([(336, 266), (376, 266)]); p.line([(596, 266), (640, 266)], "standby")
+    p.box(12, 238, 128, 56, "The Internet", ["websites"], "web")
+    p.box(170, 238, 166, 56, "VPN provider", ["the second hop"], "web")
+    p.box(376, 236, 220, 60, "sorbet", ["master · rented server"], "master")
+    p.box(640, 238, 172, 56, "sorbet-b", ["standby master"], "standby")
+    # the head office: every machine on the VPN from above, and all of them on one local network below
+    p.region(12, 342, 956, 212, "Head office")
+    machines = ((42, "lime", "gateway · DNS"), (226, "papaya", "files, accounts"), (410, "medlar", "git, chat"),
+                (594, "quince", "control node"), (778, "lychee", "backup server"))
+    p.path("M490,296 L490,372"); p.path("M122,372 L858,372")
+    p.line([(122, 462), (858, 462)], "lan")
+    for x, name, what in machines:
+        p.path("M%d,372 L%d,386" % (x + 80, x + 80)); p.line([(x + 80, 440), (x + 80, 462)], "lan")
+        p.box(x, 386, 160, 54, name, [what])
+    for x, name, what in ((122, "24 workstations", "managed desktops"), (390, "Printers, phones", "need no app"), (658, "Guest Wi-Fi", "reaches no service")):
+        p.line([(x + 100, 462), (x + 100, 484)], "lan")
+        p.box(x, 484, 200, 54, name, [what], "device")
+    p.chip(334, 379, "kiwi2")
+    for (x, y), n in ((_on(*curves["Remote staff"], .5), 1), ((582, 462), 2), (_on(*curves["Offsite"], .5), 3), ((356, 266), 4), ((155, 266), 4),
+                      ((222, 473), 4), (_on(*curves["Branch office"], .5), 5), (_on(*curves["Partner network · linked"], .5), 6)):
         p.badge(x, y, n)
-    p.raw('<path class="sep" d="M28,326 L772,326"/>')
-    for i, (title, way) in enumerate((("Photos on the road", "Phone → sorbet → papaya"),
-                                      ("A film on the TV: the double hop", "TV → lime → sorbet → VPN provider → Internet"),
-                                      ("Files from the PC at home", "PC → papaya directly, it never leaves the house"),
-                                      ("Backups at night", "papaya → sorbet → lychee, encrypted on papaya"))):
-        x, y = (28, 412)[i % 2], 352 + (i // 2) * 44
+    p.raw('<path class="sep" d="M28,572 L952,572"/>')
+    for i, (title, way) in enumerate((("Remote work", "Laptop → sorbet → papaya"),
+                                      ("Onsite backup, every night", "papaya → lychee, on the local network"),
+                                      ("Offsite backup", "papaya → sorbet → damson, encrypted"),
+                                      ("Internet: the double hop", "Workstation → lime → sorbet → provider"),
+                                      ("Between the sites", "Branch → guava → sorbet → head office"),
+                                      ("A partner's access", "kiwi2 → sorbet → one service only"))):
+        x, y = (28, 346, 664)[i % 3], 598 + (i // 3) * 44
         p.badge(x + 10, y, i + 1)
         p.text(x + 28, y - 2, title, "lgb"); p.text(x + 28, y + 15, way, "lg")
-    y = 450
-    p.raw('<path class="vpn" d="M28,%d L64,%d"/>' % (y, y)); p.text(74, y + 4, "VPN, encrypted", "lg")
-    p.raw('<path class="lan" d="M222,%d L258,%d"/>' % (y, y)); p.text(268, y + 4, "home network", "lg")
-    p.raw('<path class="net" d="M412,%d L448,%d"/>' % (y, y)); p.text(458, y + 4, "open Internet", "lg")
-    p.raw('<path class="fed" d="M600,%d L636,%d"/>' % (y, y)); p.text(646, y + 4, "linked network", "lg")
+    y = 690
+    for x, kind, word in ((28, "vpn", "VPN, encrypted"), (236, "lan", "local network"), (438, "net", "open Internet"),
+                          (640, "fed", "linked network"), (812, "standby", "standby")):
+        p.raw('<path class="%s" d="M%d,%d L%d,%d"/>' % (kind, x, y, x + 36, y)); p.text(x + 46, y + 4, word, "lg")
     return p
 
 
