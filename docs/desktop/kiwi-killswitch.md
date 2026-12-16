@@ -23,15 +23,6 @@ that no traffic can leave the computer outside that connection.
   one half is owned by root.
 - It works with GNOME Shell 45 to 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
-
 A GNOME extension is a process without root rights. It cannot change the
 firewall, and it must not be able to. For this reason the daemon does all the
 blocking, and the user interface only sends requests to the daemon.

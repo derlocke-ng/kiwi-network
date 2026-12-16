@@ -25,15 +25,6 @@ dehors de celle-ci.
   votre dossier personnel, l’autre appartient à root.
 - Il fonctionne avec GNOME Shell 45 à 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
-
 Une extension GNOME tourne dans un processus sans droits root. Elle ne peut
 pas modifier le pare-feu, et elle ne doit pas le pouvoir. C’est pourquoi tout
 le blocage est fait par le démon, et l’interface ne fait que lui transmettre

@@ -25,15 +25,6 @@ verbinding om kan versturen.
   geïnstalleerd, het andere is van root.
 - Werkt met GNOME Shell 45 tot en met 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
-
 Een GNOME-extensie is een proces zonder rootrechten. Ze kan de firewall niet
 aanpassen, en dat mag ook niet. Daarom doet de daemon al het blokkeren, en
 stuurt de gebruikersinterface alleen verzoeken naar de daemon.
