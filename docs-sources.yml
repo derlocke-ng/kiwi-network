@@ -49,6 +49,11 @@ sources:
           - control.md
           - status-page.md
           - gui.md
+      - Guides for single apps:
+          - public-services.md
+          - messenger.md
+          - game-servers.md
+          - local-ai.md
       - Machines and network:
           - machines.md
           - boards.md
@@ -70,6 +75,7 @@ sources:
           - recovery-reference.md
           - security-reference.md
           - gui-reference.md
+          - roles-reference.md
   - repo: derlocke-ng/kiwi-app
     overview: server/kiwi.md
     groups:
