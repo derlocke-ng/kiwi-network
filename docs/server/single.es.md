@@ -18,12 +18,8 @@ queda idéntica tanto si la preparas con kiwi-server como con las dos
 herramientas, y por ambos caminos se derivan los mismos secretos a partir del
 mismo seed.
 
-```
-machine.yaml ──kiwi-modules render──▶ bundle/ ──copy──▶ sudo kiwi-stack apply bundle/
-                                      stack.sh            → podman quadlets (or compose)
-                                      docker-compose.yml  → configs, host units, timers
-                                      quadlets/  configs  → kiwi-stack.target, verify
-```
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine.svg#only-light)
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine-dark.svg#only-dark)
 
 ## Generar una máquina { #render-a-machine }
 

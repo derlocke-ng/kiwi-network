@@ -32,22 +32,8 @@ De software staat in drie repository’s:
 Het schema laat zien hoe het framework een hub in je browser wordt, en met
 welke servers de browser daarna praat.
 
-```
-kiwi-framework  (engine: shared data layer, React UI, hub pages, apps)
-      │  pinned by commit or tag
-      ▼
-a distribution  (Armory: distribution.js + locales/ + app overlays)
-      │  build → static files
-      ▼
-any static host (GitHub Pages)  or  the hub container (nginx + HUB_* settings)
-      │  HTTPS
-      ▼
-┌──────────────── your browser: all the logic and all the crypto ────────────────┐
-│  wss://   nostr relays: the hub's own, a public area, one network per space    │
-│  https:// Blossom media servers: encrypted files, addressed by their SHA-256   │
-│  WebRTC   browser to browser: direct file transfers, calls, pong               │
-└─────────────────────────────────────────────────────────────────────────────────┘
-```
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## De begrippen op deze pagina { #the-words }
 

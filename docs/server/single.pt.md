@@ -17,12 +17,8 @@ kiwi-server traz uma cópia de cada uma, fixada numa tag de versão. Quer prepar
 a máquina com o kiwi-server, quer com as duas ferramentas, o resultado é
 idêntico, e as duas vias derivam os mesmos segredos da mesma seed.
 
-```
-machine.yaml ──kiwi-modules render──▶ bundle/ ──copy──▶ sudo kiwi-stack apply bundle/
-                                      stack.sh            → podman quadlets (or compose)
-                                      docker-compose.yml  → configs, host units, timers
-                                      quadlets/  configs  → kiwi-stack.target, verify
-```
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine.svg#only-light)
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine-dark.svg#only-dark)
 
 ## Gerar a configuração de uma máquina { #render-a-machine }
 

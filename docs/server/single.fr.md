@@ -19,12 +19,8 @@ outils, épinglée sur un tag de version. Le résultat sur la machine est
 identique, que vous la configuriez avec kiwi-server ou avec les deux outils, et
 les deux méthodes dérivent les mêmes secrets du même seed.
 
-```
-machine.yaml ──kiwi-modules render──▶ bundle/ ──copy──▶ sudo kiwi-stack apply bundle/
-                                      stack.sh            → podman quadlets (or compose)
-                                      docker-compose.yml  → configs, host units, timers
-                                      quadlets/  configs  → kiwi-stack.target, verify
-```
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine.svg#only-light)
+![machine.yaml becomes a bundle, which kiwi-stack starts on the machine](../assets/pictures/single-machine-dark.svg#only-dark)
 
 ## Générer la configuration d’une machine { #render-a-machine }
 

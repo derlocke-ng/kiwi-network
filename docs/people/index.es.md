@@ -32,22 +32,8 @@ El software está repartido en tres repositorios:
 El diagrama muestra cómo el framework se convierte en un hub en tu navegador y
 con qué servidores habla después el navegador.
 
-```
-kiwi-framework  (engine: shared data layer, React UI, hub pages, apps)
-      │  pinned by commit or tag
-      ▼
-a distribution  (Armory: distribution.js + locales/ + app overlays)
-      │  build → static files
-      ▼
-any static host (GitHub Pages)  or  the hub container (nginx + HUB_* settings)
-      │  HTTPS
-      ▼
-┌──────────────── your browser: all the logic and all the crypto ────────────────┐
-│  wss://   nostr relays: the hub's own, a public area, one network per space    │
-│  https:// Blossom media servers: encrypted files, addressed by their SHA-256   │
-│  WebRTC   browser to browser: direct file transfers, calls, pong               │
-└─────────────────────────────────────────────────────────────────────────────────┘
-```
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs.svg#only-light)
+![A web server hands out the app; everything runs in your browser, which talks to relays, media servers and other browsers](../assets/pictures/hubs-dark.svg#only-dark)
 
 ## Los términos que se usan aquí { #the-words }
 

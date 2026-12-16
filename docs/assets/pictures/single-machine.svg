@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 96 960 112" role="img" aria-labelledby="single-machine-t single-machine-d">
+<title id="single-machine-t">From one file to a running machine</title>
+<desc id="single-machine-d">machine.yaml says what the machine runs. kiwi-modules makes a bundle of it. You copy the bundle to the machine, and kiwi-stack apply starts everything as system services.</desc>
+<style>
+text{font:600 14.5px system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#2e2e33}
+text.c{font-weight:400;font-size:12px;fill:#6b6b70}text.zl{font-weight:400;font-size:12px;fill:#6b6b70}
+text.n{font-size:12px;font-weight:700;fill:#fff}text.lg{font-weight:400;font-size:12.5px;fill:#6b6b70}text.lgb{font-size:13px}
+text.lb{font-weight:400;font-size:12px;fill:#6b6b70;paint-order:stroke;stroke:#ffffff;stroke-width:6px;stroke-linejoin:round}
+.panel{fill:#ffffff;stroke:#d9dde0;stroke-width:1.2}rect.card{fill:#ffffff;stroke:rgba(0,0,6,.18);stroke-width:1.2}
+rect.zone{fill:rgba(0,0,6,.035);stroke:rgba(0,0,6,.22);stroke-dasharray:2 4}rect.away{stroke-dasharray:7 5}rect.fz{stroke:#7a4fd0}
+rect.master{fill:#ffffff;stroke:#0461be;stroke-width:1.6}rect.out{fill:rgba(229,165,10,.18);stroke:#905400;stroke-width:1.2}
+rect.web{fill:#ffffff;stroke:#8a8a90;stroke-width:1.2;stroke-dasharray:6 4}rect.linked{fill:#ffffff;stroke:#7a4fd0;stroke-width:1.4;stroke-dasharray:2 3}
+circle.ring{opacity:.22}circle.m{fill:#2ec27e}circle.d{fill:#9a9a9e}circle.l{fill:#7a4fd0}circle.b{fill:#3584e4}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+path.vpn{stroke:#007c3d;stroke-width:2.2;stroke-opacity:.85}
+path.lan{stroke:#5e5e66;stroke-width:1.8}path.net{stroke:#8a8a90;stroke-width:1.8;stroke-dasharray:7 5}
+path.fed{stroke:#7a4fd0;stroke-width:2.2;stroke-dasharray:9 3 2 3}path.sep{stroke:#d9dde0;stroke-width:1.2}path.no{stroke:#c30000;stroke-width:3}
+path.ah{stroke:none}path.ah.lan,path.ah.net{fill:#5e5e66}path.ah.tun{fill:#007c3d}
+</style>
+<rect class="panel" x="1" y="97" width="958" height="110" rx="14"/>
+<path class="lan" d="M212,152 L272,152"/>
+<path class="ah lan" d="M272,152 L260.1,159 L260.1,145 z"/>
+<path class="lan" d="M452,152 L512,152"/>
+<path class="ah lan" d="M512,152 L500.1,159 L500.1,145 z"/>
+<path class="lan" d="M692,152 L752,152"/>
+<path class="ah lan" d="M752,152 L740.1,159 L740.1,145 z"/>
+<rect class="card" x="32" y="112" width="180" height="80" rx="12"/>
+<circle class="ring d" cx="52" cy="152" r="9"/><circle class="d" cx="52" cy="152" r="5"/>
+<text class="" x="68" y="148.5" text-anchor="start">machine.yaml</text>
+<text class="c" x="68" y="166.5" text-anchor="start">what it should run</text>
+<rect class="card" x="272" y="112" width="180" height="80" rx="12"/>
+<circle class="ring m" cx="292" cy="152" r="9"/><circle class="m" cx="292" cy="152" r="5"/>
+<text class="" x="308" y="148.5" text-anchor="start">kiwi-modules</text>
+<text class="c" x="308" y="166.5" text-anchor="start">makes the bundle</text>
+<rect class="card" x="512" y="112" width="180" height="80" rx="12"/>
+<circle class="ring d" cx="532" cy="152" r="9"/><circle class="d" cx="532" cy="152" r="5"/>
+<text class="" x="548" y="148.5" text-anchor="start">The bundle</text>
+<text class="c" x="548" y="166.5" text-anchor="start">one folder to copy</text>
+<rect class="master" x="752" y="112" width="176" height="80" rx="12"/>
+<circle class="ring m" cx="772" cy="152" r="9"/><circle class="m" cx="772" cy="152" r="5"/>
+<text class="" x="788" y="148.5" text-anchor="start">kiwi-stack</text>
+<text class="c" x="788" y="166.5" text-anchor="start">starts and checks it</text>
+</svg>

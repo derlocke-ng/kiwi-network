@@ -25,15 +25,6 @@ fuera de esa conexión.
   carpeta personal y la otra pertenece a root.
 - Funciona con GNOME Shell de la 45 a la 50.
 
-```
-┌─ your session (unprivileged) ─────────────┐   ┌─ root ──────────────────────┐
-│  GNOME Quick Settings toggle              │   │  kiwi-killswitchd           │
-│  kiwi-killswitch-settings (GTK4)          │──▶│   nftables  (inet + netdev) │
-│  kiwi-killswitch (CLI)                    │   │   systemd-resolved steering │
-└───────────────────────────────────────────┘   │   NM + kernel event watcher │
-             D-Bus system bus, group `wheel`    └─────────────────────────────┘
-```
-
 Una extensión de GNOME es un proceso sin permisos de root. No puede modificar
 el cortafuegos, y tampoco debe poder hacerlo. Por eso todo el bloqueo lo hace
 el daemon, y la interfaz de usuario se limita a enviarle peticiones.

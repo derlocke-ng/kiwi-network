@@ -20,12 +20,8 @@ de exit gebruikt die ze nodig hebben, en verder verandert er niets op de host.
 | [**kiwi-fox**](kiwi-fox.md) | **Browserprofielen die een exit gebruiken.** Elk profiel draait Camoufox, Firefox of Tor Browser en heeft een eigen opslag |
 | [**Providermodules**](providers.md) | Modules die exits aanmaken via Tor, een VPN (met gluetun), 9proxy of Mysterium. Met Tor en Mysterium kom je snel aan extra IP-adressen, wat handig is om te testen |
 
-```
- client A: socks5://…  ─┐                                   ┌─ box "client-a" (Fedora: ssh, ansible, dnf …)
- client B: socks5://…  ─┼─ kiwi-proxy exits ─▶ gateways ───┼─ browser profile "client-b"
- Tor / Mysterium / VPN ─┘   one per upstream   only route   └─ curl, mail, any app: socks5h://127.0.0.1:1082
-                                               is the exit
-```
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks.svg#only-light)
+![Three apps, each with one exit of its own, to client A, to client B and to Tor](../assets/pictures/client-networks-dark.svg#only-dark)
 
 ## Hoe de exits gescheiden blijven { #how-it-stays-clean }
 

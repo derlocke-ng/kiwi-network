@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 88 960 414" role="img" aria-labelledby="hubs-t hubs-d">
+<title id="hubs-t">How a hub comes to you, and where your data is</title>
+<desc id="hubs-d">kiwi-framework is the engine, a distribution such as Armory is made from it, and a web server hands out its files. Everything then runs in your browser, which talks to relays for posts and chats, to media servers for encrypted files, and directly to other browsers for calls and transfers.</desc>
+<style>
+text{font:600 14.5px system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;fill:#2e2e33}
+text.c{font-weight:400;font-size:12px;fill:#6b6b70}text.zl{font-weight:400;font-size:12px;fill:#6b6b70}
+text.n{font-size:12px;font-weight:700;fill:#fff}text.lg{font-weight:400;font-size:12.5px;fill:#6b6b70}text.lgb{font-size:13px}
+text.lb{font-weight:400;font-size:12px;fill:#6b6b70;paint-order:stroke;stroke:#ffffff;stroke-width:6px;stroke-linejoin:round}
+.panel{fill:#ffffff;stroke:#d9dde0;stroke-width:1.2}rect.card{fill:#ffffff;stroke:rgba(0,0,6,.18);stroke-width:1.2}
+rect.zone{fill:rgba(0,0,6,.035);stroke:rgba(0,0,6,.22);stroke-dasharray:2 4}rect.away{stroke-dasharray:7 5}rect.fz{stroke:#7a4fd0}
+rect.master{fill:#ffffff;stroke:#0461be;stroke-width:1.6}rect.out{fill:rgba(229,165,10,.18);stroke:#905400;stroke-width:1.2}
+rect.web{fill:#ffffff;stroke:#8a8a90;stroke-width:1.2;stroke-dasharray:6 4}rect.linked{fill:#ffffff;stroke:#7a4fd0;stroke-width:1.4;stroke-dasharray:2 3}
+circle.ring{opacity:.22}circle.m{fill:#2ec27e}circle.d{fill:#9a9a9e}circle.l{fill:#7a4fd0}circle.b{fill:#3584e4}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+path.vpn{stroke:#007c3d;stroke-width:2.2;stroke-opacity:.85}
+path.lan{stroke:#5e5e66;stroke-width:1.8}path.net{stroke:#8a8a90;stroke-width:1.8;stroke-dasharray:7 5}
+path.fed{stroke:#7a4fd0;stroke-width:2.2;stroke-dasharray:9 3 2 3}path.sep{stroke:#d9dde0;stroke-width:1.2}path.no{stroke:#c30000;stroke-width:3}
+path.ah{stroke:none}path.ah.lan,path.ah.net{fill:#5e5e66}path.ah.tun{fill:#007c3d}
+</style>
+<rect class="panel" x="1" y="89" width="958" height="412" rx="14"/>
+<path class="lan" d="M248,144 L296,144"/>
+<path class="ah lan" d="M296,144 L284.1,151 L284.1,137 z"/>
+<path class="lan" d="M512,144 L560,144"/>
+<path class="ah lan" d="M560,144 L548.1,151 L548.1,137 z"/>
+<path class="lan" d="M668,184 L668,216 L480,216 L480,252"/>
+<path class="ah lan" d="M480,252 L473,240.1 L487,240.1 z"/>
+<path class="vpn" d="M377.6,344 L160,408"/>
+<path class="ah tun" d="M160,408 L169.441,397.927 L173.392,411.358 z"/>
+<path class="vpn" d="M480,344 L480,408"/>
+<path class="ah tun" d="M480,408 L473,396.1 L487,396.1 z"/>
+<path class="vpn" d="M582.4,344 L800,408"/>
+<path class="ah tun" d="M800,408 L786.608,411.358 L790.559,397.927 z"/>
+<rect class="card" x="32" y="104" width="216" height="80" rx="12"/>
+<circle class="ring m" cx="52" cy="144" r="9"/><circle class="m" cx="52" cy="144" r="5"/>
+<text class="" x="68" y="140.5" text-anchor="start">kiwi-framework</text>
+<text class="c" x="68" y="158.5" text-anchor="start">the engine</text>
+<rect class="card" x="296" y="104" width="216" height="80" rx="12"/>
+<circle class="ring m" cx="316" cy="144" r="9"/><circle class="m" cx="316" cy="144" r="5"/>
+<text class="" x="332" y="140.5" text-anchor="start">Armory, or your own</text>
+<text class="c" x="332" y="158.5" text-anchor="start">name, look, apps</text>
+<rect class="card" x="560" y="104" width="216" height="80" rx="12"/>
+<circle class="ring m" cx="580" cy="144" r="9"/><circle class="m" cx="580" cy="144" r="5"/>
+<text class="" x="596" y="140.5" text-anchor="start">A web server</text>
+<text class="c" x="596" y="158.5" text-anchor="start">hands out the files</text>
+<rect class="master" x="330" y="252" width="300" height="92" rx="12"/>
+<circle class="ring m" cx="350" cy="298" r="9"/><circle class="m" cx="350" cy="298" r="5"/>
+<text class="" x="366" y="286" text-anchor="start">Your browser</text>
+<text class="c" x="366" y="304" text-anchor="start">everything runs here, and</text>
+<text class="c" x="366" y="320" text-anchor="start">encrypts what is private</text>
+<rect class="web" x="48" y="410" width="224" height="76" rx="12"/>
+<text class="" x="160" y="444.5" text-anchor="middle">Relays</text>
+<text class="c" x="160" y="462.5" text-anchor="middle">posts, chats, lists</text>
+<rect class="web" x="368" y="410" width="224" height="76" rx="12"/>
+<text class="" x="480" y="444.5" text-anchor="middle">Media servers</text>
+<text class="c" x="480" y="462.5" text-anchor="middle">encrypted files</text>
+<rect class="card" x="688" y="410" width="224" height="76" rx="12"/>
+<circle class="ring d" cx="708" cy="448" r="9"/><circle class="d" cx="708" cy="448" r="5"/>
+<text class="" x="724" y="444.5" text-anchor="start">Other browsers</text>
+<text class="c" x="724" y="462.5" text-anchor="start">calls, direct transfers</text>
+</svg>

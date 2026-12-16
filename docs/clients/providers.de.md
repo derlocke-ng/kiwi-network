@@ -54,11 +54,8 @@ nicht an ein einziges Ziel geht. Stattdessen sind Provider und Gateway über ein
 Bridge-Netzwerk von rootless Podman verbunden, `kf-providers`, in dem jedes
 Modul eine feste Adresse hat:
 
-```
-provider container ──── kf-providers bridge ──── gateway ──── box / browser / tool
-(its own way out)                                permits only <provider-ip>:port
-SOCKS5 only
-```
+![A box goes through the gateway to the provider's container, and only there](../assets/pictures/providers.svg#only-light)
+![A box goes through the gateway to the provider's container, and only there](../assets/pictures/providers-dark.svg#only-dark)
 
 - **Tor** bietet SOCKS5 selbst an. kiwi-proxy schickt für jeden Exit eigene
   Zugangsdaten, und die Tor-Option `IsolateSOCKSAuth` gibt dann jedem Exit
