@@ -26,6 +26,7 @@ leave:
   - architecture.md
   - decisions.md
   - detection-notes.md
+  - control-reference.md
   - development.md
   - stores.md
   - testing-hardware.md
