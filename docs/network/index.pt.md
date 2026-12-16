@@ -88,7 +88,7 @@ da mesh. Há duas definições que abrem mais portas:
   com o erro 403 aos pedidos vindos de fora. Esta definição destina-se a um hub
   ou a um relay público.
 - `vpn-server.unlock_relay` abre as portas TCP dos
-  [anéis Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) para
+  [anéis Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) para
   máquinas que estão atrás de NAT. O Tang é um servidor que permite a uma
   máquina com o disco cifrado desbloqueá-lo no arranque, e um anel é um
   servidor Tang com as suas próprias chaves.
@@ -198,7 +198,7 @@ intervalo não é uma definição única: está repartido por várias (`mesh_sub
 | Clientes do wg-easy | `10.8.0.0/24`; o servidor é `10.8.0.1` |
 | Grupos de clientes | `10.8.1.0/24` … `10.8.4.0/24` |
 | Rede da stack | `172.64.0.0/24` num master, `172.128.0.0/24` num node |
-| MTU do WireGuard | `1376` (`wg_mtu`), medida com [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| MTU do WireGuard | `1376` (`wg_mtu`), medida com [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | MTU da bridge da stack | `1500` (`bridge_mtu`) |
 
 A stack de uma máquina é o conjunto de contentores que os seus módulos põem a

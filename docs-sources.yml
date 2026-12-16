@@ -43,9 +43,17 @@ sources:
           - examples.md
       - Every day:
           - using.md
+          - add-devices.md
+          - accounts.md
           - apps.md
           - control.md
+          - status-page.md
           - gui.md
+      - Guides for single apps:
+          - public-services.md
+          - messenger.md
+          - game-servers.md
+          - local-ai.md
       - Machines and network:
           - machines.md
           - boards.md
@@ -60,6 +68,14 @@ sources:
           - fleet.md
           - roles.md
           - modules.md
+      - In detail:
+          - machines-reference.md
+          - network-reference.md
+          - backups-reference.md
+          - recovery-reference.md
+          - security-reference.md
+          - gui-reference.md
+          - roles-reference.md
   - repo: derlocke-ng/kiwi-app
     overview: server/kiwi.md
     groups:

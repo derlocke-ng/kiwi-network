@@ -89,7 +89,7 @@ soltanto dall’interno della mesh. Due impostazioni aprono altre porte:
   da fuori le pagine di amministrazione rispondono con l’errore 403. È
   un’impostazione pensata per un hub o un relay pubblico.
 - `vpn-server.unlock_relay` apre le porte TCP degli
-  [anelli Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) per le
+  [anelli Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) per le
   macchine dietro NAT. Tang è un server che permette a una macchina con il
   disco cifrato di sbloccarlo all’avvio, e un anello è un server Tang con le
   proprie chiavi.
@@ -200,7 +200,7 @@ Il file fleet le imposta tutte.
 | Client di wg-easy | `10.8.0.0/24`; il server è `10.8.0.1` |
 | Gruppi di client | `10.8.1.0/24` … `10.8.4.0/24` |
 | Rete dello stack | `172.64.0.0/24` su un master, `172.128.0.0/24` su un node |
-| MTU di WireGuard | `1376` (`wg_mtu`), misurata con [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| MTU di WireGuard | `1376` (`wg_mtu`), misurata con [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | MTU del bridge dello stack | `1500` (`bridge_mtu`) |
 
 Lo stack di una macchina è l’insieme dei container eseguiti dai suoi moduli.

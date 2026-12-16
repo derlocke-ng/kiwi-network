@@ -86,7 +86,7 @@ porty otwierają dwa ustawienia:
   zapytania z zewnątrz błędem 403. To ustawienie jest przeznaczone dla
   publicznego huba albo przekaźnika.
 - `vpn-server.unlock_relay` otwiera porty TCP
-  [pierścieni Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) dla
+  [pierścieni Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) dla
   maszyn za NAT-em. Tang to serwer, dzięki któremu maszyna z zaszyfrowanym
   dyskiem może odblokować ten dysk przy starcie, a pierścień to jeden serwer
   Tang z własnymi kluczami.
@@ -194,7 +194,7 @@ tylko w kilku ustawieniach: `mesh_subnet`, w module vpn-server `server_ip`,
 | Klienci wg-easy | `10.8.0.0/24`; serwer ma adres `10.8.0.1` |
 | Grupy klientów | `10.8.1.0/24` … `10.8.4.0/24` |
 | Sieć stacku | `172.64.0.0/24` na masterze, `172.128.0.0/24` na nodzie |
-| MTU WireGuard | `1376` (`wg_mtu`), zmierzone poleceniem [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| MTU WireGuard | `1376` (`wg_mtu`), zmierzone poleceniem [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | MTU mostu stacku | `1500` (`bridge_mtu`) |
 
 Stack maszyny to wszystkie kontenery, które uruchamiają jej moduły. Każda

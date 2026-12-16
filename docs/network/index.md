@@ -82,7 +82,7 @@ settings open more ports:
   be reached from the mesh only, and the admin pages answer requests from
   outside with the error 403. This setting is meant for a public hub or relay.
 - `vpn-server.unlock_relay` opens the TCP ports of
-  [Tang rings](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) for
+  [Tang rings](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) for
   machines behind NAT. Tang is a server that lets a machine with an encrypted
   disk unlock that disk at boot, and a ring is one Tang server with its own
   keys.
@@ -188,7 +188,7 @@ setting but is spread over several (`mesh_subnet`, the vpn-server's `server_ip`,
 | wg-easy clients | `10.8.0.0/24`; the server is `10.8.0.1` |
 | Client groups | `10.8.1.0/24` … `10.8.4.0/24` |
 | Stack network | `172.64.0.0/24` on a master, `172.128.0.0/24` on a node |
-| WireGuard MTU | `1376` (`wg_mtu`), measured with [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| WireGuard MTU | `1376` (`wg_mtu`), measured with [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | Stack bridge MTU | `1500` (`bridge_mtu`) |
 
 A machine's stack is the set of containers that its modules run. Every machine

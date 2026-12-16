@@ -90,7 +90,7 @@ Zwei Einstellungen öffnen weitere Ports:
   Anfragen von außen mit dem Fehler 403. Gedacht ist die Einstellung für einen
   öffentlichen Hub oder ein öffentliches Relay.
 - `vpn-server.unlock_relay` öffnet die TCP-Ports von
-  [Tang-Ringen](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) für
+  [Tang-Ringen](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) für
   Maschinen hinter NAT. Tang ist ein Server, mit dessen Hilfe eine Maschine ihre
   verschlüsselte Festplatte beim Start selbst entsperren kann. Ein Ring ist ein
   Tang-Server mit eigenen Schlüsseln.
@@ -204,7 +204,7 @@ Tor `socks_policy_accept`. Die Fleet-Datei setzt sie alle.
 | Clients von wg-easy | `10.8.0.0/24`; der Server hat `10.8.0.1` |
 | Client-Gruppen | `10.8.1.0/24` … `10.8.4.0/24` |
 | Stack-Netzwerk | `172.64.0.0/24` auf einem Master, `172.128.0.0/24` auf einem Node |
-| WireGuard-MTU | `1376` (`wg_mtu`), gemessen mit [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| WireGuard-MTU | `1376` (`wg_mtu`), gemessen mit [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | MTU der Stack-Bridge | `1500` (`bridge_mtu`) |
 
 Der Stack einer Maschine besteht aus den Containern, in denen ihre Module

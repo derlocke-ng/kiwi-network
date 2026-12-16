@@ -88,7 +88,7 @@ dentro de la mesh. Hay dos ajustes que abren más puertos:
   administración responden con el error 403 a las peticiones que llegan de
   fuera. Este ajuste está pensado para un hub o un relay públicos.
 - `vpn-server.unlock_relay` abre los puertos TCP de los
-  [anillos Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) para
+  [anillos Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#how-an-encrypted-disk-unlocks) para
   las máquinas que están detrás de NAT. Tang es un servidor que permite a una
   máquina con el disco cifrado desbloquearlo al arrancar, y un anillo es un
   servidor Tang con sus propias claves.
@@ -200,7 +200,7 @@ ponerlos todos.
 | Clientes de wg-easy | `10.8.0.0/24`; el servidor es `10.8.0.1` |
 | Grupos de clientes | `10.8.1.0/24` … `10.8.4.0/24` |
 | Red del stack | `172.64.0.0/24` en un master, `172.128.0.0/24` en un node |
-| MTU de WireGuard | `1376` (`wg_mtu`), medida con [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
+| MTU de WireGuard | `1376` (`wg_mtu`), medida con [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network-reference/#measuring-the-mtu) |
 | MTU del bridge del stack | `1500` (`bridge_mtu`) |
 
 El stack de una máquina es el conjunto de contenedores que ejecutan sus módulos.
