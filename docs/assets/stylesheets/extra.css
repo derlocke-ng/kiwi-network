@@ -121,7 +121,7 @@
 
 /* ---------- landing page ---------- */
 .kiwi-hero { text-align: center; padding: 1.2rem 0 .6rem; }
-.kiwi-hero img { width: 96px; height: 96px; filter: drop-shadow(0 8px 22px rgba(91, 69, 144, .28)); }
+.kiwi-hero img { width: 96px; height: 96px; filter: drop-shadow(0 8px 22px hsla(92, 48%, 30%, .30)); }
 .kiwi-hero .kiwi-motto { margin: .6rem 0 .2rem; color: var(--md-typeset-a-color); font-style: italic; }
 .md-typeset .kiwi-hero h1 { font-size: 2.3em; margin: .2rem 0 .6rem; }
 .kiwi-hero .kiwi-lede { max-width: 34em; margin: 0 auto 1.2rem; color: var(--md-default-fg-color--light); font-size: 1.05em; }

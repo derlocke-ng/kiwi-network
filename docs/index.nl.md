@@ -34,7 +34,7 @@ hide:
 
 <a href="server/modules/">
 <strong>Modules</strong>
-<span>De 20 diensten die een machine kan draaien, van WireGuard en Pi-hole tot Nextcloud, Vaultwarden, back-ups en Immich.</span>
+<span>De 37 diensten die een machine kan draaien, van WireGuard en Pi-hole tot Nextcloud, Vaultwarden, back-ups en Immich.</span>
 <em>Wat een node kan draaien →</em>
 </a>
 
@@ -95,8 +95,8 @@ Elke machine heeft een rol. Die bepaalt wat de machine in het netwerk doet.
 
 Masters zijn vernoemd naar fruitgerechten (sorbet, crumble, compote), nodes naar
 vruchten (papaya, lychee, quince). De master is de enige machine die bereikbaar
-moet zijn vanaf internet. Standaard staat er precies één poort open: WireGuard,
-op UDP 51820.
+moet zijn vanaf internet. Standaard staan er twee poorten open: WireGuard
+op UDP 51820, en SSH, alleen met sleutels.
 
 ```bash
 kiwi install kiwi-server            # of vanuit een kloon: ./install.sh install

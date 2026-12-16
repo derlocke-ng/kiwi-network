@@ -406,7 +406,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
 
 /* ---------- network-first homepage ---------- */
 .hero__center { text-align: center; display: flex; flex-direction: column; align-items: center; }
-.hero__logo { width: 104px; height: 104px; margin-bottom: 14px; filter: drop-shadow(0 10px 24px rgba(91, 69, 144, .28)); }
+.hero__logo { width: 104px; height: 104px; margin-bottom: 14px; filter: drop-shadow(0 10px 24px hsla(92, 48%, 30%, .30)); }
 .motto { margin: 0 0 10px; color: var(--accent); font-size: 1.02rem; letter-spacing: .02em; }
 .hero__center h1 { font-size: clamp(2.3rem, 1.5rem + 3.6vw, 4rem); letter-spacing: -.03em; margin-bottom: 16px; }
 .hero__center .lede { max-width: 34em; margin: 0 auto 26px; }
