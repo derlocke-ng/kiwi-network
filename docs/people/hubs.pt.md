@@ -130,7 +130,7 @@ O relay de um hub público aceita publicações vindas da mesh. A partir da
 Internet, só aceita publicações de membros que provem que têm a sua chave
 (NIP-42). Os membros são as pessoas da lista assinada pelos administradores
 (`write_pubkeys`). Com `members: registered`, é membro qualquer pessoa que
-tenha conta no hub. Vê a [referência dos módulos](../server/modules.md#people).
+tenha conta no hub. Vê a [referência dos módulos](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

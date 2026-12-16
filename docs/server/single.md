@@ -88,7 +88,7 @@ the bundle's `runtime` names, which is either podman 4.4+ with catatonit or
 docker with the compose plugin. On Debian, kiwi-stack installs podman itself.
 
 `apply` does the same with a stack as a kiwi-server role does (see
-[Machines](machines.md#apply)), except that it does not set the hostname and
+[Machines](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), except that it does not set the hostname and
 the time zone. You can repeat it, and applying the same bundle again changes
 nothing. There is no rollback. To get data back, use `kiwi-stack restore` from
 the backup module. To get an older configuration back, apply an older bundle.

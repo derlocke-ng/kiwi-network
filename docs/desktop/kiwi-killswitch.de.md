@@ -79,7 +79,7 @@ Sperren, und die Oberfläche schickt ihm nur Anfragen.
   Kill-Switch ist zu keinem Zeitpunkt dazwischen ausgeschaltet.
 - **Vertrauenswürdige kiwi-nodes.** In deinem Netz gibt es vielleicht ein
   Gateway, das deinen Verkehr ohnehin schon durch einen Tunnel schickt. In
-  einem Kiwi-Netzwerk ist das ein [Gateway-Node](../server/roles.md#node). In
+  einem Kiwi-Netzwerk ist das ein [Gateway-Node](https://kiwi-network.eu/docs/server/kiwi-server/roles/). In
   seinem eigenen Netz kann so ein Gateway die Rolle des VPN übernehmen. Der
   Kill-Switch erkennt es an seiner IP-Adresse **und** seiner MAC-Adresse. Das
   musst du selbst einschalten. Der Kill-Switch entscheidet nie von sich aus,

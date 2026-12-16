@@ -75,7 +75,7 @@ interface limita-se a enviar-lhe pedidos.
   momento pelo meio.
 - **kiwi-nodes de confiança.** A tua rede pode ter um gateway que já envia o
   teu tráfego por um túnel. Numa Kiwi Network, esse gateway é um
-  [node gateway](../server/roles.md#node). Na sua própria rede, um gateway
+  [node gateway](https://kiwi-network.eu/docs/server/kiwi-server/roles/). Na sua própria rede, um gateway
   destes pode substituir a VPN. O kill switch reconhece-o pelo endereço IP
   **e** pelo endereço MAC. Tens de ativar isto tu próprio. O kill switch
   nunca decide sozinho que um gateway é de confiança.

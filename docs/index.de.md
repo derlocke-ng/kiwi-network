@@ -32,7 +32,7 @@ hide:
 <em>Netzwerk aufsetzen →</em>
 </a>
 
-<a href="server/modules/">
+<a href="server/kiwi-server/apps/">
 <strong>Module</strong>
 <span>Die 37 Dienste, die eine Maschine übernehmen kann – von WireGuard und Pi-hole bis Nextcloud, Vaultwarden, Backups und Immich.</span>
 <em>Was ein Node kann →</em>
@@ -70,7 +70,7 @@ eingeplant.
   jemand an der Tastatur sitzt: von ihrem eigenen Installations-Image oder
   direkt auf einem gemieteten Server über die API des Hosters. Heute wird netcup
   unterstützt, weitere Hoster sind
-  [geplant](server/roadmap.md#more-hosters-and-network-boot).
+  [geplant](https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md).
 - **Automatische Updates.** Updates werden automatisch eingespielt. Neu
   gestartet wird eine Maschine nur in den Stunden, die du dafür freigegeben
   hast.

@@ -92,7 +92,7 @@ oder docker mit dem Compose-Plugin. Unter Debian installiert kiwi-stack podman
 selbst.
 
 `apply` macht mit einem Stack dasselbe wie eine Rolle von kiwi-server (siehe
-[Maschinen](machines.md#apply)), setzt aber weder den Hostnamen noch die
+[Maschinen](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), setzt aber weder den Hostnamen noch die
 Zeitzone. Du kannst es beliebig oft ausführen, und dasselbe Bundle noch einmal
 anzuwenden ändert nichts. Einen Rollback gibt es nicht. Daten holst du mit
 `kiwi-stack restore` aus dem Modul backup zurück. Eine ältere Konfiguration

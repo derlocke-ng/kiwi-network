@@ -90,7 +90,7 @@ com o catatonit, ou o docker com o plugin compose. No Debian, o kiwi-stack
 instala o podman sozinho.
 
 O `apply` faz com uma stack o mesmo que uma função do kiwi-server (vê
-[Máquinas](machines.md#apply)), só que não define o nome da máquina nem o fuso
+[Máquinas](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), só que não define o nome da máquina nem o fuso
 horário. Podes repeti-lo à vontade: aplicar outra vez o mesmo pacote não muda
 nada. Não há forma de reverter para uma versão anterior. Para recuperares
 dados, usa o `kiwi-stack restore` do módulo backup. Para voltares a uma

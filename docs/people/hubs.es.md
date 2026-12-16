@@ -133,7 +133,7 @@ Desde Internet solo acepta las de los miembros que demuestran que tienen su
 clave (NIP-42). Son miembros las personas que figuran en la lista
 firmada por los administradores (`write_pubkeys`). Con `members: registered`, es miembro
 cualquiera que tenga una cuenta en el hub. Consulta la
-[referencia de los módulos](../server/modules.md#people).
+[referencia de los módulos](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

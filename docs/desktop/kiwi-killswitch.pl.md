@@ -73,7 +73,7 @@ użytkownika tylko wysyła do niego polecenia.
   ani na chwilę nie zostaje rozbrojony.
 - **Zaufane kiwi-node’y.** W twojej sieci może być brama, która już kieruje
   twój ruch przez tunel. W sieci Kiwi jest to
-  [node `gateway`](../server/roles.md#node). W swojej własnej sieci taka brama
+  [node `gateway`](https://kiwi-network.eu/docs/server/kiwi-server/roles/). W swojej własnej sieci taka brama
   może zastąpić VPN. Kill switch rozpoznaje ją po adresie IP **i** adresie MAC.
   Musisz to włączyć samodzielnie. Kill switch nigdy nie uznaje bramy za zaufaną na
   własną rękę.

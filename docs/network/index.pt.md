@@ -88,7 +88,7 @@ da mesh. Há duas definições que abrem mais portas:
   com o erro 403 aos pedidos vindos de fora. Esta definição destina-se a um hub
   ou a um relay público.
 - `vpn-server.unlock_relay` abre as portas TCP dos
-  [anéis Tang](../server/operations.md#encrypted-disks-and-unlocking) para
+  [anéis Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) para
   máquinas que estão atrás de NAT. O Tang é um servidor que permite a uma
   máquina com o disco cifrado desbloqueá-lo no arranque, e um anel é um
   servidor Tang com as suas próprias chaves.
@@ -148,7 +148,7 @@ A função `node` tem três presets, ou seja, três listas de módulos já pront
 
 Os nodes também podem fazer backups, servir de servidor de backups e correr o
 Tang. O OpenCloud, o Immich e o Paperless-ngx estão incluídos para os
-experimentares. Vê a [lista de módulos](../server/modules.md).
+experimentares. Vê a [lista de módulos](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 Os serviços de um node estão acessíveis a partir da LAN dele e no **endereço do
 node na mesh** (por exemplo, `10.8.0.25`). O tráfego que chega da mesh a esse
@@ -198,7 +198,7 @@ intervalo não é uma definição única: está repartido por várias (`mesh_sub
 | Clientes do wg-easy | `10.8.0.0/24`; o servidor é `10.8.0.1` |
 | Grupos de clientes | `10.8.1.0/24` … `10.8.4.0/24` |
 | Rede da stack | `172.64.0.0/24` num master, `172.128.0.0/24` num node |
-| MTU do WireGuard | `1376` (`wg_mtu`), medida com [`kiwi-server mtu`](../server/operations.md#tunnel-mtu) |
+| MTU do WireGuard | `1376` (`wg_mtu`), medida com [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
 | MTU da bridge da stack | `1500` (`bridge_mtu`) |
 
 A stack de uma máquina é o conjunto de contentores que os seus módulos põem a
@@ -213,7 +213,7 @@ stack. O primeiro é um **reinício diário da VPN**, às `07:00`, que dá à m�
 um novo endereço de saída. O segundo é uma **atualização semanal**, ao domingo
 às 00:00, que executa `podman auto-update` desde que esteja definido
 `auto_update: registry`. O sistema operativo também se atualiza sozinho, e só
-reinicia [na janela de manutenção que definires](../server/machines.md#updates).
+reinicia [na janela de manutenção que definires](https://kiwi-network.eu/docs/server/kiwi-server/machines/#updates).
 
 ## Uma LAN inteira na mesh { #a-whole-lan-in-the-mesh }
 

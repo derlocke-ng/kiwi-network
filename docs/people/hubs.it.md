@@ -131,7 +131,7 @@ accetta soltanto quelli dei membri che dimostrano di possedere la propria chiave
 (NIP-42). I membri sono le persone presenti nell’elenco firmato dagli
 amministratori (`write_pubkeys`). Con `members: registered` è membro chiunque
 abbia un account sull’hub. Vedi il
-[riferimento dei moduli](../server/modules.md#people).
+[riferimento dei moduli](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog { #kiwi-web-catalog }
 

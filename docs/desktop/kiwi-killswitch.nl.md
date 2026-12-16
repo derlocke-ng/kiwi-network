@@ -75,7 +75,7 @@ stuurt de gebruikersinterface alleen verzoeken naar de daemon.
   transactie door, en de killswitch staat op geen enkel moment daartussen uit.
 - **Vertrouwde kiwi-nodes.** Misschien heeft je netwerk een gateway die je
   verkeer al door een tunnel stuurt. In een Kiwi-netwerk is dat een
-  [gateway-node](../server/roles.md#node). In zijn eigen netwerk kan zo’n
+  [gateway-node](https://kiwi-network.eu/docs/server/kiwi-server/roles/). In zijn eigen netwerk kan zo’n
   gateway de plaats van de VPN innemen. De killswitch herkent hem aan zijn
   IP-adres **en** zijn MAC-adres. Dit moet je zelf aanzetten. De killswitch
   besluit nooit uit zichzelf dat een gateway te vertrouwen is.

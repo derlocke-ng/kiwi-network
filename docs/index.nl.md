@@ -32,7 +32,7 @@ hide:
 <em>Een netwerk opzetten →</em>
 </a>
 
-<a href="server/modules/">
+<a href="server/kiwi-server/apps/">
 <strong>Modules</strong>
 <span>De 37 diensten die een machine kan draaien, van WireGuard en Pi-hole tot Nextcloud, Vaultwarden, back-ups en Immich.</span>
 <em>Wat een node kan draaien →</em>
@@ -69,7 +69,7 @@ schijven en kwijtgeraakte machines is vanaf het begin rekening gehouden.
   iemand achter het toetsenbord zit: vanaf een eigen installatie-image, of
   rechtstreeks op een gehuurde server via de API van de hostingprovider. Op dit
   moment wordt netcup ondersteund, meer providers zijn
-  [gepland](server/roadmap.md#more-hosters-and-network-boot).
+  [gepland](https://github.com/derlocke-ng/kiwi-server/blob/main/docs/ROADMAP.md).
 - **Automatische updates.** Updates worden automatisch geïnstalleerd. Een
   machine herstart alleen in de uren die je daarvoor hebt vrijgegeven.
 - **Elke nacht een back-up.** Elke machine stuurt een versleutelde back-up naar

@@ -90,7 +90,7 @@ die bij `runtime` in de bundel staat: podman 4.4+ met catatonit, of docker met
 de compose-plug-in. Op Debian installeert kiwi-stack podman zelf.
 
 `apply` doet met een stack hetzelfde als een rol van kiwi-server (zie
-[Machines](machines.md#apply)), alleen stelt het de hostnaam en de tijdzone
+[Machines](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), alleen stelt het de hostnaam en de tijdzone
 niet in. Je kunt het herhalen: pas je dezelfde bundel opnieuw toe, dan
 verandert er niets. Er is geen rollback. Gegevens haal je terug met
 `kiwi-stack restore` uit de module backup. Een oudere configuratie krijg je

@@ -87,7 +87,7 @@ Met twee instellingen zet je meer poorten open:
   antwoorden de beheerpagina’s met foutcode 403. Deze instelling is bedoeld voor
   een openbare hub of relay.
 - `vpn-server.unlock_relay` zet de TCP-poorten van
-  [Tang-ringen](../server/operations.md#encrypted-disks-and-unlocking) open voor
+  [Tang-ringen](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) open voor
   machines achter NAT. Tang is een server waarmee een machine met een
   versleutelde schijf die schijf bij het opstarten kan ontgrendelen, en een
   ring is één Tang-server met eigen sleutels.
@@ -145,7 +145,7 @@ De rol `node` heeft drie presets:
 
 Op een node kunnen ook back-ups, een back-upserver en Tang draaien. OpenCloud,
 Immich en Paperless-ngx worden meegeleverd om uit te proberen. Zie de
-[lijst met modules](../server/modules.md).
+[lijst met modules](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 De diensten op een node bereik je vanuit het LAN van de node en op het
 **mesh-adres** van de node (bijvoorbeeld `10.8.0.25`). Verkeer uit de mesh naar
@@ -197,7 +197,7 @@ fleetbestand worden ze allemaal ingesteld.
 | Clients van wg-easy | `10.8.0.0/24`; de server is `10.8.0.1` |
 | Clientgroepen | `10.8.1.0/24` … `10.8.4.0/24` |
 | Netwerk van de stack | `172.64.0.0/24` op een master, `172.128.0.0/24` op een node |
-| MTU van WireGuard | `1376` (`wg_mtu`), gemeten met [`kiwi-server mtu`](../server/operations.md#tunnel-mtu) |
+| MTU van WireGuard | `1376` (`wg_mtu`), gemeten met [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
 | MTU van de bridge van de stack | `1500` (`bridge_mtu`) |
 
 De stack van een machine bestaat uit alle containers van de modules die erop
@@ -213,7 +213,7 @@ machine een nieuw uitgangsadres krijgt. De tweede voert **elke week een update**
 uit, op zondag om 00:00. Dan draait `podman auto-update`, mits
 `auto_update: registry` is ingesteld. Ook het besturingssysteem werkt zichzelf
 bij, en het herstart alleen in
-[het onderhoudsvenster dat je hebt ingesteld](../server/machines.md#updates).
+[het onderhoudsvenster dat je hebt ingesteld](https://kiwi-network.eu/docs/server/kiwi-server/machines/#updates).
 
 ## Een heel LAN in de mesh { #a-whole-lan-in-the-mesh }
 

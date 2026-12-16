@@ -77,7 +77,7 @@ el daemon, y la interfaz de usuario se limita a enviarle peticiones.
   ningún momento entre medias.
 - **Kiwi-nodes de confianza.** Puede que tu red tenga una puerta de enlace que
   ya envía tu tráfico por un túnel. En una red Kiwi, eso es un
-  [node gateway](../server/roles.md#node). En su propia red, una puerta de
+  [node gateway](https://kiwi-network.eu/docs/server/kiwi-server/roles/). En su propia red, una puerta de
   enlace así puede ocupar el lugar de la VPN. El kill switch la reconoce por su
   dirección IP **y** por su dirección MAC. Esto lo tienes que activar tú: el
   kill switch nunca decide por su cuenta que una puerta de enlace es de

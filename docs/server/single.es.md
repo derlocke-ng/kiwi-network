@@ -90,7 +90,7 @@ docker con el plugin de compose. En Debian, kiwi-stack instala podman por su
 cuenta.
 
 `apply` hace con un stack lo mismo que un rol de kiwi-server (consulta
-[Máquinas](machines.md#apply)), salvo que no establece el nombre de host ni la
+[Máquinas](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), salvo que no establece el nombre de host ni la
 zona horaria. Puedes repetirlo cuantas veces quieras: aplicar otra vez el mismo
 paquete no cambia nada. No hay forma de deshacer un `apply`. Para recuperar
 datos, usa `kiwi-stack restore` del módulo backup. Para volver a una

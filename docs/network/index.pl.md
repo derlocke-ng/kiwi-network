@@ -86,7 +86,7 @@ porty otwierają dwa ustawienia:
   zapytania z zewnątrz błędem 403. To ustawienie jest przeznaczone dla
   publicznego huba albo przekaźnika.
 - `vpn-server.unlock_relay` otwiera porty TCP
-  [pierścieni Tang](../server/operations.md#encrypted-disks-and-unlocking) dla
+  [pierścieni Tang](https://kiwi-network.eu/docs/server/kiwi-server/security/#encrypted-disks) dla
   maszyn za NAT-em. Tang to serwer, dzięki któremu maszyna z zaszyfrowanym
   dyskiem może odblokować ten dysk przy starcie, a pierścień to jeden serwer
   Tang z własnymi kluczami.
@@ -144,7 +144,7 @@ Rola `node` ma trzy presety, czyli gotowe listy modułów:
 
 Node’y mogą też robić kopie zapasowe, służyć jako serwer kopii zapasowych
 i uruchamiać Tang. OpenCloud, Immich i Paperless-ngx są dołączone do
-wypróbowania. Zobacz [listę modułów](../server/modules.md).
+wypróbowania. Zobacz [listę modułów](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 Usługi node’a są dostępne w jego sieci lokalnej oraz pod jego **adresem
 w sieci mesh** (na przykład `10.8.0.25`). Ruch z sieci mesh na porty 80 i 443
@@ -194,7 +194,7 @@ tylko w kilku ustawieniach: `mesh_subnet`, w module vpn-server `server_ip`,
 | Klienci wg-easy | `10.8.0.0/24`; serwer ma adres `10.8.0.1` |
 | Grupy klientów | `10.8.1.0/24` … `10.8.4.0/24` |
 | Sieć stacku | `172.64.0.0/24` na masterze, `172.128.0.0/24` na nodzie |
-| MTU WireGuard | `1376` (`wg_mtu`), zmierzone poleceniem [`kiwi-server mtu`](../server/operations.md#tunnel-mtu) |
+| MTU WireGuard | `1376` (`wg_mtu`), zmierzone poleceniem [`kiwi-server mtu`](https://kiwi-network.eu/docs/server/kiwi-server/network/#measuring-the-mtu) |
 | MTU mostu stacku | `1500` (`bridge_mtu`) |
 
 Stack maszyny to wszystkie kontenery, które uruchamiają jej moduły. Każda
@@ -210,7 +210,7 @@ ma nowy adres wyjściowy. Drugi to **cotygodniowa aktualizacja** w niedzielę
 o 00:00, która uruchamia `podman auto-update`, o ile ustawione jest
 `auto_update: registry`. System operacyjny też aktualizuje się sam, a ponownie
 uruchamia się tylko w
-[oknie czasowym, które wyznaczysz](../server/machines.md#updates).
+[oknie czasowym, które wyznaczysz](https://kiwi-network.eu/docs/server/kiwi-server/machines/#updates).
 
 ## Cała sieć lokalna w sieci mesh { #a-whole-lan-in-the-mesh }
 

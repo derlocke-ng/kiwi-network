@@ -91,7 +91,7 @@ catatonit, soit docker avec le plugin compose. Sous Debian, kiwi-stack installe
 podman lui-même.
 
 `apply` fait avec une stack la même chose qu’un rôle kiwi-server (voir
-[Machines](machines.md#apply)), sauf qu’il ne définit ni le nom d’hôte ni le
+[Machines](https://kiwi-network.eu/docs/server/kiwi-server/getting-started/#apply-the-role)), sauf qu’il ne définit ni le nom d’hôte ni le
 fuseau horaire. Vous pouvez le relancer autant de fois que vous voulez :
 appliquer de nouveau le même paquet ne change rien. Il n’y a pas de retour
 arrière. Pour récupérer des données, utilisez `kiwi-stack restore` du module

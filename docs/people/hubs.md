@@ -124,7 +124,7 @@ The relay of a public hub accepts posts from the mesh. From the Internet it
 accepts posts only from members who prove that they hold their key (NIP-42).
 Members are the people on the list that the admins (`write_pubkeys`) sign. With
 `members: registered`, a member is anyone who has an account on the hub. See
-the [module reference](../server/modules.md#people).
+the [module reference](https://kiwi-network.eu/docs/server/kiwi-server/apps/).
 
 ## kiwi-web-catalog
 

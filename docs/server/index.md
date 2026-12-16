@@ -14,7 +14,7 @@ USB stick and a phone or a browser. You need no Linux computer and no terminal.
 | | |
 |---|---|
 | **Control page** | in the browser. It runs on your own machine at home and opens on your VPN |
-| **Kiwi** | the [Android app](https://github.com/derlocke-ng/kiwi-app): the VPN, your apps and the care of the network |
+| **Kiwi** | the [Android app](kiwi.md): the VPN, your apps and the care of the network |
 | **Kiwi Server** | the desktop app for Linux |
 | `kiwi-server` | the same in a terminal |
 

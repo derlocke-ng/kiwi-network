@@ -13,7 +13,7 @@ repositorio al que se refieren. Los repositorios están enumerados en
 - **Un módulo.** Los módulos se desarrollan en
   [kiwi-modules](https://github.com/derlocke-ng/kiwi-modules). Un módulo es un
   directorio con un `module.yaml` y plantillas de Jinja. Consulta
-  [Escribir un módulo](../server/modules.md#writing-a-module).
+  [Escribir un módulo](https://kiwi-network.eu/docs/server/kiwi-server/modules/#adding-a-module).
 - **Un hub o una app para un hub.** Haz un fork de
   [Armory](https://github.com/derlocke-ng/armory), crea el esqueleto de una app
   con `npm run new-app` y añade tu hub a
