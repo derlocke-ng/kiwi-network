@@ -63,6 +63,7 @@ sources:
           - backups.md
           - recovery.md
           - security.md
+          - companies.md
       - Look it up:
           - words.md
           - fleet.md
