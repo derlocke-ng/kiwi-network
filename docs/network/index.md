@@ -38,8 +38,8 @@ Every machine with data backs up every night, encrypted before the data leaves i
 - **onsite**, to a backup server in the same building (②), for a fast restore;
 - **offsite**, to a second backup server at another location (③), or to storage that you rent, for the day the building is gone.
 
-A machine can add to its backups but cannot delete them, so an intruder cannot destroy them. Each machine tests every week whether a backup
-can be restored. For a service that must not be away for long, a second machine keeps its data current as a *warm standby* (`fig`):
+A machine can add to its backups but cannot delete them, so an intruder cannot destroy them. Each machine can test every week whether a
+backup can be restored; new networks do. For a service that must not be away for long, a second machine keeps its data current as a *warm standby* (`fig`):
 [Backups](https://kiwi-network.eu/docs/server/kiwi-server/backups/).
 
 ## The way to the Internet
