@@ -27,6 +27,7 @@ leave:
   - decisions.md
   - detection-notes.md
   - development.md
+  - stores.md
   - testing-hardware.md
 
 sources:
@@ -60,6 +61,19 @@ sources:
           - modules.md
   - repo: derlocke-ng/kiwi-app
     overview: server/kiwi.md
+    groups:
+      - For everyone:
+          - install.md
+          - join.md
+          - vpn.md
+          - services.md
+          - troubleshooting.md
+      - Managing the network:
+          - start-a-network.md
+          - machines.md
+          - unlock.md
+          - lock.md
+          - lost-phone.md
   - repo: derlocke-ng/kiwi-stack
     overview: server/single.md
   - repo: derlocke-ng/kiwi-modules
