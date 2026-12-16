@@ -1,5 +1,8 @@
 # Rollen
 
+!!! warning ""
+    Diese Seite ist vom November 2026 (kiwi-server 2.71) und teilweise überholt. Die aktuelle, auf Englisch: [Roles and modules](https://kiwi-network.eu/docs/server/kiwi-server/roles/).
+
 Die Rolle legt fest, wofür eine Maschine in deinem Kiwi Network da ist. Du gibst
 jedem Host in der Fleet-Datei eine Rolle, und kiwi-server richtet die Maschine
 dafür ein. Eine Maschine kann ein schlichtes Grundsystem sein, der Master, mit

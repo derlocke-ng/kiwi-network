@@ -1,5 +1,8 @@
 # Operação
 
+!!! warning ""
+    Esta página é de novembro de 2026 (kiwi-server 2.71) e está em parte desatualizada. A atual, em inglês: [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Esta página trata do trabalho que vem depois de as máquinas estarem instaladas
 e a funcionar: acompanhar o estado delas, guardar os segredos em segurança,
 fazer backup do ficheiro fleet e dos dados das máquinas, desbloquear discos

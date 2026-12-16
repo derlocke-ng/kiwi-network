@@ -1,5 +1,8 @@
 # Maszyny: instalacja, konfiguracja, aktualizacje
 
+!!! warning ""
+    Ta strona jest z listopada 2026 (kiwi-server 2.71) i częściowo nieaktualna. Aktualna, po angielsku: [Machines](https://kiwi-network.eu/docs/server/kiwi-server/machines/).
+
 Ta strona opisuje drogę maszyny od wpisu w pliku fleet do działającego
 systemu, który sam się aktualizuje. kiwi-server buduje obraz instalacyjny, który
 instaluje system operacyjny bez nikogo przy klawiaturze. Potem poleceniem

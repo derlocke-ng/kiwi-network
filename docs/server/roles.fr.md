@@ -1,5 +1,8 @@
 # Rôles
 
+!!! warning ""
+    Cette page date de novembre 2026 (kiwi-server 2.71) et n'est plus à jour partout. La page actuelle, en anglais : [Roles and modules](https://kiwi-network.eu/docs/server/kiwi-server/roles/).
+
 Le rôle d’une machine détermine à quoi elle sert dans votre Kiwi Network. Vous
 attribuez un rôle à chaque hôte dans le fichier fleet, et kiwi-server configure
 la machine en conséquence. Une machine peut être un simple système de base, le

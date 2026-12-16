@@ -1,5 +1,8 @@
 # Rollen
 
+!!! warning ""
+    Deze pagina is van november 2026 (kiwi-server 2.71) en deels verouderd. De actuele, in het Engels: [Roles and modules](https://kiwi-network.eu/docs/server/kiwi-server/roles/).
+
 De rol bepaalt waarvoor een machine in je Kiwi Network wordt gebruikt. Je geeft
 elke host in het fleetbestand een rol, en kiwi-server richt de machine daarvoor
 in. Een machine kan een kaal basissysteem zijn, de master waarmee elk apparaat

@@ -1,5 +1,8 @@
 # Funções
 
+!!! warning ""
+    Esta página é de novembro de 2026 (kiwi-server 2.71) e está em parte desatualizada. A atual, em inglês: [Roles and modules](https://kiwi-network.eu/docs/server/kiwi-server/roles/).
+
 A função define para que serve uma máquina na tua Kiwi Network. No ficheiro
 fleet, atribuis uma função a cada máquina, e o kiwi-server prepara a máquina
 para ela. Uma máquina pode ser apenas um sistema base, o master a que se ligam

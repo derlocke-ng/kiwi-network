@@ -1,5 +1,8 @@
 # Exploitation
 
+!!! warning ""
+    Cette page date de novembre 2026 (kiwi-server 2.71) et n'est plus à jour partout. La page actuelle, en anglais : [Using your network](https://kiwi-network.eu/docs/server/kiwi-server/using/).
+
 Cette page traite du travail qui vient une fois les machines installées et en
 service : vérifier leur état, protéger les secrets, sauvegarder le fichier
 fleet et les données des machines, déverrouiller les disques chiffrés, ajuster

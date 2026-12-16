@@ -1,5 +1,8 @@
 # Het fleetbestand
 
+!!! warning ""
+    Deze pagina is van november 2026 (kiwi-server 2.71) en deels verouderd. De actuele, in het Engels: [The fleet file](https://kiwi-network.eu/docs/server/kiwi-server/fleet/).
+
 In het fleetbestand, `fleet.yaml`, beschrijf je alle machines van je Kiwi
 Network. Per machine staat erin welk besturingssysteem ze krijgt, waarvoor ze
 wordt gebruikt en hoe haar diensten zijn ingericht. kiwi-server bouwt elke
