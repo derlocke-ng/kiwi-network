@@ -55,6 +55,7 @@ sources:
           - messenger.md
           - game-servers.md
           - local-ai.md
+          - own-apps.md
       - Machines and network:
           - machines.md
           - boards.md
@@ -80,6 +81,7 @@ sources:
           - security-reference.md
           - gui-reference.md
           - roles-reference.md
+          - fleet-reference.md
   - repo: derlocke-ng/kiwi-app
     overview: server/kiwi.md
     groups:
