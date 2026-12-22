@@ -16,7 +16,7 @@ dessen einzige Route zu diesem Upstream führt, und es enthält einen
 DNS-Resolver, der Werbedomains blockiert.
 
 - Repository: [derlocke-ng/kiwi-fox](https://github.com/derlocke-ng/kiwi-fox), GPL-3.0-or-later
-- Aktuelles Release: **v0.7.1**. Es steht im [Kiwi-Katalog](../desktop/catalogs.md), Scope user.
+- Aktuelles Release: **<span data-release="kiwi-fox">v…</span>**. Es steht im [Kiwi-Katalog](../desktop/catalogs.md), Scope user.
 - Die Browser, bei kiwi-fox Engines genannt, werden auf deinen Rechner
   heruntergeladen und nie weiterverbreitet. Camoufox (MPL-2.0) wird beim Setup
   geladen. Firefox und Tor Browser werden geladen, wenn du sie anforderst

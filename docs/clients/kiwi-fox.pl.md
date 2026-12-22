@@ -15,7 +15,7 @@ uruchamia gateway. Gateway to kontener, którego jedyna trasa prowadzi do tego
 upstreamu i w którym działa serwer DNS blokujący domeny reklamowe.
 
 - Repozytorium: [derlocke-ng/kiwi-fox](https://github.com/derlocke-ng/kiwi-fox), GPL-3.0-or-later
-- Najnowsze wydanie: **v0.7.1**. Jest w [katalogu Kiwi](../desktop/catalogs.md), zakres użytkownika.
+- Najnowsze wydanie: **<span data-release="kiwi-fox">v…</span>**. Jest w [katalogu Kiwi](../desktop/catalogs.md), zakres użytkownika.
 - Przeglądarki, które kiwi-fox nazywa silnikami, są pobierane na twoją maszynę
   i nigdy nie są dalej rozpowszechniane. Camoufox (MPL-2.0) jest pobierany
   podczas konfiguracji. Firefox i Tor Browser są pobierane, gdy o nie

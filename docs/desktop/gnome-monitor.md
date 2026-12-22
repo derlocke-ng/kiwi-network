@@ -9,7 +9,7 @@ connected to the same monitor and needs it. It has a command-line tool and a
 GTK4 panel.
 
 - Repository: [derlocke-ng/gnome-monitor](https://github.com/derlocke-ng/gnome-monitor), GPL-3.0-or-later
-- Latest release: **v0.3.2**. It is in the [Kiwi catalog](catalogs.md), user scope.
+- Latest release: **<span data-release="gnome-monitor">v…</span>**. It is in the [Kiwi catalog](catalogs.md), user scope.
 
 A typical case is a desk with two computers and three screens. When the other
 computer needs the 4K monitor as well, you turn that monitor off on this

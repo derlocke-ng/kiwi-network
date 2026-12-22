@@ -23,7 +23,7 @@ El software está repartido en tres repositorios:
 
 | Repositorio | Qué es |
 |---|---|
-| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | El software general del que sale cualquier hub. Incluye la identidad y las cuentas, los relays y la sincronización, los amigos y la forma de compartir con ellos, la moderación, el kit de diseño, las páginas del hub y diez apps. El framework no se puede abrir por sí solo como sitio web: es una distribución la que lo convierte en un hub. La versión actual es la v0.32.1 y la licencia es GPL-3.0-or-later. |
+| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | El software general del que sale cualquier hub. Incluye la identidad y las cuentas, los relays y la sincronización, los amigos y la forma de compartir con ellos, la moderación, el kit de diseño, las páginas del hub y diez apps. El framework no se puede abrir por sí solo como sitio web: es una distribución la que lo convierte en un hub. La versión actual es la <span data-release="kiwi-framework">v…</span> y la licencia es GPL-3.0-or-later. |
 | [**Armory**](armory.md) | La primera **distribución**, es decir, un hub concreto hecho con el framework. Aporta un nombre, unos relays por defecto y las diez apps, cada una con un nombre propio de Armory. Es la plantilla de la que puedes hacer un fork para crear tu propio hub. La licencia es GPL-3.0-or-later. **En línea:** [derlocke-ng.github.io/armory](https://derlocke-ng.github.io/armory/) |
 | [**kiwi-web-catalog**](hubs.md#kiwi-web-catalog) | Un catálogo, es decir, un repositorio git con una lista de hubs y de sus apps. Tiene el mismo formato que el [kiwi-catalog](../desktop/catalogs.md) del escritorio. |
 

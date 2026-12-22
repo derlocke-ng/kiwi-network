@@ -19,20 +19,20 @@ sistema es una parte que pertenece a root.
 
 | App | Versión | Ámbitos | Qué es |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | usuario | el propio actualizador |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | usuario + sistema | kill switch de VPN para GNOME. Es fail-closed: mientras la VPN no esté activa, todo el tráfico queda bloqueado |
-| [ensconce](ensconce.md) | v2.5.0 | usuario | configura un Bluefin-DX recién instalado |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | usuario | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | usuario | exits para conexiones SOCKS5 y VPN. Un exit es un contenedor aislado en Podman rootless |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | usuario | identidades de navegador aisladas que usan exits de kiwi-proxy |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | usuario | boxes (contenedores con una distribución de Linux) cuyo tráfico solo sale por un exit |
-| [kiwi-server](../server/index.md) | v2.42.0 | usuario | la herramienta con la que montas y mantienes tu propia red |
-| [syncman](syncman.md) | v0.4.1 | usuario | sincroniza carpetas en ambos sentidos |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | usuario | guarda disposiciones de las pantallas en GNOME y cambia entre ellas |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | usuario | módulo de proveedor para kiwi-proxy: Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | usuario | módulo de proveedor para kiwi-proxy: una VPN a través de gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | usuario | módulo de proveedor para kiwi-proxy: 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | usuario | módulo de proveedor para kiwi-proxy: Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | usuario | el propio actualizador |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | usuario + sistema | kill switch de VPN para GNOME. Es fail-closed: mientras la VPN no esté activa, todo el tráfico queda bloqueado |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | usuario | configura un Bluefin-DX recién instalado |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | usuario | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | usuario | exits para conexiones SOCKS5 y VPN. Un exit es un contenedor aislado en Podman rootless |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | usuario | identidades de navegador aisladas que usan exits de kiwi-proxy |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | usuario | boxes (contenedores con una distribución de Linux) cuyo tráfico solo sale por un exit |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | usuario | la herramienta con la que montas y mantienes tu propia red |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | usuario | sincroniza carpetas en ambos sentidos |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | usuario | guarda disposiciones de las pantallas en GNOME y cambia entre ellas |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | usuario | módulo de proveedor para kiwi-proxy: Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | usuario | módulo de proveedor para kiwi-proxy: una VPN a través de gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | usuario | módulo de proveedor para kiwi-proxy: 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | usuario | módulo de proveedor para kiwi-proxy: Mysterium |
 
 Antes de cada comprobación y de cada actualización, kiwi descarga la versión
 actual del catálogo. Por eso puedes gestionar las apps de todos tus escritorios

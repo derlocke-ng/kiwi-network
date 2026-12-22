@@ -12,7 +12,7 @@ la même idée, à ceci près que le conteneur ne peut accéder au réseau que p
 son exit.*
 
 - Dépôt : [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Dernière version : **v0.2.3**. Il figure dans le [catalogue Kiwi](../desktop/catalogs.md), en portée utilisateur.
+- Dernière version : **<span data-release="kiwi-custodia">v…</span>**. Il figure dans le [catalogue Kiwi](../desktop/catalogs.md), en portée utilisateur.
 - Il comprend un outil en ligne de commande (`kiwi-custodia`) et une application GTK4 (**Kiwi Custodia**).
 
 Une **box** kiwi-custodia, c’est une distribution Linux dans un conteneur

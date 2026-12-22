@@ -15,7 +15,7 @@ podes enviar pull requests. Todas as aplicações Kiwi para o ambiente de
 trabalho são instaladas desta forma.
 
 - Repositório: [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Última versão: **v2.5.1**
+- Última versão: **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** é a ferramenta de linha de comandos. **Kiwi Apps** (`kiwi-gui`) é
   a aplicação gráfica. Nela podes explorar e pesquisar as aplicações,
   instalá-las e ler o instalador de uma aplicação antes de ele correr.

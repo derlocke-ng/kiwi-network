@@ -7,8 +7,8 @@ i możesz używać ich osobno:
 
 | Repozytorium | Co to jest |
 |---|---|
-| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | Moduły i program, który generuje z nich konfigurację. Czyta **jeden plik maszyny i zapisuje paczkę stacku**, czyli katalog z wygenerowaną konfiguracją stacku tej maszyny. v0.23.0, GPL-3.0-or-later |
-| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | Część działająca na maszynie. Składa się z polecenia `kiwi-stack` i biblioteki, które umieszczają paczkę na maszynie z CoreOS, uCore albo Debianem i pilnują, żeby działała. v0.5.0, GPL-3.0-or-later |
+| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | Moduły i program, który generuje z nich konfigurację. Czyta **jeden plik maszyny i zapisuje paczkę stacku**, czyli katalog z wygenerowaną konfiguracją stacku tej maszyny. <span data-release="kiwi-modules">v…</span>, GPL-3.0-or-later |
+| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | Część działająca na maszynie. Składa się z polecenia `kiwi-stack` i biblioteki, które umieszczają paczkę na maszynie z CoreOS, uCore albo Debianem i pilnują, żeby działała. <span data-release="kiwi-stack">v…</span>, GPL-3.0-or-later |
 
 Te dwa narzędzia przydają się, gdy chcesz mieć stack na jednej maszynie bez
 reszty kiwi-server. Może to być node konfigurowany ręcznie, moduł, który

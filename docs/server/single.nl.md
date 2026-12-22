@@ -7,8 +7,8 @@ twee kleinere programma’s, en die kun je ook los gebruiken:
 
 | Repository | Wat het is |
 |---|---|
-| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | De modules en het programma dat er configuratie uit genereert. Het leest **één machinebestand en schrijft een stackbundel**: een map met de gegenereerde configuratie van de stack van de machine. v0.23.0, GPL-3.0-or-later |
-| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | Het deel dat op de machine draait. Het bestaat uit het commando `kiwi-stack` en een bibliotheek, die een bundel op een machine met CoreOS, uCore of Debian zetten en hem in de lucht houden. v0.5.0, GPL-3.0-or-later |
+| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | De modules en het programma dat er configuratie uit genereert. Het leest **één machinebestand en schrijft een stackbundel**: een map met de gegenereerde configuratie van de stack van de machine. <span data-release="kiwi-modules">v…</span>, GPL-3.0-or-later |
+| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | Het deel dat op de machine draait. Het bestaat uit het commando `kiwi-stack` en een bibliotheek, die een bundel op een machine met CoreOS, uCore of Debian zetten en hem in de lucht houden. <span data-release="kiwi-stack">v…</span>, GPL-3.0-or-later |
 
 Gebruik deze twee programma’s als je een stack op één machine wilt zonder de
 rest van kiwi-server. Denk aan een node die je met de hand inricht, een module

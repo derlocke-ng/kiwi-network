@@ -15,10 +15,10 @@ container that kiwi-proxy runs for an exit while the exit is up.
 
 | Module | Repository | Release | Exit | Needs |
 |---|---|---|---|---|
-| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | v0.3.0 | the Tor network, with one circuit for each exit and any exit country | nothing (it is free) |
-| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | v0.2.2 | a WireGuard or OpenVPN tunnel through [gluetun](https://github.com/qdm12/gluetun) | a VPN subscription |
-| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | v0.2.0 | a residential exit from [9proxy](https://9proxy.com/) | a 9proxy account and 9proxy's proprietary client, which is not redistributed |
-| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | v0.5.2 | the [Mysterium](https://mysterium.network/) dVPN (a decentralised VPN), with a list of nodes that you can choose from by country and IP type | a registered consumer identity with a MYST balance |
+| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | <span data-release="kiwi-plugin-tor">v…</span> | the Tor network, with one circuit for each exit and any exit country | nothing (it is free) |
+| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | <span data-release="kiwi-plugin-vpn">v…</span> | a WireGuard or OpenVPN tunnel through [gluetun](https://github.com/qdm12/gluetun) | a VPN subscription |
+| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | <span data-release="kiwi-plugin-9proxy">v…</span> | a residential exit from [9proxy](https://9proxy.com/) | a 9proxy account and 9proxy's proprietary client, which is not redistributed |
+| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | <span data-release="kiwi-plugin-myst">v…</span> | the [Mysterium](https://mysterium.network/) dVPN (a decentralised VPN), with a list of nodes that you can choose from by country and IP type | a registered consumer identity with a MYST balance |
 
 All four modules are licensed under GPL-3.0-or-later and are in the
 [Kiwi catalog](../desktop/catalogs.md). Each declares `DEPENDS=kiwi-proxy`, so

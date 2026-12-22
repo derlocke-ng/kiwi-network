@@ -19,20 +19,20 @@ systemowy to część należąca do roota.
 
 | Aplikacja | Wydanie | Zakresy | Czym jest |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | user | sam program aktualizujący |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | user + system | kill switch dla VPN w GNOME. Działa w trybie fail-closed: dopóki VPN nie działa, cały ruch pozostaje zablokowany |
-| [ensconce](ensconce.md) | v2.5.0 | user | konfiguruje świeżo zainstalowanego Bluefina-DX |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | user | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | user | exity dla połączeń SOCKS5 i VPN. Exit to odizolowany kontener w rootless Podmanie |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | user | odizolowane tożsamości przeglądarki, które korzystają z exitów kiwi-proxy |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | user | boxy (kontenery z dystrybucją Linuksa), których ruch przechodzi wyłącznie przez exit |
-| [kiwi-server](../server/index.md) | v2.42.0 | user | narzędzie, którym budujesz własną sieć i nią zarządzasz |
-| [syncman](syncman.md) | v0.4.1 | user | synchronizuje foldery w obu kierunkach |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | user | zapisuje i przełącza układy ekranów w GNOME |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | user | moduł dostawcy dla kiwi-proxy: Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | user | moduł dostawcy dla kiwi-proxy: VPN przez gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | user | moduł dostawcy dla kiwi-proxy: 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | user | moduł dostawcy dla kiwi-proxy: Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | user | sam program aktualizujący |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | user + system | kill switch dla VPN w GNOME. Działa w trybie fail-closed: dopóki VPN nie działa, cały ruch pozostaje zablokowany |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | user | konfiguruje świeżo zainstalowanego Bluefina-DX |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | user | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | user | exity dla połączeń SOCKS5 i VPN. Exit to odizolowany kontener w rootless Podmanie |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | user | odizolowane tożsamości przeglądarki, które korzystają z exitów kiwi-proxy |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | user | boxy (kontenery z dystrybucją Linuksa), których ruch przechodzi wyłącznie przez exit |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | user | narzędzie, którym budujesz własną sieć i nią zarządzasz |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | user | synchronizuje foldery w obu kierunkach |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | user | zapisuje i przełącza układy ekranów w GNOME |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | user | moduł dostawcy dla kiwi-proxy: Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | user | moduł dostawcy dla kiwi-proxy: VPN przez gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | user | moduł dostawcy dla kiwi-proxy: 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | user | moduł dostawcy dla kiwi-proxy: Mysterium |
 
 Przed każdym sprawdzeniem i każdą aktualizacją kiwi pobiera aktualną wersję
 katalogu. Dlatego aplikacjami na wielu desktopach możesz zarządzać samym gitem:

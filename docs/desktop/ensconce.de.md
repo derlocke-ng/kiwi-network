@@ -13,7 +13,7 @@ Sie besteht aus einzelnen Schritten, die du ausführen oder überspringen kannst
 
 - Repository: [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   Laut Manifest ist die Lizenz GPL-3.0-or-later, in der README steht GPL-3.0.
-- Aktuelles Release: **v2.5.0**. Es steht im [Kiwi-Katalog](catalogs.md) und
+- Aktuelles Release: **<span data-release="ensconce">v…</span>**. Es steht im [Kiwi-Katalog](catalogs.md) und
   wird im Scope user installiert, also in deinem Home-Verzeichnis.
 
 ```bash

@@ -8,7 +8,7 @@ inotify-tools is optioneel. syncman wordt alleen in je user-scope geïnstalleerd
 en draait ook alleen daar, dus voor je eigen gebruikersaccount.
 
 - Repository: [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Nieuwste release: **v0.4.1**. Staat in de [Kiwi-catalogus](catalogs.md), scope user.
+- Nieuwste release: **<span data-release="syncman">v…</span>**. Staat in de [Kiwi-catalogus](catalogs.md), scope user.
 
 Wat er gesynchroniseerd wordt, beschrijf je in een **job**: een gewoon
 tekstbestand met op elke regel één paar mappen. Het formaat is geen YAML en

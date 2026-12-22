@@ -19,20 +19,20 @@ part that is owned by root.
 
 | App | Release | Scopes | What it is |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | user | the updater itself |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | user + system | VPN kill switch for GNOME. It is fail-closed, which means that all traffic stays blocked when the VPN is down |
-| [ensconce](ensconce.md) | v2.5.0 | user | sets up a freshly installed Bluefin-DX |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | user | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | user | exits for SOCKS5 and VPN connections. An exit is an isolated container in rootless Podman |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | user | isolated browser identities that use kiwi-proxy exits |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | user | distro boxes (containers with a Linux distribution) whose traffic goes only through an exit |
-| [kiwi-server](../server/index.md) | v2.42.0 | user | the tool with which you build and run your own network |
-| [syncman](syncman.md) | v0.4.1 | user | synchronises folders in both directions |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | user | saves and switches display layouts in GNOME |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | user | provider module for kiwi-proxy: Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | user | provider module for kiwi-proxy: a VPN through gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | user | provider module for kiwi-proxy: 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | user | provider module for kiwi-proxy: Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | user | the updater itself |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | user + system | VPN kill switch for GNOME. It is fail-closed, which means that all traffic stays blocked when the VPN is down |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | user | sets up a freshly installed Bluefin-DX |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | user | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | user | exits for SOCKS5 and VPN connections. An exit is an isolated container in rootless Podman |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | user | isolated browser identities that use kiwi-proxy exits |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | user | distro boxes (containers with a Linux distribution) whose traffic goes only through an exit |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | user | the tool with which you build and run your own network |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | user | synchronises folders in both directions |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | user | saves and switches display layouts in GNOME |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | user | provider module for kiwi-proxy: Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | user | provider module for kiwi-proxy: a VPN through gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | user | provider module for kiwi-proxy: 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | user | provider module for kiwi-proxy: Mysterium |
 
 kiwi fetches the current catalog before every check and every update. You can
 therefore manage the apps on a fleet of desktops with git alone:

@@ -7,7 +7,7 @@ servicio de otra máquina, `pweb` comparte una carpeta por HTTPS,
 TTL del tráfico de los dispositivos que comparten tu conexión.
 
 - Repositorio: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Última versión: **v1.2.1**. Está en el [catálogo de Kiwi](catalogs.md), en el ámbito de usuario.
+- Última versión: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. Está en el [catálogo de Kiwi](catalogs.md), en el ámbito de usuario.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # o ./install.sh install, en ~/.local/bin

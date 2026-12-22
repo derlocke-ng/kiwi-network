@@ -20,20 +20,20 @@ personnel. La portée système, c’est une partie qui appartient à root.
 
 | Application | Version | Portées | Ce que c’est |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | utilisateur | le gestionnaire de mises à jour lui-même |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | utilisateur + système | kill switch VPN pour GNOME. Il est fail-closed : tant que le VPN n’est pas actif, tout le trafic reste bloqué |
-| [ensconce](ensconce.md) | v2.5.0 | utilisateur | configure une installation toute fraîche de Bluefin-DX |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | utilisateur | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | utilisateur | des exits pour les connexions SOCKS5 et VPN. Un exit est un conteneur isolé dans Podman rootless |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | utilisateur | des identités de navigateur isolées qui passent par des exits kiwi-proxy |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | utilisateur | des box (des conteneurs contenant une distribution Linux) dont le trafic passe uniquement par un exit |
-| [kiwi-server](../server/index.md) | v2.42.0 | utilisateur | l’outil avec lequel vous construisez et faites tourner votre propre réseau |
-| [syncman](syncman.md) | v0.4.1 | utilisateur | synchronise des dossiers dans les deux sens |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | utilisateur | enregistre des dispositions d’écrans dans GNOME et passe de l’une à l’autre |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | utilisateur | module fournisseur pour kiwi-proxy : Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | utilisateur | module fournisseur pour kiwi-proxy : un VPN via gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | utilisateur | module fournisseur pour kiwi-proxy : 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | utilisateur | module fournisseur pour kiwi-proxy : Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | utilisateur | le gestionnaire de mises à jour lui-même |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | utilisateur + système | kill switch VPN pour GNOME. Il est fail-closed : tant que le VPN n’est pas actif, tout le trafic reste bloqué |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | utilisateur | configure une installation toute fraîche de Bluefin-DX |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | utilisateur | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | utilisateur | des exits pour les connexions SOCKS5 et VPN. Un exit est un conteneur isolé dans Podman rootless |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | utilisateur | des identités de navigateur isolées qui passent par des exits kiwi-proxy |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | utilisateur | des box (des conteneurs contenant une distribution Linux) dont le trafic passe uniquement par un exit |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | utilisateur | l’outil avec lequel vous construisez et faites tourner votre propre réseau |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | utilisateur | synchronise des dossiers dans les deux sens |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | utilisateur | enregistre des dispositions d’écrans dans GNOME et passe de l’une à l’autre |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | utilisateur | module fournisseur pour kiwi-proxy : Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | utilisateur | module fournisseur pour kiwi-proxy : un VPN via gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | utilisateur | module fournisseur pour kiwi-proxy : 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | utilisateur | module fournisseur pour kiwi-proxy : Mysterium |
 
 kiwi récupère la version actuelle du catalogue avant chaque vérification et
 chaque mise à jour. Vous pouvez donc gérer les applications de tout un parc de

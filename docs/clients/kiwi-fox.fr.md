@@ -16,7 +16,7 @@ conteneur dont la seule route mène à cet upstream, et elle contient un
 résolveur DNS qui bloque les domaines publicitaires.
 
 - Dépôt : [derlocke-ng/kiwi-fox](https://github.com/derlocke-ng/kiwi-fox), GPL-3.0-or-later
-- Dernière version : **v0.7.1**. Il figure dans le [catalogue Kiwi](../desktop/catalogs.md), en portée utilisateur.
+- Dernière version : **<span data-release="kiwi-fox">v…</span>**. Il figure dans le [catalogue Kiwi](../desktop/catalogs.md), en portée utilisateur.
 - Les navigateurs, que kiwi-fox appelle des moteurs, sont téléchargés sur
   votre machine et ne sont jamais redistribués. Camoufox (MPL-2.0) est
   téléchargé pendant la mise en place. Firefox et Tor Browser sont téléchargés

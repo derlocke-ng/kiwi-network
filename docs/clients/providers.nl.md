@@ -16,10 +16,10 @@ de container die kiwi-proxy voor een exit laat draaien zolang de exit actief is.
 
 | Module | Repository | Release | Exit | Nodig |
 |---|---|---|---|---|
-| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | v0.3.0 | het Tor-netwerk, met één circuit per exit en elk land voor de Tor-exitnode | niets (het is gratis) |
-| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | v0.2.2 | een WireGuard- of OpenVPN-tunnel via [gluetun](https://github.com/qdm12/gluetun) | een VPN-abonnement |
-| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | v0.2.0 | een residential exit van [9proxy](https://9proxy.com/), dus via een gewone thuisaansluiting | een account bij 9proxy en de propriëtaire client van 9proxy, die niet wordt meegeleverd |
-| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | v0.5.2 | de dVPN van [Mysterium](https://mysterium.network/) (een gedecentraliseerde VPN), met een lijst nodes waaruit je kiest op land en type IP-adres | een geregistreerde consumer-identiteit met een tegoed in MYST |
+| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | <span data-release="kiwi-plugin-tor">v…</span> | het Tor-netwerk, met één circuit per exit en elk land voor de Tor-exitnode | niets (het is gratis) |
+| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | <span data-release="kiwi-plugin-vpn">v…</span> | een WireGuard- of OpenVPN-tunnel via [gluetun](https://github.com/qdm12/gluetun) | een VPN-abonnement |
+| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | <span data-release="kiwi-plugin-9proxy">v…</span> | een residential exit van [9proxy](https://9proxy.com/), dus via een gewone thuisaansluiting | een account bij 9proxy en de propriëtaire client van 9proxy, die niet wordt meegeleverd |
+| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | <span data-release="kiwi-plugin-myst">v…</span> | de dVPN van [Mysterium](https://mysterium.network/) (een gedecentraliseerde VPN), met een lijst nodes waaruit je kiest op land en type IP-adres | een geregistreerde consumer-identiteit met een tegoed in MYST |
 
 Alle vier de modules vallen onder GPL-3.0-or-later en staan in de
 [Kiwi-catalogus](../desktop/catalogs.md). Elke module geeft `DEPENDS=kiwi-proxy`

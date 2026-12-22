@@ -9,7 +9,7 @@ et tourne uniquement dans votre portée utilisateur, c’est-à-dire pour votre
 propre compte.
 
 - Dépôt : [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Dernière version : **v0.4.1**. Il figure dans le [catalogue Kiwi](catalogs.md), en portée utilisateur.
+- Dernière version : **<span data-release="syncman">v…</span>**. Il figure dans le [catalogue Kiwi](catalogs.md), en portée utilisateur.
 
 Vous décrivez ce qu’il faut synchroniser dans une **tâche** (job). Une tâche est
 un simple fichier texte avec une paire de dossiers par ligne. Le format n’est

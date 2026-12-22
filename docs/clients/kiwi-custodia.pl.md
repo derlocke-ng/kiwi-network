@@ -11,7 +11,7 @@ hoście, a narzędzia i klucze każdego klienta zostają w jego środowisku.
 łączyć się z siecią wyłącznie przez swój exit.*
 
 - Repozytorium: [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Najnowsze wydanie: **v0.2.3**. Jest w [katalogu Kiwi](../desktop/catalogs.md), zakres użytkownika.
+- Najnowsze wydanie: **<span data-release="kiwi-custodia">v…</span>**. Jest w [katalogu Kiwi](../desktop/catalogs.md), zakres użytkownika.
 - Ma narzędzie wiersza poleceń (`kiwi-custodia`) i aplikację GTK4 (**Kiwi Custodia**).
 
 **Box** to jedna dystrybucja Linuksa w kontenerze rootless Podmana, czyli

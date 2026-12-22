@@ -17,10 +17,10 @@ läuft.
 
 | Modul | Repository | Release | Exit | Voraussetzung |
 |---|---|---|---|---|
-| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | v0.3.0 | das Tor-Netzwerk, mit einem eigenen Circuit pro Exit und frei wählbarem Land des Exit-Knotens | nichts (es ist kostenlos) |
-| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | v0.2.2 | ein WireGuard- oder OpenVPN-Tunnel über [gluetun](https://github.com/qdm12/gluetun) | ein VPN-Abo |
-| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | v0.2.0 | ein Exit über einen privaten Internetanschluss (Residential) von [9proxy](https://9proxy.com/) | ein Konto bei 9proxy und der proprietäre Client von 9proxy, der nicht mitgeliefert wird |
-| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | v0.5.2 | das dVPN von [Mysterium](https://mysterium.network/) (ein dezentrales VPN), mit einer Liste von Knoten, aus der du nach Land und IP-Typ auswählst | eine registrierte Consumer-Identität mit MYST-Guthaben |
+| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | <span data-release="kiwi-plugin-tor">v…</span> | das Tor-Netzwerk, mit einem eigenen Circuit pro Exit und frei wählbarem Land des Exit-Knotens | nichts (es ist kostenlos) |
+| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | <span data-release="kiwi-plugin-vpn">v…</span> | ein WireGuard- oder OpenVPN-Tunnel über [gluetun](https://github.com/qdm12/gluetun) | ein VPN-Abo |
+| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | <span data-release="kiwi-plugin-9proxy">v…</span> | ein Exit über einen privaten Internetanschluss (Residential) von [9proxy](https://9proxy.com/) | ein Konto bei 9proxy und der proprietäre Client von 9proxy, der nicht mitgeliefert wird |
+| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | <span data-release="kiwi-plugin-myst">v…</span> | das dVPN von [Mysterium](https://mysterium.network/) (ein dezentrales VPN), mit einer Liste von Knoten, aus der du nach Land und IP-Typ auswählst | eine registrierte Consumer-Identität mit MYST-Guthaben |
 
 Alle vier Module stehen unter GPL-3.0-or-later und sind im
 [Kiwi-Katalog](../desktop/catalogs.md). Jedes gibt `DEPENDS=kiwi-proxy` an,

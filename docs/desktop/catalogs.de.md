@@ -20,20 +20,20 @@ bekommt sie zusätzlich einen Teil, der root gehört.
 
 | App | Release | Scopes | Was es ist |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | user | der Updater selbst |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | user + system | VPN-Kill-Switch für GNOME. Er ist fail-closed: Solange das VPN nicht steht, bleibt der gesamte Verkehr gesperrt |
-| [ensconce](ensconce.md) | v2.5.0 | user | richtet ein frisch installiertes Bluefin-DX ein |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | user | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | user | Exits für SOCKS5- und VPN-Verbindungen. Ein Exit ist ein abgeschotteter Container in rootless Podman |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | user | getrennte Browser-Identitäten, die Exits von kiwi-proxy nutzen |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | user | Distro-Boxen (Container mit einer Linux-Distribution), deren Verkehr ausschließlich über einen Exit läuft |
-| [kiwi-server](../server/index.md) | v2.42.0 | user | das Werkzeug, mit dem du dein eigenes Netzwerk aufbaust und betreibst |
-| [syncman](syncman.md) | v0.4.1 | user | synchronisiert Ordner in beide Richtungen |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | user | speichert Bildschirmanordnungen in GNOME und wechselt zwischen ihnen |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | user | Provider-Modul für kiwi-proxy: Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | user | Provider-Modul für kiwi-proxy: ein VPN über gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | user | Provider-Modul für kiwi-proxy: 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | user | Provider-Modul für kiwi-proxy: Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | user | der Updater selbst |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | user + system | VPN-Kill-Switch für GNOME. Er ist fail-closed: Solange das VPN nicht steht, bleibt der gesamte Verkehr gesperrt |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | user | richtet ein frisch installiertes Bluefin-DX ein |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | user | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | user | Exits für SOCKS5- und VPN-Verbindungen. Ein Exit ist ein abgeschotteter Container in rootless Podman |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | user | getrennte Browser-Identitäten, die Exits von kiwi-proxy nutzen |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | user | Distro-Boxen (Container mit einer Linux-Distribution), deren Verkehr ausschließlich über einen Exit läuft |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | user | das Werkzeug, mit dem du dein eigenes Netzwerk aufbaust und betreibst |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | user | synchronisiert Ordner in beide Richtungen |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | user | speichert Bildschirmanordnungen in GNOME und wechselt zwischen ihnen |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | user | Provider-Modul für kiwi-proxy: Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | user | Provider-Modul für kiwi-proxy: ein VPN über gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | user | Provider-Modul für kiwi-proxy: 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | user | Provider-Modul für kiwi-proxy: Mysterium |
 
 kiwi holt sich vor jeder Prüfung und jedem Update den aktuellen Stand des
 Katalogs. Die Apps auf einer ganzen Reihe von Desktops kannst du deshalb

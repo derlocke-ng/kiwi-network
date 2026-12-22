@@ -15,7 +15,7 @@ esegue un gateway: un container la cui unica rotta porta a quell’upstream, e c
 contiene un resolver DNS che blocca i domini pubblicitari.
 
 - Repository: [derlocke-ng/kiwi-fox](https://github.com/derlocke-ng/kiwi-fox), GPL-3.0-or-later
-- Ultima release: **v0.7.1**. È nel [catalogo Kiwi](../desktop/catalogs.md), ambito utente.
+- Ultima release: **<span data-release="kiwi-fox">v…</span>**. È nel [catalogo Kiwi](../desktop/catalogs.md), ambito utente.
 - I browser, che kiwi-fox chiama motori, vengono scaricati sulla tua macchina e
   mai ridistribuiti. Camoufox (MPL-2.0) viene scaricato durante il setup.
   Firefox e Tor Browser vengono scaricati quando li richiedi

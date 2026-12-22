@@ -9,7 +9,7 @@ handig als een andere computer op dezelfde monitor is aangesloten en hem nodig
 heeft. gnome-monitor heeft een opdrachtregeltool en een GTK4-paneel.
 
 - Repository: [derlocke-ng/gnome-monitor](https://github.com/derlocke-ng/gnome-monitor), GPL-3.0-or-later
-- Nieuwste release: **v0.3.2**. Staat in de [Kiwi-catalogus](catalogs.md), scope user.
+- Nieuwste release: **<span data-release="gnome-monitor">v…</span>**. Staat in de [Kiwi-catalogus](catalogs.md), scope user.
 
 Een typisch voorbeeld is een bureau met twee computers en drie schermen. Heeft
 de andere computer de 4K-monitor ook nodig, dan zet je die monitor op deze

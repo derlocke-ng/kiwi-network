@@ -7,8 +7,8 @@ aus zwei kleineren Werkzeugen, und die kannst du auch für sich allein verwenden
 
 | Repository | Was es ist |
 |---|---|
-| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | Die Module und ihr Renderer. Er liest **eine Maschinendatei und schreibt daraus ein Stack-Bundle**, ein Verzeichnis mit der erzeugten Konfiguration des Stacks dieser Maschine. v0.23.0, GPL-3.0-or-later |
-| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | Der Teil, der auf der Maschine läuft. Er besteht aus dem Befehl `kiwi-stack` und einer Bibliothek, die ein Bundle auf eine CoreOS-, uCore- oder Debian-Maschine bringen und es dort am Laufen halten. v0.5.0, GPL-3.0-or-later |
+| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | Die Module und ihr Renderer. Er liest **eine Maschinendatei und schreibt daraus ein Stack-Bundle**, ein Verzeichnis mit der erzeugten Konfiguration des Stacks dieser Maschine. <span data-release="kiwi-modules">v…</span>, GPL-3.0-or-later |
+| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | Der Teil, der auf der Maschine läuft. Er besteht aus dem Befehl `kiwi-stack` und einer Bibliothek, die ein Bundle auf eine CoreOS-, uCore- oder Debian-Maschine bringen und es dort am Laufen halten. <span data-release="kiwi-stack">v…</span>, GPL-3.0-or-later |
 
 Die beiden Werkzeuge sind das Richtige, wenn du einen Stack auf einer Maschine
 willst, aber den Rest von kiwi-server nicht brauchst. Beispiele sind ein Node,

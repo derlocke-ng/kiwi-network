@@ -19,20 +19,20 @@ una parte che appartiene a root.
 
 | App | Release | Ambiti | Che cos’è |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | utente | il programma di aggiornamento stesso |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | utente + sistema | kill switch per la VPN, per GNOME. È fail-closed: finché la VPN non è attiva, tutto il traffico resta bloccato |
-| [ensconce](ensconce.md) | v2.5.0 | utente | configura un Bluefin-DX appena installato |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | utente | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | utente | exit per connessioni SOCKS5 e VPN. Un exit è un container isolato in Podman rootless |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | utente | identità del browser isolate, che usano gli exit di kiwi-proxy |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | utente | box (container con una distribuzione Linux) il cui traffico passa soltanto da un exit |
-| [kiwi-server](../server/index.md) | v2.42.0 | utente | lo strumento con cui costruisci e gestisci la tua rete |
-| [syncman](syncman.md) | v0.4.1 | utente | sincronizza cartelle in entrambe le direzioni |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | utente | salva le disposizioni degli schermi in GNOME e passa dall’una all’altra |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | utente | modulo provider per kiwi-proxy: Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | utente | modulo provider per kiwi-proxy: una VPN tramite gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | utente | modulo provider per kiwi-proxy: 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | utente | modulo provider per kiwi-proxy: Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | utente | il programma di aggiornamento stesso |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | utente + sistema | kill switch per la VPN, per GNOME. È fail-closed: finché la VPN non è attiva, tutto il traffico resta bloccato |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | utente | configura un Bluefin-DX appena installato |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | utente | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | utente | exit per connessioni SOCKS5 e VPN. Un exit è un container isolato in Podman rootless |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | utente | identità del browser isolate, che usano gli exit di kiwi-proxy |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | utente | box (container con una distribuzione Linux) il cui traffico passa soltanto da un exit |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | utente | lo strumento con cui costruisci e gestisci la tua rete |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | utente | sincronizza cartelle in entrambe le direzioni |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | utente | salva le disposizioni degli schermi in GNOME e passa dall’una all’altra |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | utente | modulo provider per kiwi-proxy: Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | utente | modulo provider per kiwi-proxy: una VPN tramite gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | utente | modulo provider per kiwi-proxy: 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | utente | modulo provider per kiwi-proxy: Mysterium |
 
 Prima di ogni controllo e di ogni aggiornamento, kiwi scarica la versione
 attuale del catalogo. Puoi quindi gestire le app di un intero gruppo di desktop

@@ -12,7 +12,7 @@ quedan en el entorno de ese cliente. *Si conoces distrobox: es la misma idea,
 pero el contenedor solo puede llegar a la red a través de su exit.*
 
 - Repositorio: [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Última versión: **v0.2.3**. Está en el [catálogo de Kiwi](../desktop/catalogs.md), en el ámbito de usuario.
+- Última versión: **<span data-release="kiwi-custodia">v…</span>**. Está en el [catálogo de Kiwi](../desktop/catalogs.md), en el ámbito de usuario.
 - Tiene una herramienta de línea de comandos (`kiwi-custodia`) y una app GTK4 (**Kiwi Custodia**).
 
 Una **box** es una distribución de Linux en un contenedor de Podman rootless,

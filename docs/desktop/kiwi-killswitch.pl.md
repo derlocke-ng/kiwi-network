@@ -9,7 +9,8 @@ zablokowany, a nie przepuszczony.
 Zaporą zarządza wyłącznie jeden demon z uprawnieniami roota. Sterujesz nim
 przełącznikiem w szybkich ustawieniach GNOME, aplikacją GTK4 albo narzędziem
 wiersza poleceń (CLI). Wszystkie trzy wysyłają polecenia do demona przez
-systemową magistralę D-Bus i nigdy nie pytają o hasło.
+systemową magistralę D-Bus i nigdy nie pytają o hasło
+członków grupy administratorów.
 
 Chroni **jedno** połączenie VPN naraz, WireGuard albo OpenVPN. Nie łączy się
 z VPN-em za ciebie. Połączenia uruchamiasz w Ustawieniach GNOME, a kill switch
@@ -17,10 +18,11 @@ ustawia reguły zapory dla połączenia, które faktycznie działa, tak żeby ż
 ruch nie mógł wyjść z komputera poza nim.
 
 - Repozytorium: [derlocke-ng/kiwi-killswitch](https://github.com/derlocke-ng/kiwi-killswitch), GPL-3.0-or-later
-- Najnowsze wydanie: **v0.2.3**. Jest w [katalogu Kiwi](catalogs.md) i ma
+- Najnowsze wydanie: **<span data-release="kiwi-killswitch">v…</span>**. Jest w [katalogu Kiwi](catalogs.md) i ma
   dwa zakresy, user + system. Jedna część instaluje się w twoim folderze
   domowym, druga należy do roota.
-- Działa z GNOME Shell od wersji 45 do 50.
+- Działa z GNOME Shell od wersji 45 do 51. Przetestowano go na prawdziwym
+  sprzęcie z Bluefinem 44; inne systemy nie były jeszcze testowane.
 
 Rozszerzenie GNOME to proces bez uprawnień roota. Nie może zmieniać zapory
 i nie powinno móc. Dlatego całe blokowanie wykonuje demon, a interfejs
@@ -75,13 +77,21 @@ użytkownika tylko wysyła do niego polecenia.
   komputera, po wylogowaniu i zalogowaniu oraz po restarcie NetworkManagera.
   Osobna jednostka systemd wczytuje reguły blokujące, *zanim sieć zacznie
   działać*.
+- **Zarządzany komputer słucha swojej sieci.** W
+  [sieci Kiwi](../network/index.md) to sieć decyduje za swoje zarządzane
+  komputery: wszystko idzie przez jej VPN (wymuszony *full*), idzie przez
+  niego tylko ruch do sieci (wymuszony *split*) albo osoba wybiera jedno z
+  dwojga. Nie może ona wyłączyć kill switcha ani używać własnego VPN. Przy
+  *split* pozostały ruch wychodzi bezpośrednio, więc nie jest to ochrona przed
+  wyciekami.
 
 ## Instalacja { #install }
 
-kiwi-killswitch wymaga `nftables`, `NetworkManager` i `python3-gobject`,
-a dla WireGuard także `wireguard-tools`. Wszystkie są dostępne w Silverblue
-i Bluefinie. Nic nie jest zapisywane w niezmiennym `/usr`. Twój użytkownik
-musi należeć do grupy `wheel`.
+kiwi-killswitch wymaga `nftables`, `iproute`, `NetworkManager`, `python3` i
+`python3-gobject`. `wireguard-tools` jest opcjonalny i pomaga przy
+połączeniach WireGuard. Wszystkie są dostępne w Silverblue i Bluefinie. Nic
+nie jest zapisywane w niezmiennym `/usr`. Twój użytkownik musi należeć do
+grupy administratorów: `wheel` w Fedorze, `sudo` w Debianie i Ubuntu.
 
 ```bash
 kiwi install kiwi-killswitch   # obie części; w razie potrzeby konfiguruje zakres systemowy kiwi
@@ -122,9 +132,9 @@ kiwi-killswitch pending                  # co jest przygotowane; revert to odrzu
     ```
 
 **Gdy coś pójdzie nie tak.** CLI nie potrzebuje sieci, więc do uruchomienia
-`kiwi-killswitch disarm` zawsze wystarczy konsola tekstowa (TTY). Jeśli nie ma
-już samego demona, usuń jego tablice zapory poleceniami
-`sudo nft delete table inet kiwi_ks` i
+`kiwi-killswitch disarm` zawsze wystarczy konsola tekstowa (TTY). Jeśli demon
+nie odpowiada, `kiwi-killswitch panic` usuwa reguły. Ręcznie usuniesz jego
+tablice zapory poleceniami `sudo nft delete table inet kiwi_ks` i
 `sudo nft delete table netdev kiwi_ks_egress`.
 
 **Maszyny wirtualne.** Maszyna wirtualna w trybie mostka (bridge) nigdy nie
@@ -154,10 +164,10 @@ udowodnić, że ruch idzie przez tunel, uruchom `wg show <iface> transfer` albo
   10, a łańcuchy kill switcha z priorytetem −10.
 - **Nie** uruchamiaj go razem z innym kill switchem, który ma własną tablicę
   odrzucającą ruch wychodzący.
-- Nie ruszaj usługi `nftables.service`, jeśli z niej nie korzystasz. Zatrzymanie tej
-  usługi usuwa wszystkie tablice nftables. Demon wczytuje swoje reguły
-  ponownie w ciągu kilku sekund, ale przez te kilka sekund reguł nie ma, a nie
-  ma powodu do tego doprowadzać.
+- Nie ruszaj usługi `nftables.service`, jeśli z niej nie korzystasz.
+  Zatrzymanie tej usługi usuwa wszystkie tablice nftables. Demon to zauważa i
+  od razu wczytuje swoje reguły ponownie, ale nie ma powodu otwierać takiej
+  luki.
 - VPN, którego serwer jest podany jako **nazwa hosta**, nie może połączyć się
   ponownie, gdy kill switch jest uzbrojony, chyba że DNS jest ustawiony na
   *a resolver I choose*, czyli na serwer DNS wybrany przez ciebie. Powód:
@@ -167,17 +177,18 @@ udowodnić, że ruch idzie przez tunel, uruchom `wg show <iface> transfer` albo
   działa. Włącz dla niego DNS-over-TLS.
 - **Zaufany node zapisany bez adresu MAC** jest rozpoznawany wyłącznie po
   adresie bramy.
-- **Sterowanie bez hasła** działa dzięki polityce D-Bus dla grupy `wheel`.
-  Oznacza to też, że każdy program działający jako twój użytkownik może
-  wyłączyć kill switch bez pytania cię o zgodę.
+- **Sterowanie bez hasła** działa dzięki polityce D-Bus dla grupy
+  administratorów (`wheel`, a w Debianie i Ubuntu `sudo`). Oznacza to też, że
+  każdy program działający jako twój użytkownik może wyłączyć kill switch bez
+  pytania cię o zgodę.
 - Zatrzymuje wycieki na poziomie sieci. To nie jest Tails ani Whonix. Nie
   chroni przed fingerprintingiem przeglądarki, przed WebRTC ani przed
   aplikacją, która wysyła dane swojemu producentowi przez tunel.
 - To narzędzie osobiste, które nie przeszło niezależnego audytu.
   `tests/run.sh` testuje prawdziwego demona z prawdziwym nftables. Każda grupa
   testów działa we własnej przestrzeni nazw, a testy nie wymagają roota.
-- Jego tagi wydań nie są jeszcze podpisane. Dlatego przy kiwi-updater 2.4 jego
-  część systemowa pyta o hasło przy każdej aktualizacji.
+- Jego tagi wydań są podpisane. kiwi-updater aktualizuje część systemową bez
+  pytania o hasło tylko do podpisanego wydania.
 
 kiwi-killswitch powstał na bazie trzech wcześniejszych narzędzi tego samego
 autora. Kolejność uruchamiania przy starcie systemu pochodzi

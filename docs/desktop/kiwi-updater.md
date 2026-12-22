@@ -12,7 +12,7 @@ is a repository that you can read, fork and send a pull request to. All Kiwi
 desktop apps are installed this way.
 
 - Repository: [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Latest release: **v2.5.1**
+- Latest release: **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** is the command-line tool. **Kiwi Apps** (`kiwi-gui`) is the
   desktop app: you can browse and search the apps, install them, and read an
   app's installer before it runs.

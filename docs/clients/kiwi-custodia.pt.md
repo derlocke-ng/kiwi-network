@@ -11,7 +11,7 @@ conheces o distrobox: a ideia é a mesma, mas o contentor só consegue chegar à
 rede através do seu exit.*
 
 - Repositório: [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Última versão: **v0.2.3**. Está no [catálogo Kiwi](../desktop/catalogs.md), âmbito de utilizador.
+- Última versão: **<span data-release="kiwi-custodia">v…</span>**. Está no [catálogo Kiwi](../desktop/catalogs.md), âmbito de utilizador.
 - Tem uma ferramenta de linha de comandos (`kiwi-custodia`) e uma aplicação
   GTK4 (**Kiwi Custodia**).
 

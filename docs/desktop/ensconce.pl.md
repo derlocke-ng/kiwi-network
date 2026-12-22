@@ -13,7 +13,7 @@ uruchomić albo pominąć.
 
 - Repozytorium: [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   Według manifestu licencja to GPL-3.0-or-later, a według README GPL-3.0.
-- Najnowsze wydanie: **v2.5.0**. Jest w [katalogu Kiwi](catalogs.md)
+- Najnowsze wydanie: **<span data-release="ensconce">v…</span>**. Jest w [katalogu Kiwi](catalogs.md)
   i instaluje się w zakresie użytkownika, czyli w twoim folderze domowym.
 
 ```bash

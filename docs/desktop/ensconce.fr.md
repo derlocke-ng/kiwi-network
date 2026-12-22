@@ -15,7 +15,7 @@ sauter.
 - Dépôt : [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   D’après son manifeste, la licence est GPL-3.0-or-later. Le README indique
   GPL-3.0.
-- Dernière version : **v2.5.0**. Il figure dans le [catalogue Kiwi](catalogs.md)
+- Dernière version : **<span data-release="ensconce">v…</span>**. Il figure dans le [catalogue Kiwi](catalogs.md)
   et s’installe dans la portée utilisateur, c’est-à-dire dans votre dossier
   personnel.
 

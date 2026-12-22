@@ -13,7 +13,7 @@ to repozytorium, które możesz przeczytać, sforkować i do którego możesz wy
 pull request. W ten sposób instaluje się wszystkie desktopowe aplikacje Kiwi.
 
 - Repozytorium: [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Najnowsze wydanie: **v2.5.1**
+- Najnowsze wydanie: **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** to narzędzie wiersza poleceń. **Kiwi Apps** (`kiwi-gui`) to
   aplikacja desktopowa. Możesz w niej przeglądać i wyszukiwać aplikacje,
   instalować je i przeczytać instalator aplikacji, zanim zostanie uruchomiony.

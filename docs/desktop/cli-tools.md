@@ -6,7 +6,7 @@ shares a folder over HTTPS, `select-server` lets you pick an SSH host from a
 menu, and `tethering` adjusts the TTL of traffic from tethered devices.
 
 - Repository: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Latest release: **v1.2.1**. It is in the [Kiwi catalog](catalogs.md), user scope.
+- Latest release: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. It is in the [Kiwi catalog](catalogs.md), user scope.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # or ./install.sh install, into ~/.local/bin

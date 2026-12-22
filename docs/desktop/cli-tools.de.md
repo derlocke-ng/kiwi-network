@@ -7,7 +7,7 @@ anderen Rechner über Tor, `pweb` gibt einen Ordner über HTTPS frei, mit
 die TTL des Verkehrs von angebundenen Geräten an.
 
 - Repository: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Aktuelles Release: **v1.2.1**. Es steht im [Kiwi-Katalog](catalogs.md), Scope user.
+- Aktuelles Release: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. Es steht im [Kiwi-Katalog](catalogs.md), Scope user.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # oder ./install.sh install, nach ~/.local/bin

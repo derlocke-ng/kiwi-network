@@ -10,7 +10,7 @@ blocked and not let through.
 One daemon that runs as root manages the firewall. You control it with a toggle
 in GNOME Quick Settings, a GTK4 app or a command-line tool (CLI). These three
 send their requests to the daemon over the D-Bus system bus, and they never ask
-for a password.
+members of the admin group for a password.
 
 It protects **one** VPN connection at a time, WireGuard or OpenVPN. It does not
 connect your VPN for you. You start your connections in GNOME Settings, and the
@@ -18,10 +18,11 @@ kill switch sets its firewall rules for the connection that is really up, so
 that no traffic can leave the computer outside that connection.
 
 - Repository: [derlocke-ng/kiwi-killswitch](https://github.com/derlocke-ng/kiwi-killswitch), GPL-3.0-or-later
-- Latest release: **v0.2.3**. It is in the [Kiwi catalog](catalogs.md) and has
+- Latest release: **<span data-release="kiwi-killswitch">v…</span>**. It is in the [Kiwi catalog](catalogs.md) and has
   two scopes, user + system. One half is installed in your home directory and
   one half is owned by root.
-- It works with GNOME Shell 45 to 50.
+- It works with GNOME Shell 45 to 51. It is tested on real hardware on Bluefin
+  44; other systems are not tested yet.
 
 A GNOME extension is a process without root rights. It cannot change the
 firewall, and it must not be able to. For this reason the daemon does all the
@@ -73,13 +74,20 @@ blocking, and the user interface only sends requests to the daemon.
 - **The rules stay in place.** They are still there after a reboot, after you
   log out and log in, and after NetworkManager restarts. A separate unit loads
   blocking rules *before the network comes up*.
+- **A managed desktop follows its network.** On a
+  [Kiwi network](../network/index.md), the network decides for its managed
+  desktops: everything goes through its VPN (*forced full*), only the network
+  does (*forced split*), or the person chooses between the two. The person
+  cannot turn the kill switch off or use a VPN of their own. With *split*, the
+  rest of the traffic leaves directly, so it is not leak protection.
 
 ## Install
 
-kiwi-killswitch requires `nftables`, `NetworkManager` and `python3-gobject`,
-and for WireGuard also `wireguard-tools`. All of these are present on
-Silverblue and Bluefin. Nothing is written to the immutable `/usr`. Your user
-must be in the `wheel` group.
+kiwi-killswitch requires `nftables`, `iproute`, `NetworkManager`, `python3`
+and `python3-gobject`. `wireguard-tools` is optional and helps with WireGuard
+connections. All of these are present on Silverblue and Bluefin. Nothing is
+written to the immutable `/usr`. Your user must be in the admin group: `wheel`
+on Fedora, `sudo` on Debian and Ubuntu.
 
 ```bash
 kiwi install kiwi-killswitch   # both halves; sets up kiwi's system scope if needed
@@ -120,8 +128,9 @@ kiwi-killswitch pending                  # what is staged; revert discards it
     ```
 
 **Recovery.** The CLI needs no network, so a text console (TTY) is always
-enough to run `kiwi-killswitch disarm`. If the daemon itself is gone, delete
-its firewall tables with `sudo nft delete table inet kiwi_ks` and
+enough to run `kiwi-killswitch disarm`. If the daemon does not answer,
+`kiwi-killswitch panic` removes the rules. By hand, you delete its firewall
+tables with `sudo nft delete table inet kiwi_ks` and
 `sudo nft delete table netdev kiwi_ks_egress`.
 
 **Virtual machines.** A bridged VM never sends its traffic through the host, so
@@ -151,9 +160,8 @@ tunnel, run `wg show <iface> transfer` or `ip route get 1.1.1.1`.
 - Do **not** run it together with another kill switch that has its own table
   that drops outgoing traffic.
 - Leave `nftables.service` alone if you do not use it. When this service is
-  stopped, it deletes every nftables table. The daemon loads its rules again
-  within seconds, but for those seconds the rules are missing, and there is no
-  reason to cause that.
+  stopped, it deletes every nftables table. The daemon notices and loads its
+  rules again at once, but there is no reason to open that gap.
 - A VPN whose server is given as a **hostname** cannot reconnect while the kill
   switch is armed, unless DNS is set to *a resolver I choose*. The reason is
   that NetworkManager and OpenVPN look the name up through the system resolver,
@@ -163,17 +171,18 @@ tunnel, run `wg show <iface> transfer` or `ip route get 1.1.1.1`.
   tunnel is down. Turn on DNS-over-TLS for it.
 - **A trusted node that was saved without a MAC address** is recognised by its
   gateway address alone.
-- **Control without a password** works through the D-Bus policy for the
-  group `wheel`. This also means that any program that runs as your user can
-  turn the kill switch off without asking you.
+- **Control without a password** works through the D-Bus policy for the admin
+  group (`wheel`, or `sudo` on Debian and Ubuntu). This also means that any
+  program that runs as your user can turn the kill switch off without asking
+  you.
 - It stops leaks at the network level. It is not Tails or Whonix. It does
   nothing against browser fingerprinting, WebRTC, or an app that sends data to
   its maker through the tunnel.
 - It is a personal tool and has not been audited independently.
   `tests/run.sh` tests the real daemon with real nftables. Each test group
   runs in its own namespace, and the tests need no root.
-- Its release tags are not signed yet. With kiwi-updater 2.4, its root half
-  therefore asks for your password when it is updated.
+- Its release tags are signed. kiwi-updater updates the root half to a signed
+  release without asking for your password.
 
 kiwi-killswitch is based on three earlier tools by the same author. The boot
 ordering comes from `gnome-vpn-killswitch`, the gateway detection from

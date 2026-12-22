@@ -7,7 +7,7 @@ menu, en `tethering` past de TTL aan van verkeer van apparaten die via deze
 machine internetten.
 
 - Repository: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Nieuwste release: **v1.2.1**. Staat in de [Kiwi-catalogus](catalogs.md), scope user.
+- Nieuwste release: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. Staat in de [Kiwi-catalogus](catalogs.md), scope user.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # of ./install.sh install, naar ~/.local/bin

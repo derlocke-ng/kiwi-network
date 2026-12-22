@@ -9,7 +9,7 @@ quando outro computador está ligado ao mesmo monitor e precisa dele. Tem uma
 ferramenta de linha de comandos e um painel GTK4.
 
 - Repositório: [derlocke-ng/gnome-monitor](https://github.com/derlocke-ng/gnome-monitor), GPL-3.0-or-later
-- Última versão: **v0.3.2**. Está no [catálogo Kiwi](catalogs.md), âmbito de utilizador.
+- Última versão: **<span data-release="gnome-monitor">v…</span>**. Está no [catálogo Kiwi](catalogs.md), âmbito de utilizador.
 
 Um caso típico é uma secretária com dois computadores e três ecrãs. Quando o
 outro computador também precisa do monitor 4K, desligas esse monitor neste

@@ -8,7 +8,7 @@ inotify-tools é opcional. O syncman é instalado e corre apenas no âmbito de
 utilizador, ou seja, na tua própria conta de utilizador.
 
 - Repositório: [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Última versão: **v0.4.1**. Está no [catálogo Kiwi](catalogs.md), âmbito de utilizador.
+- Última versão: **<span data-release="syncman">v…</span>**. Está no [catálogo Kiwi](catalogs.md), âmbito de utilizador.
 
 Descreves o que queres sincronizar numa **tarefa** (job). Uma tarefa é um
 ficheiro de texto simples com um par de pastas por linha. O formato não é YAML

@@ -23,7 +23,7 @@ Oprogramowanie mieści się w trzech repozytoriach:
 
 | Repozytorium | Czym jest |
 |---|---|
-| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | Ogólne oprogramowanie, z którego powstaje każdy hub. Zawiera tożsamość i konta, przekaźniki i synchronizację, znajomych i udostępnianie, moderację, zestaw komponentów interfejsu, strony huba oraz dziesięć aplikacji. Samego frameworka nie da się otworzyć jako strony internetowej. Hub powstaje z niego dopiero w dystrybucji. Aktualna wersja to v0.32.1, a licencja to GPL-3.0-or-later. |
+| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | Ogólne oprogramowanie, z którego powstaje każdy hub. Zawiera tożsamość i konta, przekaźniki i synchronizację, znajomych i udostępnianie, moderację, zestaw komponentów interfejsu, strony huba oraz dziesięć aplikacji. Samego frameworka nie da się otworzyć jako strony internetowej. Hub powstaje z niego dopiero w dystrybucji. Aktualna wersja to <span data-release="kiwi-framework">v…</span>, a licencja to GPL-3.0-or-later. |
 | [**Armory**](armory.md) | Pierwsza **dystrybucja**, czyli konkretny hub zbudowany na frameworku. Dokłada nazwę, domyślne przekaźniki i wszystkie dziesięć aplikacji, każdą pod własną nazwą. To szablon, który forkujesz, żeby zrobić własny hub. Licencja: GPL-3.0-or-later. **Działa pod adresem:** [derlocke-ng.github.io/armory](https://derlocke-ng.github.io/armory/) |
 | [**kiwi-web-catalog**](hubs.md#kiwi-web-catalog) | Katalog, czyli repozytorium git z listą hubów i ich aplikacji. Ma ten sam format co [kiwi-catalog](../desktop/catalogs.md) dla desktopu. |
 

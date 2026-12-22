@@ -35,7 +35,11 @@ def log(msg, level="notice"):
 
 
 def git(*args, cwd=None):
-    return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True).stdout
+    try:
+        return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True, timeout=120,
+                              env=dict(os.environ, GIT_TERMINAL_PROMPT="0")).stdout
+    except subprocess.TimeoutExpired:       # (GitHub does not answer: a source that cannot be used, not a broken build)
+        raise subprocess.CalledProcessError(1, "git " + args[0], "", "no answer in two minutes")
 
 
 def latest_release(url):

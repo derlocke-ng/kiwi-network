@@ -9,7 +9,7 @@ qui est utile quand un autre ordinateur est branché sur le même écran et en a
 besoin. Il se compose d’un outil en ligne de commande et d’un panneau GTK4.
 
 - Dépôt : [derlocke-ng/gnome-monitor](https://github.com/derlocke-ng/gnome-monitor), GPL-3.0-or-later
-- Dernière version : **v0.3.2**. Il figure dans le [catalogue Kiwi](catalogs.md), en portée utilisateur.
+- Dernière version : **<span data-release="gnome-monitor">v…</span>**. Il figure dans le [catalogue Kiwi](catalogs.md), en portée utilisateur.
 
 Cas typique : un bureau avec deux ordinateurs et trois écrans. Quand l’autre
 ordinateur a lui aussi besoin de l’écran 4K, vous éteignez cet écran sur cet

@@ -23,7 +23,7 @@ De software staat in drie repository’s:
 
 | Repository | Wat het is |
 |---|---|
-| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | De algemene software waaruit elke hub wordt gebouwd. Ze bevat identiteit en accounts, relays en synchronisatie, vrienden en delen, moderatie, de designkit, de pagina’s van de hub en tien apps. Het framework zelf kun je niet als website openen: pas een distributie maakt er een hub van. De huidige versie is v0.32.1, de licentie is GPL-3.0-or-later. |
+| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | De algemene software waaruit elke hub wordt gebouwd. Ze bevat identiteit en accounts, relays en synchronisatie, vrienden en delen, moderatie, de designkit, de pagina’s van de hub en tien apps. Het framework zelf kun je niet als website openen: pas een distributie maakt er een hub van. De huidige versie is <span data-release="kiwi-framework">v…</span>, de licentie is GPL-3.0-or-later. |
 | [**Armory**](armory.md) | De eerste **distributie**, dat wil zeggen een hub die met het framework is gebouwd. Armory voegt een naam, standaardrelays en alle tien apps toe, elk onder een eigen naam. Het is het sjabloon om te forken voor je eigen hub. De licentie is GPL-3.0-or-later. **Online:** [derlocke-ng.github.io/armory](https://derlocke-ng.github.io/armory/) |
 | [**kiwi-web-catalog**](hubs.md#kiwi-web-catalog) | Een catalogus, een git-repository met een lijst van hubs en hun apps. Het formaat is hetzelfde als dat van de [kiwi-catalog](../desktop/catalogs.md) voor de desktop. |
 

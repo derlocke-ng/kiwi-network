@@ -7,8 +7,8 @@ piccoli, che puoi usare anche da soli:
 
 | Repository | Che cos’è |
 |---|---|
-| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | I moduli e il programma che li genera. Legge **un file macchina e scrive un bundle dello stack**, cioè una cartella con la configurazione generata dello stack della macchina. v0.23.0, GPL-3.0-or-later |
-| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | La parte che gira sulla macchina. È composta dal comando `kiwi-stack` e da una libreria, che installano un bundle su una macchina CoreOS, uCore o Debian e lo tengono in funzione. v0.5.0, GPL-3.0-or-later |
+| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | I moduli e il programma che li genera. Legge **un file macchina e scrive un bundle dello stack**, cioè una cartella con la configurazione generata dello stack della macchina. <span data-release="kiwi-modules">v…</span>, GPL-3.0-or-later |
+| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | La parte che gira sulla macchina. È composta dal comando `kiwi-stack` e da una libreria, che installano un bundle su una macchina CoreOS, uCore o Debian e lo tengono in funzione. <span data-release="kiwi-stack">v…</span>, GPL-3.0-or-later |
 
 Usa i due strumenti quando vuoi uno stack su una macchina sola, senza il resto
 di kiwi-server: per esempio un node che configuri a mano, un modulo che stai

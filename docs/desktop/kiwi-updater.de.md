@@ -14,7 +14,7 @@ Requests schicken kannst. Alle Desktop-Apps von Kiwi werden auf diese Weise
 installiert.
 
 - Repository: [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Aktuelles Release: **v2.5.1**
+- Aktuelles Release: **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** ist das Kommandozeilenwerkzeug. **Kiwi Apps** (`kiwi-gui`) ist die
   Desktop-App. Darin kannst du in den Apps stöbern und nach ihnen suchen, sie
   installieren und das Installationsskript einer App lesen, bevor es läuft.

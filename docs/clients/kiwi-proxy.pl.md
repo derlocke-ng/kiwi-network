@@ -11,7 +11,7 @@ i maszyny z kiwi-server. kiwi-proxy działa w rootless Podmanie, czyli
 w kontenerach uruchamianych jako twój własny użytkownik, bez uprawnień roota.
 
 - Repozytorium: [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Najnowsze wydanie: **v0.7.3**. Jest w [katalogu Kiwi](../desktop/catalogs.md), zakres użytkownika.
+- Najnowsze wydanie: **<span data-release="kiwi-proxy">v…</span>**. Jest w [katalogu Kiwi](../desktop/catalogs.md), zakres użytkownika.
 - Składa się z narzędzia wiersza poleceń (`kiwi-proxy`), aplikacji GTK4
   (**Kiwi Proxy**) i jednostek użytkownika systemd. To silnik proxy, który
   wcześniej był częścią kiwi-fox. Został wydzielony do osobnego projektu, żeby

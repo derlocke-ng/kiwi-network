@@ -8,7 +8,7 @@ Abhängigkeit ist rsync**, inotify-tools ist optional. syncman wird nur im
 Scope user installiert und läuft dort, also nur für dein eigenes Benutzerkonto.
 
 - Repository: [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Aktuelles Release: **v0.4.1**. Es steht im [Kiwi-Katalog](catalogs.md), Scope user.
+- Aktuelles Release: **<span data-release="syncman">v…</span>**. Es steht im [Kiwi-Katalog](catalogs.md), Scope user.
 
 Was synchronisiert wird, beschreibst du in einem **Job**. Ein Job ist eine
 einfache Textdatei mit einem Ordnerpaar pro Zeile. Das Format ist kein YAML und

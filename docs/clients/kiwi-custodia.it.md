@@ -11,7 +11,7 @@ quel cliente. *Se conosci distrobox: l’idea è la stessa, ma il container può
 raggiungere la rete soltanto attraverso il suo exit.*
 
 - Repository: [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Ultima release: **v0.2.3**. È nel [catalogo Kiwi](../desktop/catalogs.md), ambito utente.
+- Ultima release: **<span data-release="kiwi-custodia">v…</span>**. È nel [catalogo Kiwi](../desktop/catalogs.md), ambito utente.
 - Ha uno strumento da riga di comando (`kiwi-custodia`) e un’app GTK4 (**Kiwi Custodia**).
 
 Una **box** è una distribuzione Linux in un container Podman rootless, cioè un

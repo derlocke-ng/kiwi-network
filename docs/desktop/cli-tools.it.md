@@ -7,7 +7,7 @@ macchina attraverso Tor, `pweb` condivide una cartella via HTTPS,
 TTL del traffico dei dispositivi collegati in tethering.
 
 - Repository: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Ultima release: **v1.2.1**. È nel [catalogo Kiwi](catalogs.md), ambito utente.
+- Ultima release: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. È nel [catalogo Kiwi](catalogs.md), ambito utente.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # oppure ./install.sh install, in ~/.local/bin

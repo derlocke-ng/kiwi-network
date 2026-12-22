@@ -11,7 +11,7 @@ Umgebung. *Wenn du distrobox kennst: Das ist dieselbe Idee, nur dass der
 Container das Netzwerk ausschließlich über seinen Exit erreicht.*
 
 - Repository: [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Aktuelles Release: **v0.2.3**. Es steht im [Kiwi-Katalog](../desktop/catalogs.md), Scope user.
+- Aktuelles Release: **<span data-release="kiwi-custodia">v…</span>**. Es steht im [Kiwi-Katalog](../desktop/catalogs.md), Scope user.
 - Es gibt ein Kommandozeilenwerkzeug (`kiwi-custodia`) und eine GTK4-App (**Kiwi Custodia**).
 
 Eine **Box** ist eine Linux-Distribution in einem Rootless-Container von
