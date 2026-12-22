@@ -12,7 +12,7 @@ catalogus is een repository die je kunt lezen en forken, en waarvoor je een
 pull request kunt sturen. Alle desktop-apps van Kiwi worden zo geïnstalleerd.
 
 - Repository: [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Nieuwste release: **v2.5.1**
+- Nieuwste release: **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** is de opdrachtregeltool. **Kiwi Apps** (`kiwi-gui`) is de
   desktop-app. Daarin kun je door de apps bladeren en ernaar zoeken, ze
   installeren en de installer van een app lezen voordat die wordt uitgevoerd.

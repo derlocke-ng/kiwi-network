@@ -25,7 +25,7 @@ Le logiciel est réparti dans trois dépôts :
 
 | Dépôt | Ce que c’est |
 |---|---|
-| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | Le logiciel général à partir duquel chaque hub est construit. Il contient l’identité et les comptes, les relais et la synchronisation, les amis et le partage, la modération, le kit graphique, les pages du hub et dix applications. Le framework ne s’ouvre pas tel quel comme un site web : c’est une distribution qui en fait un hub. La version actuelle est la v0.32.1, sous licence GPL-3.0-or-later. |
+| [**kiwi-framework**](https://github.com/derlocke-ng/kiwi-framework) | Le logiciel général à partir duquel chaque hub est construit. Il contient l’identité et les comptes, les relais et la synchronisation, les amis et le partage, la modération, le kit graphique, les pages du hub et dix applications. Le framework ne s’ouvre pas tel quel comme un site web : c’est une distribution qui en fait un hub. La version actuelle est la <span data-release="kiwi-framework">v…</span>, sous licence GPL-3.0-or-later. |
 | [**Armory**](armory.md) | La première **distribution**, c’est-à-dire un hub construit avec le framework. Elle y ajoute un nom, des relais par défaut et les dix applications, chacune sous un nom propre à Armory. C’est le modèle à reprendre pour créer votre propre hub. Elle est sous licence GPL-3.0-or-later. **En ligne :** [derlocke-ng.github.io/armory](https://derlocke-ng.github.io/armory/) |
 | [**kiwi-web-catalog**](hubs.md#kiwi-web-catalog) | Un catalogue, c’est-à-dire un dépôt git qui répertorie des hubs et leurs applications. Il a le même format que le [kiwi-catalog](../desktop/catalogs.md) du poste de travail. |
 

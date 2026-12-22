@@ -17,10 +17,10 @@ exit est actif.
 
 | Module | Dépôt | Version | Exit | Prérequis |
 |---|---|---|---|---|
-| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | v0.3.0 | le réseau Tor, avec un circuit par exit et n’importe quel pays de sortie | rien (c’est gratuit) |
-| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | v0.2.2 | un tunnel WireGuard ou OpenVPN via [gluetun](https://github.com/qdm12/gluetun) | un abonnement VPN |
-| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | v0.2.0 | une adresse résidentielle fournie par [9proxy](https://9proxy.com/) | un compte 9proxy et le client propriétaire de 9proxy, qui n’est pas redistribué |
-| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | v0.5.2 | le dVPN [Mysterium](https://mysterium.network/) (un VPN décentralisé), avec une liste de nœuds parmi lesquels vous choisissez par pays et par type d’IP | une identité de consommateur enregistrée, avec un solde en MYST |
+| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | <span data-release="kiwi-plugin-tor">v…</span> | le réseau Tor, avec un circuit par exit et n’importe quel pays de sortie | rien (c’est gratuit) |
+| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | <span data-release="kiwi-plugin-vpn">v…</span> | un tunnel WireGuard ou OpenVPN via [gluetun](https://github.com/qdm12/gluetun) | un abonnement VPN |
+| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | <span data-release="kiwi-plugin-9proxy">v…</span> | une adresse résidentielle fournie par [9proxy](https://9proxy.com/) | un compte 9proxy et le client propriétaire de 9proxy, qui n’est pas redistribué |
+| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | <span data-release="kiwi-plugin-myst">v…</span> | le dVPN [Mysterium](https://mysterium.network/) (un VPN décentralisé), avec une liste de nœuds parmi lesquels vous choisissez par pays et par type d’IP | une identité de consommateur enregistrée, avec un solde en MYST |
 
 Les quatre modules sont sous licence GPL-3.0-or-later et figurent dans le
 [catalogue Kiwi](../desktop/catalogs.md). Chacun déclare `DEPENDS=kiwi-proxy`,

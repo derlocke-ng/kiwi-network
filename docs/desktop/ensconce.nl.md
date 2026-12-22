@@ -13,7 +13,7 @@ losse stappen die je kunt uitvoeren of overslaan.
 - Repository: [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   Volgens het manifest is de licentie GPL-3.0-or-later, in de README staat
   GPL-3.0.
-- Nieuwste release: **v2.5.0**. Staat in de [Kiwi-catalogus](catalogs.md) en
+- Nieuwste release: **<span data-release="ensconce">v…</span>**. Staat in de [Kiwi-catalogus](catalogs.md) en
   wordt geïnstalleerd in de user-scope, dus in je thuismap.
 
 ```bash

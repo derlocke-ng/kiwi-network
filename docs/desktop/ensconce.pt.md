@@ -14,7 +14,7 @@ dividida em passos separados que podes correr ou saltar.
 - Repositório: [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   Segundo o manifesto, a licença é GPL-3.0-or-later. O README diz
   GPL-3.0.
-- Última versão: **v2.5.0**. Está no [catálogo Kiwi](catalogs.md) e é
+- Última versão: **<span data-release="ensconce">v…</span>**. Está no [catálogo Kiwi](catalogs.md) e é
   instalada no âmbito de utilizador, ou seja, na tua pasta pessoal.
 
 ```bash

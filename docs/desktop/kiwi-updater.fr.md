@@ -15,7 +15,7 @@ un fork et auquel vous pouvez envoyer une pull request. Toutes les applications
 Kiwi pour le poste de travail s’installent de cette façon.
 
 - Dépôt : [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Dernière version : **v2.5.1**
+- Dernière version : **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** est l’outil en ligne de commande. **Kiwi Apps** (`kiwi-gui`) est
   l’application de bureau. Vous pouvez y parcourir et rechercher les
   applications, les installer, et lire le script d’installation d’une

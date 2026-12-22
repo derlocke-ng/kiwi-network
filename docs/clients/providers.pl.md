@@ -15,10 +15,10 @@ kontener, który kiwi-proxy uruchamia dla exitu, dopóki exit działa.
 
 | Moduł | Repozytorium | Wydanie | Exit | Wymaga |
 |---|---|---|---|---|
-| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | v0.3.0 | sieć Tor, z jednym obwodem na każdy exit i dowolnym krajem węzła wyjściowego | niczego (jest bezpłatny) |
-| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | v0.2.2 | tunel WireGuard albo OpenVPN przez [gluetun](https://github.com/qdm12/gluetun) | subskrypcji VPN |
-| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | v0.2.0 | adres domowy (residential) z [9proxy](https://9proxy.com/) | konta 9proxy i własnościowego klienta 9proxy, który nie jest rozpowszechniany |
-| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | v0.5.2 | dVPN [Mysterium](https://mysterium.network/) (zdecentralizowany VPN), z listą węzłów do wyboru według kraju i rodzaju adresu IP | zarejestrowanej tożsamości konsumenta z saldem MYST |
+| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | <span data-release="kiwi-plugin-tor">v…</span> | sieć Tor, z jednym obwodem na każdy exit i dowolnym krajem węzła wyjściowego | niczego (jest bezpłatny) |
+| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | <span data-release="kiwi-plugin-vpn">v…</span> | tunel WireGuard albo OpenVPN przez [gluetun](https://github.com/qdm12/gluetun) | subskrypcji VPN |
+| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | <span data-release="kiwi-plugin-9proxy">v…</span> | adres domowy (residential) z [9proxy](https://9proxy.com/) | konta 9proxy i własnościowego klienta 9proxy, który nie jest rozpowszechniany |
+| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | <span data-release="kiwi-plugin-myst">v…</span> | dVPN [Mysterium](https://mysterium.network/) (zdecentralizowany VPN), z listą węzłów do wyboru według kraju i rodzaju adresu IP | zarejestrowanej tożsamości konsumenta z saldem MYST |
 
 Wszystkie cztery moduły są na licencji GPL-3.0-or-later i znajdują się
 w [katalogu Kiwi](../desktop/catalogs.md). Każdy deklaruje

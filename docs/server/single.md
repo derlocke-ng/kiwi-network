@@ -7,8 +7,8 @@ you can use them on their own:
 
 | Repository | What it is |
 |---|---|
-| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | The modules and their renderer. It reads **one machine file and writes a stack bundle**, a directory with the rendered configuration of the machine's stack. v0.23.0, GPL-3.0-or-later |
-| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | The part that runs on the machine. It consists of the `kiwi-stack` command and a library, which put a bundle onto a CoreOS, uCore or Debian machine and keep it running. v0.5.0, GPL-3.0-or-later |
+| [**kiwi-modules**](https://github.com/derlocke-ng/kiwi-modules) | The modules and their renderer. It reads **one machine file and writes a stack bundle**, a directory with the rendered configuration of the machine's stack. <span data-release="kiwi-modules">v…</span>, GPL-3.0-or-later |
+| [**kiwi-stack**](https://github.com/derlocke-ng/kiwi-stack) | The part that runs on the machine. It consists of the `kiwi-stack` command and a library, which put a bundle onto a CoreOS, uCore or Debian machine and keep it running. <span data-release="kiwi-stack">v…</span>, GPL-3.0-or-later |
 
 Use the two tools when you want a stack on one machine without the rest of
 kiwi-server. Examples are a node that you set up by hand, a module that you

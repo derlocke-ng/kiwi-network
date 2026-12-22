@@ -8,7 +8,7 @@ a inotify-tools jest opcjonalne. syncman instaluje się i działa wyłącznie
 w zakresie użytkownika, czyli na twoim własnym koncie.
 
 - Repozytorium: [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Najnowsze wydanie: **v0.4.1**. Jest w [katalogu Kiwi](catalogs.md), zakres użytkownika.
+- Najnowsze wydanie: **<span data-release="syncman">v…</span>**. Jest w [katalogu Kiwi](catalogs.md), zakres użytkownika.
 
 To, co ma być synchronizowane, opisujesz w **zadaniu** (job). Zadanie to
 zwykły plik tekstowy z jedną parą folderów w każdym wierszu. To nie jest YAML

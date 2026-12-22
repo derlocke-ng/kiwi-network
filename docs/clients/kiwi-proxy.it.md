@@ -11,7 +11,7 @@ kiwi-server. kiwi-proxy gira in Podman rootless, cioè in container eseguiti con
 il tuo utente, senza permessi di root.
 
 - Repository: [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Ultima release: **v0.7.3**. È nel [catalogo Kiwi](../desktop/catalogs.md), ambito utente.
+- Ultima release: **<span data-release="kiwi-proxy">v…</span>**. È nel [catalogo Kiwi](../desktop/catalogs.md), ambito utente.
 - È composto da uno strumento da riga di comando (`kiwi-proxy`), da un’app GTK4
   (**Kiwi Proxy**) e da unità utente di systemd. È il motore proxy che prima
   faceva parte di kiwi-fox. È diventato un progetto a sé perché possano usarlo

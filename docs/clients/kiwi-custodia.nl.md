@@ -11,7 +11,7 @@ de omgeving van die klant. *Ken je distrobox, dan is dit hetzelfde idee, maar
 kan de container het netwerk alleen via zijn exit bereiken.*
 
 - Repository: [derlocke-ng/kiwi-custodia](https://github.com/derlocke-ng/kiwi-custodia), GPL-3.0-or-later
-- Nieuwste release: **v0.2.3**. Staat in de [Kiwi-catalogus](../desktop/catalogs.md), scope user.
+- Nieuwste release: **<span data-release="kiwi-custodia">v…</span>**. Staat in de [Kiwi-catalogus](../desktop/catalogs.md), scope user.
 - kiwi-custodia heeft een opdrachtregeltool (`kiwi-custodia`) en een GTK4-app (**Kiwi Custodia**).
 
 Een **box** is één Linux-distributie in een rootless Podman-container, dus een

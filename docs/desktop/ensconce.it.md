@@ -14,7 +14,7 @@ saltare.
 - Repository: [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   Secondo il manifest la licenza è GPL-3.0-or-later, mentre il README indica
   GPL-3.0.
-- Ultima release: **v2.5.0**. È nel [catalogo Kiwi](catalogs.md) e viene
+- Ultima release: **<span data-release="ensconce">v…</span>**. È nel [catalogo Kiwi](catalogs.md) e viene
   installato nell’ambito utente, cioè nella tua cartella home.
 
 ```bash

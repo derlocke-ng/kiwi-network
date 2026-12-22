@@ -45,6 +45,14 @@ jobs:
         run: |
           mkdocs build --strict -f build/mkdocs.yml
 
+      # The versions of the last build, for a day on which GitHub does not answer (tools/releases.py)
+      - name: Last known releases
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: releases-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: releases-
+
       - name: Assemble Pages output
         run: |
           rm -rf build/public

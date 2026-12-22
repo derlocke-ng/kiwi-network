@@ -8,7 +8,7 @@ ajusta o TTL do tráfego dos dispositivos que usam a partilha de ligação desta
 máquina.
 
 - Repositório: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Última versão: **v1.2.1**. Está no [catálogo Kiwi](catalogs.md), âmbito de utilizador.
+- Última versão: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. Está no [catálogo Kiwi](catalogs.md), âmbito de utilizador.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # ou ./install.sh install, para ~/.local/bin

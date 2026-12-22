@@ -10,7 +10,7 @@ Monitor hängt und ihn gerade braucht. Es gibt ein Kommandozeilenwerkzeug und
 ein GTK4-Panel.
 
 - Repository: [derlocke-ng/gnome-monitor](https://github.com/derlocke-ng/gnome-monitor), GPL-3.0-or-later
-- Aktuelles Release: **v0.3.2**. Es steht im [Kiwi-Katalog](catalogs.md), Scope user.
+- Aktuelles Release: **<span data-release="gnome-monitor">v…</span>**. Es steht im [Kiwi-Katalog](catalogs.md), Scope user.
 
 Ein typischer Fall ist ein Schreibtisch mit zwei Rechnern und drei
 Bildschirmen. Braucht der andere Rechner den 4K-Monitor, schaltest du ihn auf

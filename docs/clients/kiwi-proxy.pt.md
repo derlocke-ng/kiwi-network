@@ -11,7 +11,7 @@ com o Podman rootless, ou seja, com contentores que correm como o teu próprio
 utilizador, sem permissões de root.
 
 - Repositório: [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Última versão: **v0.7.3**. Está no [catálogo Kiwi](../desktop/catalogs.md), âmbito de utilizador.
+- Última versão: **<span data-release="kiwi-proxy">v…</span>**. Está no [catálogo Kiwi](../desktop/catalogs.md), âmbito de utilizador.
 - É composto por uma ferramenta de linha de comandos (`kiwi-proxy`), uma
   aplicação GTK4 (**Kiwi Proxy**) e unidades de utilizador do systemd. É o
   motor de proxy que antes fazia parte do kiwi-fox. Passou a ser um projeto à

@@ -11,7 +11,7 @@ die du mit kiwi-server betreibst, können einen Exit nutzen. kiwi-proxy läuft i
 also in Containern, die unter deinem eigenen Benutzer ohne Root-Rechte laufen.
 
 - Repository: [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Aktuelles Release: **v0.7.3**. Es steht im [Kiwi-Katalog](../desktop/catalogs.md), Scope user.
+- Aktuelles Release: **<span data-release="kiwi-proxy">v…</span>**. Es steht im [Kiwi-Katalog](../desktop/catalogs.md), Scope user.
 - Es besteht aus einem Kommandozeilenwerkzeug (`kiwi-proxy`), einer GTK4-App
   (**Kiwi Proxy**) und systemd-Benutzer-Units. Die Proxy-Technik war früher
   Teil von kiwi-fox. Sie wurde in ein eigenes Projekt ausgelagert, damit mehr

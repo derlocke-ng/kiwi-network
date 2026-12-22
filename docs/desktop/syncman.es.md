@@ -8,7 +8,7 @@ rsync**, e inotify-tools es opcional. syncman se instala y funciona solo en el
 ámbito de usuario, es decir, para tu propia cuenta de usuario.
 
 - Repositorio: [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Última versión: **v0.4.1**. Está en el [catálogo de Kiwi](catalogs.md), en el ámbito de usuario.
+- Última versión: **<span data-release="syncman">v…</span>**. Está en el [catálogo de Kiwi](catalogs.md), en el ámbito de usuario.
 
 Lo que hay que sincronizar se describe en un **job**. Un job es un archivo de
 texto con un par de carpetas en cada línea. El formato no es YAML y no hace

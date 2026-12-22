@@ -8,7 +8,7 @@ syncman is installed and runs in your user scope only, which means for your
 own user account.
 
 - Repository: [derlocke-ng/syncman](https://github.com/derlocke-ng/syncman), GPL-3.0-or-later
-- Latest release: **v0.4.1**. It is in the [Kiwi catalog](catalogs.md), user scope.
+- Latest release: **<span data-release="syncman">v…</span>**. It is in the [Kiwi catalog](catalogs.md), user scope.
 
 You describe what to sync in a **job**. A job is a plain text file with one
 pair of folders on each line. The format is not YAML and needs no quoting, so

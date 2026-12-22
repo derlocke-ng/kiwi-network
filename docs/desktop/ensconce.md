@@ -13,7 +13,7 @@ can run or skip.
 - Repository: [derlocke-ng/ensconce](https://github.com/derlocke-ng/ensconce).
   The license is GPL-3.0-or-later according to its manifest. The README says
   GPL-3.0.
-- Latest release: **v2.5.0**. It is in the [Kiwi catalog](catalogs.md) and is
+- Latest release: **<span data-release="ensconce">v…</span>**. It is in the [Kiwi catalog](catalogs.md) and is
   installed in the user scope, which is your home directory.
 
 ```bash

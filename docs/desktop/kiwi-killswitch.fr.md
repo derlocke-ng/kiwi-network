@@ -11,7 +11,7 @@ Le pare-feu est géré par un seul démon qui tourne en root. Vous le commandez
 par un interrupteur dans les réglages rapides de GNOME, par une application
 GTK4 ou par un outil en ligne de commande (CLI). Ces trois interfaces
 transmettent leurs demandes au démon par le bus système D-Bus, et elles ne
-demandent jamais de mot de passe.
+demandent jamais de mot de passe aux membres du groupe d’administration.
 
 Il protège **une seule** connexion VPN à la fois, WireGuard ou OpenVPN. Il
 n’établit pas la connexion VPN à votre place : vous lancez vos connexions dans
@@ -20,10 +20,11 @@ réellement active, pour qu’aucun trafic ne puisse sortir de l’ordinateur en
 dehors de celle-ci.
 
 - Dépôt : [derlocke-ng/kiwi-killswitch](https://github.com/derlocke-ng/kiwi-killswitch), GPL-3.0-or-later
-- Dernière version : **v0.2.3**. Il figure dans le [catalogue Kiwi](catalogs.md)
+- Dernière version : **<span data-release="kiwi-killswitch">v…</span>**. Il figure dans le [catalogue Kiwi](catalogs.md)
   et a deux portées, utilisateur + système : une moitié est installée dans
   votre dossier personnel, l’autre appartient à root.
-- Il fonctionne avec GNOME Shell 45 à 50.
+- Il fonctionne avec GNOME Shell 45 à 51. Il est testé sur du matériel réel
+  avec Bluefin 44 ; les autres systèmes ne sont pas encore testés.
 
 Une extension GNOME tourne dans un processus sans droits root. Elle ne peut
 pas modifier le pare-feu, et elle ne doit pas le pouvoir. C’est pourquoi tout
@@ -82,13 +83,21 @@ des demandes.
   redémarrage, après une déconnexion suivie d’une reconnexion, et après un
   redémarrage de NetworkManager. Une unité distincte charge des règles de
   blocage *avant que le réseau ne soit activé*.
+- **Un poste géré suit son réseau.** Dans un
+  [réseau Kiwi](../network/index.md), c’est le réseau qui décide pour ses
+  postes gérés : tout passe par son VPN (*full* imposé), seul le réseau y
+  passe (*split* imposé), ou la personne choisit entre les deux. Elle ne peut
+  ni désactiver le kill switch ni utiliser son propre VPN. Avec *split*, le
+  reste du trafic sort directement : ce n’est donc pas une protection contre
+  les fuites.
 
 ## Installation { #install }
 
-kiwi-killswitch a besoin de `nftables`, `NetworkManager` et `python3-gobject`,
-et pour WireGuard de `wireguard-tools`. Tous sont présents sur Silverblue et
-Bluefin. Rien n’est écrit dans le répertoire immuable `/usr`. Votre utilisateur
-doit faire partie du groupe `wheel`.
+kiwi-killswitch a besoin de `nftables`, `iproute`, `NetworkManager`, `python3`
+et `python3-gobject`. `wireguard-tools` est facultatif et utile pour les
+connexions WireGuard. Tous sont présents sur Silverblue et Bluefin. Rien n’est
+écrit dans le répertoire immuable `/usr`. Votre utilisateur doit faire partie
+du groupe d’administration : `wheel` sur Fedora, `sudo` sur Debian et Ubuntu.
 
 ```bash
 kiwi install kiwi-killswitch   # les deux moitiés ; met en place la portée système de kiwi si besoin
@@ -131,10 +140,10 @@ kiwi-killswitch pending                  # ce qui est préparé ; revert l’an
     kiwi-killswitch apply
     ```
 
-**Dépannage.** La CLI n’a pas besoin du réseau : une console texte (TTY)
-suffit toujours pour lancer `kiwi-killswitch disarm`. Si le démon lui-même a
-disparu, supprimez ses tables de pare-feu avec
-`sudo nft delete table inet kiwi_ks` et
+**Dépannage.** La CLI n’a pas besoin du réseau : une console texte (TTY)
+suffit toujours pour lancer `kiwi-killswitch disarm`. Si le démon ne répond
+pas, `kiwi-killswitch panic` retire les règles. À la main, supprimez ses
+tables de pare-feu avec `sudo nft delete table inet kiwi_ks` et
 `sudo nft delete table netdev kiwi_ks_egress`.
 
 **Machines virtuelles.** Une machine virtuelle en mode pont (bridge) ne fait
@@ -166,9 +175,9 @@ que vous voyez. Pour prouver que le trafic passe par le tunnel, lancez
 - Ne faites **pas** tourner kiwi-killswitch en même temps qu’un autre kill
   switch qui rejette le trafic sortant dans sa propre table.
 - Ne touchez pas à `nftables.service` si vous ne l’utilisez pas. Quand ce
-  service s’arrête, il supprime toutes les tables nftables. Le démon recharge
-  ses règles en quelques secondes, mais pendant ces quelques secondes les
-  règles manquent, et il n’y a aucune raison de provoquer cela.
+  service s’arrête, il supprime toutes les tables nftables. Le démon le
+  remarque et recharge aussitôt ses règles, mais il n’y a aucune raison
+  d’ouvrir cette brèche.
 - Un VPN dont le serveur est indiqué par un **nom d’hôte** ne peut pas se
   reconnecter pendant que le kill switch est armé, sauf si le DNS est réglé
   sur *a resolver I choose* (un résolveur que vous choisissez). En effet,
@@ -180,8 +189,9 @@ que vous voyez. Pour prouver que le trafic passe par le tunnel, lancez
 - **Un node de confiance enregistré sans adresse MAC** est reconnu à sa seule
   adresse de passerelle.
 - **Le pilotage sans mot de passe** passe par la politique D-Bus du groupe
-  `wheel`. Cela veut dire aussi que n’importe quel programme qui tourne sous
-  votre utilisateur peut désactiver le kill switch sans vous le demander.
+  d’administration (`wheel`, ou `sudo` sur Debian et Ubuntu). Cela veut dire
+  aussi que n’importe quel programme qui tourne sous votre utilisateur peut
+  désactiver le kill switch sans vous le demander.
 - Il empêche les fuites au niveau du réseau. Ce n’est ni Tails ni Whonix. Il ne
   fait rien contre l’empreinte du navigateur (fingerprinting), contre WebRTC,
   ni contre une application qui envoie des données à son éditeur à travers le
@@ -190,8 +200,8 @@ que vous voyez. Pour prouver que le trafic passe par le tunnel, lancez
   `tests/run.sh` teste le vrai démon avec de vraies règles nftables. Chaque
   groupe de tests tourne dans son propre namespace, et les tests n’ont pas
   besoin de root.
-- Ses tags de version ne sont pas encore signés. Avec kiwi-updater 2.4, sa
-  moitié root vous demande donc votre mot de passe à chaque mise à jour.
+- Ses tags de version sont signés. kiwi-updater ne met à jour la moitié root
+  sans demander votre mot de passe que vers une version signée.
 
 kiwi-killswitch reprend trois outils antérieurs du même auteur. L’ordre de
 démarrage vient de `gnome-vpn-killswitch`, la détection de la passerelle de

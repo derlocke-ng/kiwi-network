@@ -11,7 +11,7 @@ kiwi-proxy draait in rootless Podman, dus in containers die zonder rootrechten
 als je eigen gebruiker draaien.
 
 - Repository: [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Nieuwste release: **v0.7.3**. Staat in de [Kiwi-catalogus](../desktop/catalogs.md), scope user.
+- Nieuwste release: **<span data-release="kiwi-proxy">v…</span>**. Staat in de [Kiwi-catalogus](../desktop/catalogs.md), scope user.
 - kiwi-proxy bestaat uit een opdrachtregeltool (`kiwi-proxy`), een GTK4-app
   (**Kiwi Proxy**) en systemd-units voor je eigen gebruiker. Het is de
   proxy-engine die vroeger in kiwi-fox zat. Die is naar een eigen project

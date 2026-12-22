@@ -6,7 +6,7 @@ linuksowego desktopu. `torlink` łączy cię przez Tor z usługą na innej maszy
 z menu, a `tethering` zmienia TTL ruchu z urządzeń korzystających z tetheringu.
 
 - Repozytorium: [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Najnowsze wydanie: **v1.2.1**. Jest w [katalogu Kiwi](catalogs.md), zakres użytkownika.
+- Najnowsze wydanie: **<span data-release="kiwi-cli-tools-desktop">v…</span>**. Jest w [katalogu Kiwi](catalogs.md), zakres użytkownika.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # albo ./install.sh install, do ~/.local/bin

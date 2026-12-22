@@ -19,20 +19,20 @@ pessoal, e `system` é o âmbito de sistema, uma parte que pertence ao root.
 
 | Aplicação | Versão | Âmbitos | O que é |
 |---|---|---|---|
-| [kiwi-updater](kiwi-updater.md) | v2.4.0 | user | o próprio atualizador |
-| [kiwi-killswitch](kiwi-killswitch.md) | v0.2.3 | user + system | kill switch de VPN para o GNOME. É fail-closed: enquanto a VPN não estiver ativa, todo o tráfego fica bloqueado |
-| [ensconce](ensconce.md) | v2.5.0 | user | configura um Bluefin-DX acabado de instalar |
-| [kiwi-cli-tools-desktop](cli-tools.md) | v1.2.1 | user | `pweb`, `select-server`, `tethering`, `torlink` |
-| [kiwi-proxy](../clients/kiwi-proxy.md) | v0.7.3 | user | exits para ligações SOCKS5 e VPN. Um exit é um contentor isolado no Podman rootless |
-| [kiwi-fox](../clients/kiwi-fox.md) | v0.7.1 | user | identidades de navegador isoladas que usam exits do kiwi-proxy |
-| [kiwi-custodia](../clients/kiwi-custodia.md) | v0.2.3 | user | boxes (contentores com uma distribuição Linux) cujo tráfego só passa por um exit |
-| [kiwi-server](../server/index.md) | v2.42.0 | user | a ferramenta com que constróis e geres a tua própria rede |
-| [syncman](syncman.md) | v0.4.1 | user | sincroniza pastas nos dois sentidos |
-| [gnome-monitor](gnome-monitor.md) | v0.3.2 | user | guarda disposições dos ecrãs no GNOME e alterna entre elas |
-| [kiwi-plugin-tor](../clients/providers.md) | v0.3.0 | user | módulo de fornecedor para o kiwi-proxy: Tor |
-| [kiwi-plugin-vpn](../clients/providers.md) | v0.2.2 | user | módulo de fornecedor para o kiwi-proxy: uma VPN através do gluetun |
-| [kiwi-plugin-9proxy](../clients/providers.md) | v0.2.0 | user | módulo de fornecedor para o kiwi-proxy: 9proxy |
-| [kiwi-plugin-myst](../clients/providers.md) | v0.5.2 | user | módulo de fornecedor para o kiwi-proxy: Mysterium |
+| [kiwi-updater](kiwi-updater.md) | <span data-release="kiwi-updater">v…</span> | user | o próprio atualizador |
+| [kiwi-killswitch](kiwi-killswitch.md) | <span data-release="kiwi-killswitch">v…</span> | user + system | kill switch de VPN para o GNOME. É fail-closed: enquanto a VPN não estiver ativa, todo o tráfego fica bloqueado |
+| [ensconce](ensconce.md) | <span data-release="ensconce">v…</span> | user | configura um Bluefin-DX acabado de instalar |
+| [kiwi-cli-tools-desktop](cli-tools.md) | <span data-release="kiwi-cli-tools-desktop">v…</span> | user | `pweb`, `select-server`, `tethering`, `torlink` |
+| [kiwi-proxy](../clients/kiwi-proxy.md) | <span data-release="kiwi-proxy">v…</span> | user | exits para ligações SOCKS5 e VPN. Um exit é um contentor isolado no Podman rootless |
+| [kiwi-fox](../clients/kiwi-fox.md) | <span data-release="kiwi-fox">v…</span> | user | identidades de navegador isoladas que usam exits do kiwi-proxy |
+| [kiwi-custodia](../clients/kiwi-custodia.md) | <span data-release="kiwi-custodia">v…</span> | user | boxes (contentores com uma distribuição Linux) cujo tráfego só passa por um exit |
+| [kiwi-server](../server/index.md) | <span data-release="kiwi-server">v…</span> | user | a ferramenta com que constróis e geres a tua própria rede |
+| [syncman](syncman.md) | <span data-release="syncman">v…</span> | user | sincroniza pastas nos dois sentidos |
+| [gnome-monitor](gnome-monitor.md) | <span data-release="gnome-monitor">v…</span> | user | guarda disposições dos ecrãs no GNOME e alterna entre elas |
+| [kiwi-plugin-tor](../clients/providers.md) | <span data-release="kiwi-plugin-tor">v…</span> | user | módulo de fornecedor para o kiwi-proxy: Tor |
+| [kiwi-plugin-vpn](../clients/providers.md) | <span data-release="kiwi-plugin-vpn">v…</span> | user | módulo de fornecedor para o kiwi-proxy: uma VPN através do gluetun |
+| [kiwi-plugin-9proxy](../clients/providers.md) | <span data-release="kiwi-plugin-9proxy">v…</span> | user | módulo de fornecedor para o kiwi-proxy: 9proxy |
+| [kiwi-plugin-myst](../clients/providers.md) | <span data-release="kiwi-plugin-myst">v…</span> | user | módulo de fornecedor para o kiwi-proxy: Mysterium |
 
 O kiwi descarrega a versão atual do catálogo antes de cada verificação e de
 cada atualização. Por isso, consegues gerir as aplicações de vários

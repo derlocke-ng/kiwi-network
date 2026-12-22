@@ -10,7 +10,7 @@ kiwi-server machines can use an exit. kiwi-proxy runs in rootless Podman,
 which means in containers that run as your own user without root rights.
 
 - Repository: [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Latest release: **v0.7.3**. It is in the [Kiwi catalog](../desktop/catalogs.md), user scope.
+- Latest release: **<span data-release="kiwi-proxy">v…</span>**. It is in the [Kiwi catalog](../desktop/catalogs.md), user scope.
 - It consists of a command-line tool (`kiwi-proxy`), a GTK4 app
   (**Kiwi Proxy**) and systemd user units. It is the proxy engine that used to
   be part of kiwi-fox. It was moved into a project of its own so that more

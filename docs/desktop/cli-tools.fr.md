@@ -7,7 +7,7 @@ choisir un hôte SSH dans un menu, et `tethering` ajuste le TTL du trafic des
 appareils qui partagent la connexion de la machine.
 
 - Dépôt : [derlocke-ng/kiwi-cli-tools-desktop](https://github.com/derlocke-ng/kiwi-cli-tools-desktop), GPL-3.0-or-later
-- Dernière version : **v1.2.1**. Il figure dans le [catalogue Kiwi](catalogs.md), en portée utilisateur.
+- Dernière version : **<span data-release="kiwi-cli-tools-desktop">v…</span>**. Il figure dans le [catalogue Kiwi](catalogs.md), en portée utilisateur.
 
 ```bash
 kiwi install kiwi-cli-tools-desktop   # ou ./install.sh install, dans ~/.local/bin

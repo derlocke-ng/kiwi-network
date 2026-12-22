@@ -27,6 +27,8 @@ docs/              the documentation (MkDocs Material): page.md in English, page
 mkdocs.yml         docs configuration (builds into build/docs)
 docs-sources.yml   the tool repositories whose docs/ folder the site shows
 tools/pull-docs.py pulls those docs/ folders in at each tool's latest release
+tools/releases.py  puts each tool's newest release tag into the pages
+releases.json      the last known tags, for a build on which GitHub does not answer
 plugins/kiwi-docs/ the kiwi-docs guide: how a Kiwi repo writes its README and docs/
 .github/workflows/pages.yml   builds the docs, puts site/ at / and the docs at /docs/, deploys to GitHub Pages
 ```
@@ -53,6 +55,9 @@ the source. A translation sits beside its page with the language as suffix
 (`modules.de.md`), keeps the English anchor on every heading
 (`## Tunnel-MTU { #tunnel-mtu }`) so links and the language switcher land on
 the same section, and a missing translation falls back to English.
+
+A version is never typed by hand. Write `<span data-release="kiwi-proxy">v…</span>`,
+in every language: the build puts the newest release tag there.
 
 ## The tools' own docs
 

@@ -16,10 +16,10 @@ contenedor que kiwi-proxy ejecuta para un exit mientras ese exit está activo.
 
 | Módulo | Repositorio | Versión | Exit | Requisitos |
 |---|---|---|---|---|
-| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | v0.3.0 | la red Tor, con un circuito por exit y cualquier país de salida | nada (es gratis) |
-| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | v0.2.2 | un túnel WireGuard u OpenVPN a través de [gluetun](https://github.com/qdm12/gluetun) | una suscripción de VPN |
-| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | v0.2.0 | un exit residencial de [9proxy](https://9proxy.com/) | una cuenta de 9proxy y el cliente propietario de 9proxy, que no se redistribuye |
-| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | v0.5.2 | la dVPN de [Mysterium](https://mysterium.network/) (una VPN descentralizada), con una lista de nodos que puedes elegir por país y por tipo de IP | una identidad de consumidor registrada con saldo de MYST |
+| `tor` | [kiwi-plugin-tor](https://github.com/derlocke-ng/kiwi-plugin-tor) | <span data-release="kiwi-plugin-tor">v…</span> | la red Tor, con un circuito por exit y cualquier país de salida | nada (es gratis) |
+| `vpn` | [kiwi-plugin-vpn](https://github.com/derlocke-ng/kiwi-plugin-vpn) | <span data-release="kiwi-plugin-vpn">v…</span> | un túnel WireGuard u OpenVPN a través de [gluetun](https://github.com/qdm12/gluetun) | una suscripción de VPN |
+| `9proxy` | [kiwi-plugin-9proxy](https://github.com/derlocke-ng/kiwi-plugin-9proxy) | <span data-release="kiwi-plugin-9proxy">v…</span> | un exit residencial de [9proxy](https://9proxy.com/) | una cuenta de 9proxy y el cliente propietario de 9proxy, que no se redistribuye |
+| `mysterium` | [kiwi-plugin-myst](https://github.com/derlocke-ng/kiwi-plugin-myst) | <span data-release="kiwi-plugin-myst">v…</span> | la dVPN de [Mysterium](https://mysterium.network/) (una VPN descentralizada), con una lista de nodos que puedes elegir por país y por tipo de IP | una identidad de consumidor registrada con saldo de MYST |
 
 Los cuatro módulos tienen licencia GPL-3.0-or-later y están en el
 [catálogo de Kiwi](../desktop/catalogs.md). Cada uno declara

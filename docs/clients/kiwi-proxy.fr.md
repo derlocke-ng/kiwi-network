@@ -12,7 +12,7 @@ rootless, c’est-à-dire dans des conteneurs qui tournent sous votre propre
 utilisateur, sans droits root.
 
 - Dépôt : [derlocke-ng/kiwi-proxy](https://github.com/derlocke-ng/kiwi-proxy), GPL-3.0-or-later
-- Dernière version : **v0.7.3**. Il figure dans le [catalogue Kiwi](../desktop/catalogs.md), en portée utilisateur.
+- Dernière version : **<span data-release="kiwi-proxy">v…</span>**. Il figure dans le [catalogue Kiwi](../desktop/catalogs.md), en portée utilisateur.
 - Il se compose d’un outil en ligne de commande (`kiwi-proxy`), d’une
   application GTK4 (**Kiwi Proxy**) et d’unités utilisateur systemd. C’est le
   moteur de proxy qui faisait autrefois partie de kiwi-fox. Il en a été sorti

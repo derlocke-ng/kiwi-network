@@ -10,7 +10,7 @@ komputer, który go akurat potrzebuje. Narzędzie ma wersję wiersza poleceń
 i panel GTK4.
 
 - Repozytorium: [derlocke-ng/gnome-monitor](https://github.com/derlocke-ng/gnome-monitor), GPL-3.0-or-later
-- Najnowsze wydanie: **v0.3.2**. Jest w [katalogu Kiwi](catalogs.md), zakres użytkownika.
+- Najnowsze wydanie: **<span data-release="gnome-monitor">v…</span>**. Jest w [katalogu Kiwi](catalogs.md), zakres użytkownika.
 
 Typowa sytuacja to biurko z dwoma komputerami i trzema ekranami. Gdy drugi
 komputer też potrzebuje monitora 4K, wyłączasz ten monitor na tym komputerze

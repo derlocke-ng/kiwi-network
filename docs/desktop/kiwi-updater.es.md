@@ -14,7 +14,7 @@ un fork y al que puedes enviar un pull request. Todas las apps de escritorio de
 Kiwi se instalan así.
 
 - Repositorio: [derlocke-ng/kiwi-updater](https://github.com/derlocke-ng/kiwi-updater), GPL-3.0-or-later
-- Última versión: **v2.5.1**
+- Última versión: **<span data-release="kiwi-updater">v…</span>**
 - **`kiwi`** es la herramienta de línea de comandos. **Kiwi Apps** (`kiwi-gui`)
   es la app de escritorio. Con ella puedes explorar y buscar las apps,
   instalarlas y leer el instalador de una app antes de que se ejecute.
